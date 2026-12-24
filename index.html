@@ -2904,6 +2904,74 @@ html body header.hd button.mnu svg.lucide:not(#_a):not(#_b){width:24px!important
 /* next date card: text colours only, so the days left stay readable on the same gradient */
 html body #calendar .c2now .cnt>span{color:#fff!important}
 @media (max-width:1023px){html body #calendar .c2now .cnt>:is(span,em){color:#06140F!important}html body #calendar .c2now .c2top small{color:#0F2A22!important}html body #calendar .c2now .c2st p{color:#fff!important}}
+
+/* ===== phone spacing, one scale on both pages: 16 page edge, 40 between sections, 16 between neighbour cards, 24 by 20 inside cards, 24 under headings, 12 between list items ===== */
+@media (max-width:767px){
+ html body .wrap{margin-left:16px;margin-right:16px}
+ html body footer.ft.sec{padding-left:0;padding-right:0}
+ html body footer.ft.sec>*,html body footer.ft .cols.c5{padding-left:20px!important;padding-right:20px!important}
+ html body footer.ft .fhot{gap:12px!important}
+ html body #help .cpT{padding:24px 20px!important}
+ html body #help :is(.hcH,.hcp>h2){padding:24px 20px 0!important}
+ html body #help .faq{padding:8px 20px 16px!important}
+}
+@media (max-width:767px){
+ html body main>.sec,html body #news{margin-top:40px!important}
+ html body :is(#hero,#news){gap:16px!important}
+ html main>.box.sec:not(#help),html #news>.rev,html #news>.rpt{padding:24px 20px!important}
+ html body #hero .hT{padding:28px 20px 24px!important}
+ html body #hero .hVer{padding:24px 20px!important}
+ html body #hero .chips{gap:12px!important;margin-top:24px!important}html body #hero .hvB{gap:12px!important}
+ html body #hero .stray{margin-top:28px!important}
+ html #services.lB #svTabs,html #calendar #cFil{margin:0 -20px!important;padding:0 20px!important}
+ html #services.lB #svStage{margin-top:24px!important;gap:20px!important}
+ html #services #svCards{gap:12px!important}
+ html #notices .ntG{margin-top:24px!important;gap:16px!important}html #notices .ncs{gap:12px!important}html #notices .nc{padding:16px!important}
+ html #ereturn .erP{margin-top:24px!important}html #ereturn .erP>div{padding:20px 0!important}html #ereturn .erP>div:last-child{padding-bottom:0!important}
+ html body #calendar>.cfil{margin-top:16px!important}
+ html #calendar .c2{margin-top:20px!important}
+ html #calendar .cal-note{margin-top:20px!important;gap:12px!important}
+ html #news .rchart{margin-top:40px!important}
+ html #news .rbars{grid-template-columns:repeat(5,minmax(0,1fr))!important}html #news .rbars .rb{min-width:0;justify-content:center}html #news .rbars .rb>:not(.tip,small){min-width:0;flex:0 1 28px;width:auto!important}
+ html #help .hr{padding:0 12px 12px!important}
+ /* report card: heading, numbers, book, button */
+ html #news .rpt{display:flex;flex-direction:column;align-items:stretch}
+ html #news .rpt>h2{order:0;align-self:flex-start}html #news .rpt>dl.rise{order:1;margin:28px 0 0}html #news .rpt>img{order:2;margin:8px auto 0}html #news .rpt>a.btn{order:3;margin-top:16px}
+ html body #news .rpt .ry{right:20px}
+}
+@media (max-width:359px){html main>.box.sec:not(#help),html #news>.rev,html #news>.rpt,html body #hero :is(.hT,.hVer){padding-left:16px!important;padding-right:16px!important}html #services.lB #svTabs,html #calendar #cFil{margin:0 -16px!important;padding:0 16px!important}html body #news .rpt .ry{right:16px}}
+@media (max-width:767px){
+ /* search box: the same 8px on every side of the two controls */
+ html body #hero #sBar{padding:8px!important;gap:8px 0!important;align-items:center;justify-content:space-between}
+ html body #hero #sBar .sb-field{margin:0!important}
+ html body #hero #sBar .sb-scope{margin:0!important;padding:0!important}
+ html body #hero #sBar #sPick,html body #hero #sBar #sGo{margin:0!important}
+ html body #hero .stray-ft{padding:10px 12px 8px!important}
+ html body #hero h1,html body main h2,html #help .q,html #help .q>span{text-wrap:balance}
+ html #services.lB #svCards .pop{font-size:12px!important;padding:2px 6px!important}html #services.lB #svCards .pop .tx{font-size:12px!important}
+}
+@media (max-width:389px){html body #hero h1{font-size:28px!important;line-height:40px!important}}@media (max-width:767px){html #news .rev .of{text-wrap:balance}}
+@media (max-width:767px){
+ /* services and notices, more air */
+ html #services.lB #svTabs{gap:8px!important}
+ html #services.lB #svCards .card{padding:20px 16px!important}
+ html #services.lB #svCards .card :is(.pop,.amb){top:18px!important}
+ html #services.lB #svStage{gap:24px!important}
+ html #notices .nc{padding:18px 16px!important}
+ html #notices .nc h3{margin-top:6px!important}
+}
+@media (max-width:767px){html body #services.lB #svStage #svCards.cards{gap:12px!important}html #services.lB #svCards .card *{text-wrap:balance}}
+
+/* phone, after the spacing block: nothing may sit on top of anything else on small phones */
+@media (max-width:389px){html body #news .rev .rkey{flex-wrap:wrap;row-gap:4px}html body #news .rev .rkey .u{margin-left:0!important;flex-basis:100%}}
+@media (max-width:359px){
+ html[data-sv="4"] body #services.lB #svCards .card:not(.help){grid-template-rows:auto auto!important}
+ html[data-sv="4"] body #services.lB #svCards .card:not(.help) .row b{white-space:normal}
+ html[data-sv="4"] body #services.lB #svCards .card:is(:has(.pop),:has(.amb)){padding-top:48px!important}
+ html body #services.lB #svCards .card :is(.pop,.amb){top:16px!important;right:auto!important;left:88px!important}
+}
+@media (max-width:374px){html body #news .rpt>h2{margin-bottom:44px!important}html body #news .rpt .ry{top:60px!important;right:auto!important;left:18px!important}}
+@media (max-width:359px){html body #news .rpt .ry{left:14px!important}}
 </style>
 </head>
 <body>
