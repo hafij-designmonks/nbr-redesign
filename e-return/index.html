@@ -263,7 +263,7 @@ html .nav .mm .mf>span{border-radius:11px!important;corner-shape:squircle}
 .pg .ic{position:relative;width:48px;height:48px;display:grid;place-items:center;color:#4F7468}.pg .ic .frm{position:absolute;inset:0;width:48px;height:48px}.pg .ic .lucide{width:18px;height:18px}
 
 .pg .fb{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:12px;padding:20px 36px;min-height:80px}
-.mbar,.mnu,.mpan{display:none}
+.mnu,.mpan{display:none}.mbar,.mnu,.mpan{display:none}
 .toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,16px);background:#141716;color:#fff;border-radius:8px;padding:12px 20px;font-size:15px;line-height:24px;opacity:0;visibility:hidden;transition:.25s;z-index:90;max-width:calc(100vw - 32px)}.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
 
 /* smaller screens: the shell of Version 3 is desktop only, so it gets its own small layout here */
@@ -301,11 +301,10 @@ html .nav .mm .mf>span{border-radius:11px!important;corner-shape:squircle}
  
  
  .pg .fb{padding:16px;flex-wrap:wrap;margin-top:8px}.pg .fb .btn{height:44px}
- html footer.ft.sec{margin-top:48px!important;padding-left:16px;padding-right:16px;padding-bottom:104px}.ft .base,.ft .gov2,.ft .flegal{flex-wrap:wrap}
+ html footer.ft.sec{margin-top:48px!important;padding-left:16px;padding-right:16px;padding-bottom:32px}.ft .base,.ft .gov2,.ft .flegal{flex-wrap:wrap}
  .ft .ftop,.ft .cols,.ft .gov2,.ft .base{width:auto!important;margin-left:0!important;margin-right:0!important}
  .ft .cols a,.ft .gov2 a,.ft .flegal a{min-height:44px;display:inline-flex;align-items:center}
- .mbar{display:grid;grid-template-columns:48px 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;box-shadow:0 -1px 0 var(--line),0 -12px 24px -16px rgba(0,0,0,.25);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}.mbar .btn{height:48px;font-size:16px;padding:0 8px;border:0;cursor:pointer}
- .toast{bottom:96px}
+ .toast{bottom:16px}
 }
 @media (prefers-reduced-motion:reduce){.pg *,.toast{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media print{body>*:not(main),.pg>*:not(#docs),.pg .nt,.pg .tn,.pg .pr,.pg .sum,.pg #docs.some .dl li:has(:checked),.pg #docs.some .dg>div:not(:has(input:not(:checked))){display:none!important}.pg .docs{display:block}body{background:#fff}.pg .pan{box-shadow:inset 0 0 0 1px #ccc}}
@@ -783,6 +782,33 @@ html body .pg .hwide .q{gap:16px}@media (max-width:767px){html body .pg .hwide .
  html body .pg #qas .acts2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin-top:12px;padding-top:8px;border-top:1px solid var(--line)}
  html body .pg #qas .acts2 .go{min-height:44px;font-size:14px}
 }
+/* icons and arrows beside text sit on the painted middle of the letters */
+html body .pg .go svg.lucide,html body .pg .ask2 svg.lucide{translate:0 -1.5px}
+html body .pg .allq svg.lucide,html body .pg #steps .acts2 svg.lucide{translate:0 -.75px}
+html body header.hd .nt svg.lucide,html body header.hd #hbtn svg.lucide,html body .util svg.lucide{translate:0 -1.5px}
+@media (max-width:767px){
+ /* the last panel in a card has the same space below as at its sides */
+ html body .pg #who.card,html body .pg #docs.card{padding-bottom:20px}html body .pg .tm{padding-bottom:16px}
+ /* the desktop folder on phones: ticked papers rise out of it */
+ html body .pg .docs .sum{position:relative;height:312px;isolation:isolate;margin-top:calc(-1*min(83px,145px - var(--n,0)*20px));pointer-events:none;transition:margin-top .5s cubic-bezier(.2,.9,.3,1)}
+ .pg .sum::after{content:"";position:absolute;z-index:-1;left:16px;right:16px;bottom:-6px;height:20px;border-radius:50%;background:rgba(10,32,24,.28);filter:blur(12px)}
+ .pg .bk{display:block;position:absolute;left:0;top:99px;width:110px;height:40px}
+ .pg .sum::before{content:"";position:absolute;left:0;right:0;top:113.2px;height:80px;border-radius:8px 8px 0 0;background:#7FB89F}
+ .pg .shs{display:block;position:absolute;inset:0 16px;list-style:none;margin:0;padding:0}
+ .pg .shs li{position:absolute;left:0;right:0;top:calc(161px - var(--k,0)*20px);bottom:16px;padding:0 12px;border-radius:8px 8px 0 0;background:var(--pt);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--pi) 16%,var(--pt));display:flex;gap:8px;font-size:12px;line-height:23px;font-weight:500;color:var(--pi);white-space:nowrap;opacity:0;transition:top .5s cubic-bezier(.2,.9,.3,1.05),opacity .2s}
+ .pg .shs li span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+ .pg .shs li.in{opacity:1}.pg .shs svg{width:12px;height:12px;margin-top:5px;flex:none;stroke-width:2.25}
+ .pg .shs li.bl{opacity:1;top:139px;background:#fff;box-shadow:none}.pg .shs li.bl+li.bl{display:none}
+ .pg .pkw{position:absolute;z-index:19;left:0;right:0;bottom:0;height:144px}
+ .pg .pkw::before{content:"";position:absolute;left:0;right:0;top:-14px;height:24px;background:linear-gradient(180deg,rgba(8,38,28,0),rgba(8,38,28,.1) 30%,rgba(8,38,28,.34) 62%)}
+ html body .pg .pk{height:144px;box-sizing:border-box;padding:16px;border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}html body .pg .pk .bar7{display:none}
+ /* steps: every step is equally tall, a short list spreads out instead of leaving a hole; the line fills while a step plays */
+ html body .pg #stages>.stage[hidden]{display:flex!important;visibility:hidden}
+ html body .pg #steps .stage .pan{flex:1;display:flex;flex-direction:column}html body .pg #steps .stage .pan ul{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+ html body .pg #steps .steps>li.sel::before{background:linear-gradient(90deg,#006A4E var(--p,0%),#DCE4E0 0)}
+}
+@media (max-width:359px){html body .pg #who.card,html body .pg #docs.card{padding-bottom:16px}}
+@media (max-width:767px) and (prefers-reduced-motion:reduce){html body .pg .docs .sum,.pg .shs li{transition:none}}
 </style></head><body>
 <a class="skip" href="#top">মূল অংশে যান</a>
 <div class="util" role="region" aria-label="সাইটের সুবিধা"><div class="wrap">
@@ -918,7 +944,6 @@ html body .pg .hwide .q{gap:16px}@media (max-width:767px){html body .pg .hwide .
     <div class="gov2"><a href="#"><i data-lucide="scroll-text"></i>নাগরিক সনদ</a><a href="#"><i data-lucide="message-square-warning"></i>অভিযোগ প্রতিকার · GRS</a><a href="#"><i data-lucide="file-search"></i>তথ্য অধিকার</a><a href="#"><i data-lucide="target"></i>বার্ষিক কর্মসম্পাদন চুক্তি</a><a href="#"><i data-lucide="scale"></i>জাতীয় শুদ্ধাচার</a><a href="#"><i data-lucide="lightbulb"></i>উদ্ভাবন কর্নার</a><a href="#"><i data-lucide="clipboard-list"></i>করদাতা জরিপ</a></div>
     <div class="base"><span>© ২০২৬ জাতীয় রাজস্ব বোর্ড · গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span><nav class="flegal"><a href="#">গোপনীয়তা নীতি</a><a href="#">ব্যবহারের শর্তাবলি</a><a href="#">সাইট ম্যাপ</a><a href="#">এ থেকে য সূচি</a><a href="#">দরকারি লিংক</a></nav><span>পরিকল্পনা ও বাস্তবায়ন: এটুআই · ছবি: Pexels ও এআই সৃষ্ট, প্রতীকী</span></div>
   </footer>
-<div class="mbar" role="region" aria-label="দ্রুত কাজ"><a class="btn btn-line" href="tel:09643717171" aria-label="কল সেন্টারে ফোন করুন"><i data-lucide="phone"></i></a><button class="btn btn-g" id="share" type="button"><i data-lucide="send"></i>ল্যাপটপে লিংক পাঠান</button></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
 (()=>{
@@ -935,18 +960,24 @@ let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on')
 
 /* checklist, remembered in this browser only */
 const K='nbr-ereturn-docs',cb=$$('.dl input');let sv=[];try{sv=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
-const count=()=>{const n=cb.filter(c=>c.checked).length;$('#cnt').textContent=n===8?'সব হাতের কাছে আছে':n?`৮টির ${bn(n)}টি আছে`:'যা আছে, টিক দিন';$('#prt').textContent=n&&n<8?`বাকি ${bn(8-n)}টি ছাপুন`:'তালিকা ছাপুন';$('#docs').classList.toggle('some',n>0&&n<8);$$('#bar7 i').forEach((i,k)=>i.classList.toggle('y',k<n));{let f=0;$$('#shs li:not(.bl)').forEach((l,k)=>{const y=cb[k].checked;l.classList.toggle('in',y);l.style.setProperty('--k',y?n-f++:0);l.style.zIndex=y?f+2:0})}try{localStorage.setItem(K,JSON.stringify(cb.map(c=>c.checked)))}catch(e){}};
+const count=()=>{const n=cb.filter(c=>c.checked).length;$('#cnt').textContent=n===8?'সব হাতের কাছে আছে':n?`৮টির ${bn(n)}টি আছে`:'যা আছে, টিক দিন';$('#prt').textContent=n&&n<8?`বাকি ${bn(8-n)}টি ছাপুন`:'তালিকা ছাপুন';$('#docs').classList.toggle('some',n>0&&n<8);$('.sum').style.setProperty('--n',n);$$('#bar7 i').forEach((i,k)=>i.classList.toggle('y',k<n));{let f=0;$$('#shs li:not(.bl)').forEach((l,k)=>{const y=cb[k].checked;l.classList.toggle('in',y);l.style.setProperty('--k',y?n-f++:0);l.style.zIndex=y?f+2:0})}try{localStorage.setItem(K,JSON.stringify(cb.map(c=>c.checked)))}catch(e){}};
 cb.forEach((c,i)=>{c.checked=!!sv[i];c.onchange=count});count();
 $('#prn').onclick=()=>print();
 
 /* steps: one panel under the row at every width; phones also get next, previous and swipe */
-const L=$$('#stp>li'),S=$$('.stage');let cur=0;
+const L=$$('#stp>li'),S=$$('.stage'),auto={off:false,t:0,seen:false,held:false};let cur=0;
 const acts=$('#steps .acts');
 const place=()=>{S.forEach((s,i)=>$('#stages').append(s));(phone.matches?$('#steps'):$('#steps .top')).append(acts);(phone.matches?$('#qas'):$('#steps .end')).append($('.acts2'))};
-const step=(n,mv)=>{cur=n;L.forEach((l,i)=>{l.classList.toggle('sel',i===n);l.classList.toggle('done',i<n);$('button',l).setAttribute('aria-expanded',i===n)});S.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle('in',i===n&&mv)});fit();paint(S[n]);$('#sPv').setAttribute('aria-disabled',n===0);$('#sNx').setAttribute('aria-disabled',n===3);if(mv)$('#sSay').textContent='ধাপ '+'১২৩৪'[n]+', '+$('b',L[n]).textContent};
+const step=(n,mv,self)=>{cur=n;if(mv&&!self)auto.off=true;auto.t=0;L.forEach(l=>l.style.setProperty('--p','0%'));L.forEach((l,i)=>{l.classList.toggle('sel',i===n);l.classList.toggle('done',i<n);$('button',l).setAttribute('aria-expanded',i===n)});S.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle('in',i===n&&mv)});fit();paint(S[n]);$('#sPv').setAttribute('aria-disabled',n===0);$('#sNx').setAttribute('aria-disabled',n===3);if(mv&&!self)$('#sSay').textContent='ধাপ '+'১২৩৪'[n]+', '+$('b',L[n]).textContent};
 S.forEach((s,i)=>{const p=document.createElement('p');p.className='ssub';p.textContent=$('small',L[i]).textContent;$('h3',s).after(p)});
 /* one place sizes every preview, so the arrows never move between steps */
-function fit(){const w=$('#stages').clientWidth;if(!phone.matches||!w)return;$$('.stage .dev').forEach(d=>d.style.zoom=Math.min(1,(w-16)/310));$('#stages').style.setProperty('--sy',$('.scr',S[cur]).offsetHeight+20+'px')}
+function fit(){const w=$('#stages').clientWidth;if(!phone.matches||!w)return;$$('.stage .dev').forEach(d=>d.style.zoom=Math.min(1,(w-40)/310));$('#stages').style.setProperty('--sy',$('.scr',S[cur]).offsetHeight+20+'px')}
+/* phones: the steps play by themselves while on screen and stop for good at the first tap, swipe or key; never with reduced motion */
+{const T=4000,calm=matchMedia('(prefers-reduced-motion:reduce)'),z=$('#stages');let last=0;
+ new IntersectionObserver(e=>auto.seen=e[e.length-1].isIntersecting,{threshold:.5}).observe(z);
+ z.addEventListener('touchstart',()=>auto.held=true,{passive:true});['touchend','touchcancel'].forEach(t=>z.addEventListener(t,()=>auto.held=false,{passive:true}));
+ $('#steps').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))auto.off=true});
+ const tick=n=>{const d=Math.min(n-last,100);last=n;if(phone.matches&&!auto.off&&!auto.held&&auto.seen&&!calm.matches){auto.t+=d;if(auto.t>=T)step((cur+1)%4,true,true);else L[cur].style.setProperty('--p',auto.t/T*100+'%')}requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 $('#sPv').onclick=()=>cur>0&&step(cur-1,true);$('#sNx').onclick=()=>cur<3&&step(cur+1,true);
 {const z=$('#stages');let x=0,y=0;z.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});z.addEventListener('touchend',e=>{if(!phone.matches)return;const a=e.changedTouches[0].clientX-x,b=e.changedTouches[0].clientY-y,n=cur+(a<0?1:-1);if(Math.abs(a)>48&&Math.abs(a)>2*Math.abs(b)&&n>=0&&n<4)step(n,true)},{passive:true})}
 L.forEach((l,i)=>{const b=$('button',l);b.onclick=()=>step(i,true);b.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const n=(i+d+4)%4;step(n,true);$('button',L[n]).focus()}}});
@@ -967,7 +998,7 @@ $('#stages').append($('.snav'));new ResizeObserver(()=>fit()).observe($('#stages
 /* phone and tablet: each step shows the desktop phone, shrunk only when the screen is narrower */
 {const src=$('.flowR .dev');
  $$('.stage .scr').forEach((r,k)=>{const d=src.cloneNode(true);$$('.mini',d).forEach((m,j)=>m.hidden=j!==k);$('#pof',d).textContent='ধাপ '+'১২৩৪'[k]+' / ৪';[...$('#ppb',d).children].forEach((x,j)=>x.className=j<=k?'on':'');$$('[id]',d).forEach(x=>x.removeAttribute('id'));r.append(d);
-  new ResizeObserver(()=>{if(r.clientWidth)d.style.zoom=Math.min(1,(r.clientWidth-16)/310)}).observe(r)})}
+  new ResizeObserver(()=>{if(r.clientWidth)d.style.zoom=Math.min(1,(r.clientWidth-(phone.matches?40:16))/310)}).observe(r)})}
 
 /* header button: up to the two cards, which light up for a moment */
 $('#hbtn').onclick=e=>{e.preventDefault();const h=$('#start');scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});h.classList.remove('lit');void h.offsetWidth;h.classList.add('lit');setTimeout(()=>h.classList.remove('lit'),2200);$('#login').focus({preventScroll:true})};
@@ -978,10 +1009,6 @@ const AQ=$('#allq'),HC=$('.hcp'),all=on=>{Q.forEach((x,i)=>x.hidden=i>4&&!on);AQ
 Q.forEach(x=>$('button',x).onclick=()=>open(x,!x.classList.contains('open')));open(Q[0],true);
 $$('[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();const x=$('#'+a.dataset.q);if(x.hidden)all(true);open(x,true);setTimeout(()=>{x.scrollIntoView({block:'center'});$('button',x).focus({preventScroll:true})},phone.matches?300:0)});
 $$('#fb button').forEach(b=>b.onclick=()=>{$('#fb').innerHTML=b.dataset.v==='1'?'<h4 tabindex="-1">ধন্যবাদ, জেনে ভালো লাগল</h4>':'<h4 tabindex="-1">দুঃখিত। কল সেন্টারে জানালে সাহায্য পাবেন</h4><a class="go" href="tel:09643717171"><span class="lat">09643717171</span></a>';$('#fb h4').focus()});
-
-/* phone: send the link to a laptop through the phone's own share sheet */
-$('#share').onclick=async()=>{const u='https://etaxnbr.gov.bd';if(navigator.share){try{await navigator.share({title:'এনবিআর ই রিটার্ন',text:'ল্যাপটপে খুলুন',url:u})}catch(e){}return}
- try{await navigator.clipboard.writeText(u);toast('লিংক কপি হয়েছে, নিজেকে পাঠিয়ে দিন')}catch(e){toast('ল্যাপটপে খুলুন: etaxnbr.gov.bd')}};
 
 /* header: text size, menus, small screen menu */
 const z=$('#tsz');z.onclick=()=>z.setAttribute('aria-pressed',document.documentElement.classList.toggle('big'));
