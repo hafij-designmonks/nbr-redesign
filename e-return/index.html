@@ -785,6 +785,7 @@ html body .pg .hwide .q{gap:16px}@media (max-width:767px){html body .pg .hwide .
 /* icons and arrows beside text sit on the painted middle of the letters */
 html body .pg .go svg.lucide,html body .pg .ask2 svg.lucide{translate:0 -1.5px}
 html body .pg .allq svg.lucide,html body .pg #steps .acts2 svg.lucide{translate:0 -.75px}
+@media (max-width:767px){html body .pg .phn .url{align-items:center}html body .pg .phn .url .pv{line-height:16px;translate:0 1.25px}}
 html body header.hd .nt svg.lucide,html body header.hd #hbtn svg.lucide,html body .util svg.lucide{translate:0 -1.5px}
 @media (max-width:767px){
  /* the last panel in a card has the same space below as at its sides */
@@ -1054,9 +1055,29 @@ let o=`<path d="M${P[0]} C${P[1]} ${P[2]} ${P[3]}" fill="none" stroke="${LF}" st
 const s=`<svg class="frm" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="6" fill="none" stroke="#EAF7F1" stroke-width="2"/><rect x="8" y="8" width="32" height="32" rx="7" fill="none" stroke="${G}" stroke-width=".75"/><rect x="10" y="10" width="28" height="28" rx="5" fill="none" stroke="${G}" stroke-opacity=".55" stroke-width=".6"/>${o}<g transform="rotate(180 24 24)">${o}</g></svg>`;$$('.ic.lf').forEach(e=>e.insertAdjacentHTML('afterbegin',s))})();
 /* microtext waves, from Version 3 */
 const MT='গণপ্রজাতন্ত্রী বাংলাদেশ সরকার জাতীয় রাজস্ব বোর্ড nbr.gov.bd ';let pid=0;
-function waves(svg,o){const w=svg.parentNode.offsetWidth,h=svg.parentNode.offsetHeight;if(!w||!h)return;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const rep=Math.ceil((w+400)/(MT.length*o.fs*.5))+2;let d='',t='';
-for(let k=0;k<o.n;k++){const id='mt'+(pid++),y0=o.y0+k*o.pitch;let p='';for(let x=-60;x<=w+60;x+=8){const y=y0+Math.sin((x/w)*Math.PI*2*o.freq+o.ph+k*o.drift)*o.amp+Math.sin((x/w)*Math.PI*o.freq*.7+1.3)*o.amp*.5;p+=(p?' L ':'M ')+x+' '+y.toFixed(2)}
-d+=`<path id="${id}" d="${p}"/>`;const op=o.fade?o.op*o.fade(k/Math.max(1,o.n-1)):o.op;t+=`<text font-size="${o.fs}" fill="${o.col}" fill-opacity="${op.toFixed(3)}" font-family="Noto Sans Bengali" font-weight="500" letter-spacing="-.05"><textPath href="#${id}" startOffset="${-((k*53)%240)}">${MT.repeat(rep)}</textPath></text>`}
+/* Microtext in Safari. Safari lays out every letter of the microtext again on each repaint (about 3 seconds for the hero), and the 3D icons wait for it.
+   So in Safari the lines are drawn once into a picture that sits in the same place in the same SVG, with the same blending. Other browsers keep the live text. */
+const MTSAF=!!document.createElement('video').canPlayType('video/quicktime; codecs="hvc1"');
+const mtWords={};
+function wavesPic(svg,w,h,lines,o){
+ const run=svg.mtRun=(svg.mtRun||0)+1,F='500 '+o.fs+'px "Noto Sans Bengali"';
+ document.fonts.load(F,MT).catch(()=>{}).then(()=>{if(svg.mtRun!==run)return;
+  const S=Math.min(3,Math.max(2,devicePixelRatio||1)),c=document.createElement('canvas');c.width=Math.ceil(w*S);c.height=Math.ceil(h*S);
+  const x=c.getContext('2d');x.scale(S,S);x.fillStyle=o.col;x.font=F;
+  const seg=window.Intl&&Intl.Segmenter?new Intl.Segmenter('bn'):null,n=t=>seg?[...seg.segment(t)].length:t.length;
+  const W=mtWords[o.fs]||(mtWords[o.fs]=MT.trim().split(' ').map(t=>{const m=x.measureText(t).width;return{t,m,a:m-.05*n(t),s:x.measureText(' ').width-.05}}));
+  for(const L of lines){x.globalAlpha=L.op;const P=L.pts;let s=L.off,i=0,k=0,at=0,len=Math.hypot(P[1][0]-P[0][0],P[1][1]-P[0][1]);
+   for(;;){const g=W[k++%W.length],mid=s+g.a/2;
+    if(mid>=0){while(mid>at+len){at+=len;if(++i>=P.length-1)break;len=Math.hypot(P[i+1][0]-P[i][0],P[i+1][1]-P[i][1])}
+     if(i>=P.length-1)break;const A=P[i],B=P[i+1],f=(mid-at)/len,X=A[0]+(B[0]-A[0])*f,Y=A[1]+(B[1]-A[1])*f;
+     if(Y>-6&&Y<h+6&&X>-30&&X<w+30){x.save();x.translate(X,Y);x.rotate(Math.atan2(B[1]-A[1],B[0]-A[0]));x.scale(g.a/g.m,1);x.fillText(g.t,-g.m/2,0);x.restore()}}
+    s+=g.a+g.s}}
+  c.toBlob(b=>{if(!b||svg.mtRun!==run)return;if(svg.mtUrl)URL.revokeObjectURL(svg.mtUrl);svg.mtUrl=URL.createObjectURL(b);
+   svg.innerHTML=`<g style="${o.blend?'mix-blend-mode:'+o.blend:''}"><image href="${svg.mtUrl}" width="${w}" height="${h}" preserveAspectRatio="none"/></g>`})})}
+function waves(svg,o){const w=svg.parentNode.offsetWidth,h=svg.parentNode.offsetHeight;if(!w||!h)return;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const rep=Math.ceil((w+400)/(MT.length*o.fs*.5))+2;let d='',t='';const lines=[];
+for(let k=0;k<o.n;k++){const id='mt'+(pid++),y0=o.y0+k*o.pitch,pts=[];let p='';for(let x=-60;x<=w+60;x+=8){const y=y0+Math.sin((x/w)*Math.PI*2*o.freq+o.ph+k*o.drift)*o.amp+Math.sin((x/w)*Math.PI*o.freq*.7+1.3)*o.amp*.5;p+=(p?' L ':'M ')+x+' '+y.toFixed(2);pts.push([x,y])}
+d+=`<path id="${id}" d="${p}"/>`;const op=o.fade?o.op*o.fade(k/Math.max(1,o.n-1)):o.op;if(MTSAF){lines.push({pts,op,off:-((k*53)%240)});continue}t+=`<text font-size="${o.fs}" fill="${o.col}" fill-opacity="${op.toFixed(3)}" font-family="Noto Sans Bengali" font-weight="500" letter-spacing="-.05"><textPath href="#${id}" startOffset="${-((k*53)%240)}">${MT.repeat(rep)}</textPath></text>`}
+if(MTSAF)return wavesPic(svg,w,h,lines,o);
 svg.innerHTML=`<defs>${d}</defs><g style="${o.blend?'mix-blend-mode:'+o.blend:''}">${t}</g>`}
 const sn=t=>Math.sin(Math.PI*t),MP={hT:s=>waves(s,{n:44,y0:100,pitch:4,amp:60,freq:.5,ph:2.6,drift:.012,fs:3,col:'#4F9A80',op:.5,fade:sn}),calc:s=>{const h=s.parentNode.offsetHeight;waves(s,{n:34,y0:h*.3,pitch:4,amp:h*.16,freq:.7,ph:1.3,drift:.04,fs:3,col:'#CDF5E2',op:.6,blend:'screen',fade:sn})},phoneBg:s=>waves(s,{n:110,y0:-40,pitch:4,amp:70,freq:.55,ph:1.4,drift:.012,fs:3,col:'#fff',op:.85,blend:'soft-light',fade:t=>.2+.8*sn(t)})};
 
