@@ -975,10 +975,11 @@ S.forEach((s,i)=>{const p=document.createElement('p');p.className='ssub';p.textC
 function fit(){const w=$('#stages').clientWidth;if(!phone.matches||!w)return;$$('.stage .dev').forEach(d=>d.style.zoom=Math.min(1,(w-40)/310));$('#stages').style.setProperty('--sy',$('.scr',S[cur]).offsetHeight+20+'px')}
 /* phones: the steps play by themselves while on screen and stop for good at the first tap, swipe or key; never with reduced motion */
 {const T=4000,calm=matchMedia('(prefers-reduced-motion:reduce)'),z=$('#stages');let last=0;
- new IntersectionObserver(e=>auto.seen=e[e.length-1].isIntersecting,{threshold:.5}).observe(z);
+ /* counts as seen when half of the phone picture is on screen, on any screen height */
+ const look=()=>{const r=$('.scr',S[cur]).getBoundingClientRect(),v=Math.min(r.bottom,innerHeight)-Math.max(r.top,0);auto.seen=r.height>0&&v>=r.height*.5};
  z.addEventListener('touchstart',()=>auto.held=true,{passive:true});['touchend','touchcancel'].forEach(t=>z.addEventListener(t,()=>auto.held=false,{passive:true}));
  $('#steps').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))auto.off=true});
- const tick=n=>{const d=Math.min(n-last,100);last=n;if(phone.matches&&!auto.off&&!auto.held&&auto.seen&&!calm.matches){auto.t+=d;if(auto.t>=T)step((cur+1)%4,true,true);else L[cur].style.setProperty('--p',auto.t/T*100+'%')}requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+ const tick=n=>{const d=Math.min(n-last,100);last=n;if(phone.matches&&!auto.off&&!calm.matches)look();if(phone.matches&&!auto.off&&!auto.held&&auto.seen&&!calm.matches){auto.t+=d;if(auto.t>=T)step((cur+1)%4,true,true);else L[cur].style.setProperty('--p',auto.t/T*100+'%')}requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 $('#sPv').onclick=()=>cur>0&&step(cur-1,true);$('#sNx').onclick=()=>cur<3&&step(cur+1,true);
 {const z=$('#stages');let x=0,y=0;z.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});z.addEventListener('touchend',e=>{if(!phone.matches)return;const a=e.changedTouches[0].clientX-x,b=e.changedTouches[0].clientY-y,n=cur+(a<0?1:-1);if(Math.abs(a)>48&&Math.abs(a)>2*Math.abs(b)&&n>=0&&n<4)step(n,true)},{passive:true})}
 L.forEach((l,i)=>{const b=$('button',l);b.onclick=()=>step(i,true);b.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const n=(i+d+4)%4;step(n,true);$('button',L[n]).focus()}}});
