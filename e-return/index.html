@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>অনলাইনে আয়কর রিটার্ন দাখিল · জাতীয় রাজস্ব বোর্ড</title>
+<meta name="description" content="কাকে রিটার্ন দিতে হবে, কখন দেবেন, কী হাতে রাখবেন আর চার ধাপে কীভাবে দেবেন">
+<link rel="icon" href="img/govt-seal.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<style>
+/* ===== header, menus and footer: taken unchanged from Version 3 ===== */
+:root{
+  --g950:#00261D;--g900:#00382A;--g800:#004D39;--g700:#005C44;--g600:#006A4E;--g500:#2E7D62;--g400:#4F9A80;--g300:#7DB8A2;--g200:#B9D9CC;--g100:#DCEDE6;--g50:#F1F7F4;
+  --red:#F42A41;--red700:#C21A2E;--red50:#FDECEE;--amber:#A86B12;--amber50:#FFF5E2;
+  --ink:#13201B;--ink2:#45534D;--ink3:#6A7872;--line:#DAE2DE;--line2:#E9EEEB;
+  --black:#141716;--canvas:#F3F4F6;--tile:#F3F4F6;
+  --head:'Tiro Bangla',serif;--body:'Noto Sans Bengali',sans-serif;--latin:'Inter',sans-serif;--mono:'JetBrains Mono',monospace;
+  --grad:linear-gradient(150deg,#CDF5E2 0%,#97BBAE 26%,#5E7871 52%,#33423F 78%,#202927 100%);
+  --r:8px;--r2:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+html.big body{zoom:1.12}
+body{font-family:var(--body);font-size:16px;line-height:28px;color:var(--ink);background:var(--canvas);min-width:1280px;-webkit-font-smoothing:antialiased;padding-bottom:40px}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit;border:0;background:none}
+button{cursor:pointer}
+img{display:block;max-width:100%}
+.lat{font-family:var(--latin)}
+svg.lucide{width:18px;height:18px;stroke-width:1.75;flex:none}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{width:1200px;margin:0 auto;position:relative}
+.box{background:#fff;border-radius:var(--r);position:relative;overflow:hidden}
+.box>*:not(.mt){position:relative}
+.mt{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block}
+.sec{margin-top:80px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;font:600 16px/24px var(--body);white-space:nowrap;border-radius:var(--r2);transition:background .2s,filter .2s,box-shadow .2s}
+.btn:hover{filter:brightness(1.08)}
+.btn-sm{height:40px;padding:0 16px;font-size:14px;line-height:20px}
+.btn-g{background:var(--g600);color:#fff}
+.btn-line{background:#fff;color:var(--g800);box-shadow:inset 0 0 0 1px var(--line)}
+.btn-line:hover{box-shadow:inset 0 0 0 1px var(--g400)}
+.util{background:var(--black);color:#C9D3CF;font-size:14px;line-height:20px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;height:40px}
+.util .l,.util .r{display:flex;gap:24px;align-items:center}
+.util button{font-size:14px;line-height:20px;color:#C9D3CF;display:inline-flex;gap:6px;align-items:center}
+.util button[aria-pressed=true]{color:#fff;font-weight:600}
+.util svg.lucide{width:15px;height:15px}
+.flag{width:20px;height:12px;background:#006A4E;position:relative;display:inline-block;margin-right:8px;vertical-align:-1px}
+.flag:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--red);left:6px;top:2.5px}
+.hd{position:sticky;top:0;z-index:40;padding-top:12px}
+.hd .box{display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 12px 0 20px;box-shadow:0 8px 24px -16px rgba(0,0,0,.18)}
+.brand{display:flex;gap:12px;align-items:center}
+.brand img{width:44px;height:44px}
+.brand b{display:block;font:400 20px/28px var(--head)}
+.brand small{display:block;font:500 12px/16px var(--latin);color:var(--ink3)}
+.nav{display:flex;gap:2px}
+.nav a{height:40px;display:flex;align-items:center;padding:0 12px;font-weight:500;color:var(--ink2);border-radius:4px;transition:background .2s}
+.nav a:hover{background:var(--tile)}
+.ft{background:var(--black);color:#C9D3CF;border-radius:var(--r);overflow:hidden;position:relative}
+.ft .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding:16px 24px 40px}
+.ft .brand b{color:#fff}
+.ft .brand small{color:#8FA39B}
+.ft address{font-style:normal;font-size:14px;line-height:24px;margin-top:16px;color:#A9B6B1}
+.ft h4{font-size:14px;line-height:20px;font-weight:600;color:#fff}
+.ft ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.ft ul a:hover{color:#fff;text-decoration:underline}
+.gov2{display:flex;flex-wrap:wrap;gap:8px 24px;padding:16px 24px;border-top:1px solid rgba(255,255,255,.1);font-size:14px;line-height:20px}
+.gov2 a{display:flex;gap:8px;align-items:center}
+.gov2 a:hover{color:#fff}
+.gov2 svg.lucide{width:16px;height:16px;color:var(--g300)}
+.ft .base{display:flex;justify-content:space-between;padding:16px 24px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;line-height:16px;color:#8FA39B}
+.nav a{line-height:24px}
+:is(button,a.btn,.btn,.link,.chip,.cgo,.hxc,.sb-go,.sb-pick,#svTabs button,.det .go>span) svg.lucide:not(.es *):not(.q *){width:16px!important;height:16px!important;stroke-width:2!important}
+.ft .cols{grid-template-columns:1.3fr 1fr 1fr 1fr 1.3fr!important;padding-top:24px!important}
+.ft .ftop{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:40px 24px 32px;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft .fsoc{display:flex;gap:8px;margin-top:16px}
+.ft .fsoc a{width:32px;height:32px;display:grid;place-items:center;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:#C9D3CF;transition:background .2s,color .2s}
+.ft .fsoc a:hover{background:rgba(255,255,255,.08);color:#fff}
+.ft .fsoc svg.lucide{width:16px;height:16px}
+.ft .fhot{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}
+.ft .fhot a{display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:4px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);transition:background .2s}
+.ft .fhot a:hover{background:rgba(255,255,255,.08)}
+.ft .fhot svg.lucide{width:16px;height:16px;color:var(--g300);flex:none}
+.ft .fhot small{display:block;font-size:12px;line-height:16px;color:#8FA39B}
+.ft .fhot b{display:block;font-weight:500;font-size:16px;line-height:24px;color:#E6F0EB}
+.ft .cols{grid-template-columns:repeat(4,1fr)!important;gap:40px!important;padding:32px 24px 40px!important}
+.ft .base{align-items:center;gap:16px;flex-wrap:wrap}
+.ft .flegal{display:flex;flex-wrap:wrap;gap:4px 16px}
+.ft .flegal a{color:#A9B6B1}
+.ft .flegal a:hover{color:#fff;text-decoration:underline}
+@media (max-width:900px){
+.ft .ftop{grid-template-columns:1fr}
+.ft .cols{grid-template-columns:1fr 1fr!important}
+}
+@media (max-width:560px){
+.ft .fhot{grid-template-columns:1fr}
+}
+.hd .box{position:relative;overflow:visible!important}
+.hd .nav{gap:0;position:static!important}
+.nav .ni{position:static!important}
+.nav .nt{height:40px;display:flex;align-items:center;gap:4px;padding:0 8px 0 12px;font:500 14px/20px var(--body);color:var(--ink2);border-radius:4px;cursor:pointer;transition:background .2s,color .2s}
+.nav .nt>svg.lucide{width:16px;height:16px;color:var(--ink3);transition:transform .2s}
+.nav .nt{padding-top:2px}
+.nav .nt:hover,.nav .ni.open .nt{background:var(--tile);color:var(--ink)}
+.nav .ni.open .nt>svg.lucide{transform:rotate(180deg);color:var(--ink)}
+.nav .mm{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:50;background:#fff;border-radius:var(--r);box-shadow:0 0 0 1px var(--line2),0 32px 48px -24px rgba(0,38,29,.3);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .18s,transform .18s,visibility 0s .18s}
+.nav .mm::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px}
+.nav .ni.open .mm{opacity:1;visibility:visible;transform:none;transition:opacity .18s,transform .18s}
+.nav .mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 320px;padding:32px;gap:0}
+.nav .mg:has(.mc:nth-child(2):nth-last-child(2)){grid-template-columns:repeat(2,minmax(0,1fr)) 320px}
+.nav .mc{display:flex;flex-direction:column;padding:0 24px;border-left:1px solid var(--line2)}
+.nav .mc:first-child{padding-left:0;border-left:0}
+.nav .mc h5{display:flex;align-items:center;gap:8px;margin:0 0 12px;font:600 12px/16px var(--body);color:var(--g700)}
+.nav .mc h5 svg.lucide{width:16px;height:16px;stroke-width:1.75}
+.nav .mm .mc a{height:auto;position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 -10px;padding:6px 10px 2px;border-radius:4px;font:400 16px/24px var(--body);color:var(--ink);background:none;transition:background .15s,color .15s}
+.nav .mm .mc a::after{content:"";flex:none;width:6px;height:6px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:translate(-6px,-2px) rotate(45deg);opacity:0;transition:transform .2s,opacity .2s}
+.nav .mm .mc a:hover{background:var(--g50);color:var(--g800)}
+.nav .mm .mc a:hover::after{opacity:1;transform:translate(-2px,-2px) rotate(45deg)}
+.nav .mm .mf{height:auto;position:relative;overflow:hidden;isolation:isolate;margin-left:24px;min-height:240px;padding:24px;display:flex;flex-direction:column;align-items:flex-start;border-radius:var(--r2);background:var(--grad);color:#fff}
+.nav .mm .mf>svg.mt{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.nav .mm .mf::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,26,24,0) 45%,rgba(20,26,24,.35) 100%)}
+.nav .mm .mf small{font:500 12px/16px var(--body);color:var(--g900);margin-bottom:auto;padding-bottom:24px}
+.nav .mm .mf b{font:600 24px/32px var(--body);color:#fff}
+.nav .mm .mf p{margin:0;font:400 14px/20px var(--body);color:rgba(255,255,255,.82)}
+.nav .mm .mf>span{margin-top:24px;height:40px;padding:0 16px;display:inline-flex;align-items:center;gap:8px;border-radius:var(--r2);background:#fff;color:var(--ink);font:600 14px/20px var(--body)}
+.nav .mm .mf>span svg.lucide{width:16px;height:16px;transition:transform .2s}
+.nav .mm a.mf:hover>span svg.lucide{transform:translateX(4px)}
+.nav .mm .ms label{margin-top:16px;width:100%;height:44px;padding:0 12px;display:flex;align-items:center;gap:8px;border-radius:var(--r2);background:#fff;color:var(--ink3)}
+.nav .mm .ms label svg.lucide{width:18px;height:18px}
+.nav .mm .ms input{flex:1;min-width:0;border:0;outline:0;background:none;font:400 14px/20px var(--body);color:var(--ink)}
+.nav .mm .ms>span{background:none;color:#fff;padding:0;height:auto;margin-top:12px}
+.nav .ni .mc,.nav .ni .mf{opacity:0;transform:translateY(6px);transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.2,1)}
+.nav .ni.open .mc,.nav .ni.open .mf{opacity:1;transform:none}
+.nav .ni.open .mc:nth-child(2){transition-delay:.04s}
+.nav .ni.open .mc:nth-child(3){transition-delay:.08s}
+.nav .ni.open .mf{transition-delay:.1s}
+@media (prefers-reduced-motion:reduce){
+.nav .ni .mc,.nav .ni .mf,.nav .mm{transition:none}
+}
+.util .ux{display:inline-flex;align-items:center;gap:6px;color:#C9D3CF}
+.util .ux:hover{color:#fff}
+.util .usep{width:1px;height:16px;background:rgba(255,255,255,.2)}
+.util .lang{display:inline-flex;gap:8px}
+.util .lang .on{color:#fff;font-weight:600}
+@media (min-width:1025px){
+.cols.c5{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:32px!important}
+}
+.btn{border-radius:24px!important}
+.hd .btn{border-radius:24px!important}
+.btn-line{box-shadow:inset 0 0 0 1px #B9D0C6}
+:is(.btn,.seg button,.leaf,.lane,.mc button,.mi,.es,.card):focus-visible{outline:2px solid var(--g600);outline-offset:2px}
+.mg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px;justify-items:center}
+.mg span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:20px}
+body{padding-bottom:0}
+.ft.sec{margin-top:160px;border-radius:0}
+.ft>*{padding-left:max(24px,calc(50% - 576px))!important;padding-right:max(24px,calc(50% - 576px))!important}
+.ft .cols.c5{padding-left:max(24px,calc(50% - 576px))!important;padding-right:max(24px,calc(50% - 576px))!important}
+.gr{--gm:#0E7F58;--gx:#E3273D;width:fit-content;max-width:100%;background:linear-gradient(100deg,var(--hi,var(--ink)) 0%,var(--hi,var(--ink)) 34%,var(--gm) 44%,var(--gx) 50%,var(--gm) 56%,var(--hi,var(--ink)) 66%,var(--hi,var(--ink)) 100%) 100% 0/300% 100% no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.gr.grl{--gm:#6FD3A2;--gx:#FF6B6B}
+.gr.rv{animation:grv 1.8s cubic-bezier(.45,.05,.25,1) forwards}
+@media (prefers-reduced-motion:reduce){
+.gr{animation:none!important;background:none;-webkit-text-fill-color:currentColor}
+}
+:root{--bg-a:#007A5A;--bg-b:#005640;--bg-c:#35E0A4}
+html .btn,html .hd .btn{border-radius:8px!important}
+@supports (corner-shape:squircle){
+html .btn,html .hd .btn{border-radius:11px!important;corner-shape:squircle}
+}
+html .btn-g{color:#fff!important;border:0;background:radial-gradient(70% 78% at 50% 138%,var(--bg-c) 0%,rgba(53,224,164,.5) 42%,rgba(53,224,164,0) 100%),linear-gradient(180deg,var(--bg-a),var(--bg-b))!important;background-size:100% 100%!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 0 1px rgba(0,54,40,.35),0 1px 2px rgba(0,61,46,.28),0 6px 12px -6px rgba(0,106,78,.5)!important}
+html .btn-line{background:linear-gradient(180deg,#fff 40%,#EDF7F2)!important;box-shadow:inset 0 0 0 1px #B9D0C6,0 1px 2px rgba(0,61,46,.08)!important}
+html .btn-line:hover{box-shadow:inset 0 0 0 1px var(--g600),0 1px 2px rgba(0,61,46,.1)!important}
+html :is(.btn-g,.btn-red,.sb-go,.rp .btn-w){transition:filter .2s,transform .15s}
+html :is(.btn-g,.btn-red,.sb-go,.rp .btn-w):hover{filter:saturate(1.15)}
+html :is(.btn,.sb-go):active{transform:translateY(1px)}
+html .btn-g svg.lucide{color:#fff!important;stroke:#fff!important}
+html :is(.btn,.sb-go,.sb-pick,.car button,.mini .b),html :is(.btn,.sb-go,.sb-pick,.mini .b) *{text-shadow:none!important}
+html .btn-line:hover{filter:none}
+@media (prefers-reduced-motion:reduce){
+html :is(.btn,.sb-go):active{transform:none}
+}
+:root{--canvas:#F7F8FA}
+html .sec{margin-top:48px}
+html footer.ft.sec{margin-top:96px!important}
+html .nav .mm .mf>span{width:auto!important;height:40px!important;white-space:nowrap;padding:0 16px!important;display:inline-flex!important;color:#fff!important;border-radius:8px!important;font:600 14px/20px var(--body)!important;background:radial-gradient(70% 78% at 50% 138%,var(--bg-c) 0%,rgba(53,224,164,.5) 42%,rgba(53,224,164,0) 100%),linear-gradient(180deg,var(--bg-a),var(--bg-b))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 0 1px rgba(255,255,255,.14),0 1px 2px rgba(0,0,0,.3)}
+html .nav .mm .mf>span svg{color:#fff!important;stroke:#fff!important}
+@supports (corner-shape:squircle){
+html .nav .mm .mf>span{border-radius:11px!important;corner-shape:squircle}
+}
+@keyframes grv{from{background-position:100% 0}to{background-position:0 0}}
+/* ===== e-Return page, everything scoped under .pg ===== */
+.pg{--g:#006A4E;--gd:#004D39;--gt:#E3F2EC;--ink3:#5F6D67;--panel:#F3F4F6;--deep:#141E1B;
+ --gphone:linear-gradient(150deg,#CDF5E2 0%,#97BBAE 26%,#5E7871 52%,#33423F 78%,#202927 100%);
+ --gcalc:linear-gradient(165deg,#CDF5E2 0%,#A9D9C4 24%,#4E7366 50%,#26332F 72%,#1A2220 100%);
+ --ghero:linear-gradient(90deg,rgba(14,24,21,.92) 0%,rgba(14,24,21,.86) 55%,rgba(14,24,21,.5) 80%,rgba(14,24,21,0) 100%),linear-gradient(215deg,#CDF5E2 0%,#97BBAE 20%,#5E7871 42%,#33423F 66%,#202927 100%)}
+.pg ul,.pg ol{list-style:none}.pg img{display:block}
+:where(.pg) :where(button){font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.pg [hidden]{display:none!important}
+.pg :is(a,button,input):focus-visible{outline:2px solid var(--g);outline-offset:2px;border-radius:4px}
+.pg .lat{font-family:Inter,'Noto Sans Bengali',sans-serif}
+.pg .card{background:#fff;border-radius:8px;padding:36px}
+.pg h2{font:400 32px/44px 'Tiro Bangla',serif}.pg h3{font:400 24px/32px 'Tiro Bangla',serif}.pg h4{font-size:17px;line-height:24px;font-weight:600}
+.pg .sub{color:var(--ink2);line-height:24px;margin-top:8px}
+.pg .top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:32px}.pg .acts{display:flex;gap:8px}
+.pg .btn{border:0;cursor:pointer;white-space:nowrap}.pg .btn.lg{height:48px;padding:0 24px;font-size:16px;line-height:24px}
+.pg .btn-o{height:40px;padding:0 16px;font-size:14px;line-height:20px;font-weight:600;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45);transition:background .2s}.pg .btn-o:hover{background:rgba(255,255,255,.1)}
+.pg .btn-o:focus-visible,.pg .hero :focus-visible{outline-color:#CDF5E2}
+.pg .go{display:inline-flex;align-items:center;gap:8px;color:var(--gd);font-weight:600;font-size:15px;line-height:24px}.pg .go svg{width:16px;height:16px;transition:transform .2s}.pg .go:hover svg{transform:translateX(3px)}.pg .go:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.pg .ck{display:grid;grid-template-columns:20px 1fr;gap:8px;font-size:15px;line-height:24px;color:var(--ink2);padding:6px 0}.pg .ck svg{color:var(--g);width:20px;height:20px;margin-top:2px}
+.pg .pan{background:var(--panel);border-radius:8px;padding:24px}
+.pg .mt{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pg .kick{font-size:14px;line-height:20px;font-weight:600;color:var(--gd)}
+.pg .site{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:var(--ink3)}.pg .site svg{width:16px;height:16px}
+
+.pg .crumb{height:48px}.pg .crumb ol{display:flex;gap:8px;align-items:center;height:48px;font-size:14px;line-height:20px;color:var(--ink3)}.pg .crumb li{display:flex;gap:8px;align-items:center}.pg .crumb svg{width:14px;height:14px}.pg .crumb a:hover{color:var(--gd);text-decoration:underline;text-underline-offset:4px}.pg .crumb [aria-current]{color:var(--ink);font-weight:600}
+
+/* 1 start */
+.pg .hero{display:grid;grid-template-columns:minmax(0,788fr) minmax(0,400fr);gap:12px}
+.pg .hL{position:relative;border-radius:8px;overflow:hidden;background:var(--ghero);color:#fff;padding:48px 56px;min-height:480px;display:flex;flex-direction:column}.pg .hL>:not(.mt){position:relative}
+.pg .pill{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:20px;font-weight:500;color:#D5E8E0}.pg .pill i{width:8px;height:8px;background:#F42A41}.pg .pill b{color:#fff;font-weight:600}.pg .pill span{white-space:pre}
+.pg h1{font:400 40px/52px 'Tiro Bangla',serif;margin-top:20px}.pg .hL .sub{color:#B5CEC4}
+.pg .facts{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;max-width:600px;margin-top:28px}.pg .facts div{border-top:1px solid rgba(185,217,204,.24);padding:12px 0}.pg .facts dt{font-size:14px;line-height:20px;color:#B5CEC4}.pg .facts dd{font-weight:600;line-height:24px}
+.pg .jump{display:flex;gap:8px;margin-top:auto;padding-top:24px;flex-wrap:wrap}.pg .jump a{display:flex;align-items:center;height:32px;padding:0 12px;border-radius:6px;font-size:14px;line-height:20px;font-weight:500;color:#D5E8E0;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(185,217,204,.18);transition:background .2s}.pg .jump a:hover{background:rgba(255,255,255,.14);color:#fff}
+.pg .hR{position:relative;border-radius:8px;overflow:hidden;color:#fff;padding:28px;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(14,24,21,.72) 0%,rgba(14,24,21,.12) 38%,rgba(14,24,21,.3) 55%,rgba(14,24,21,.94) 86%),url(img/p-vendor.jpg) 50% 0/cover}
+.pg .hR h2{font-size:28px;line-height:40px}.pg .hR .two{margin-top:auto;display:grid;gap:8px}.pg .hR .btn{width:100%;height:48px;font-size:15px}.pg .hR .btn-g{height:56px;font-size:17px}.pg .hR .btn-o{background:rgba(14,24,21,.5)}.pg .hR .btn-o:hover{background:rgba(14,24,21,.72)}.pg .hR .site{color:#D5E8E0;justify-content:center;margin-top:4px}
+
+/* 2 who and when */
+.pg .duo{display:grid;grid-template-columns:minmax(0,693fr) minmax(0,495fr);gap:12px}
+.pg .who{margin-top:24px}.pg .who li{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}.pg .who li:first-child{border:0;padding-top:0}.pg .who svg{color:var(--g);width:24px;height:24px}.pg .who b{display:block;font-weight:600;line-height:24px}.pg .who small{display:block;font-size:15px;line-height:24px;color:var(--ink2)}
+.pg .ex{margin-top:16px;padding:20px 24px}.pg .ex ul{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;margin-top:8px;font-size:15px;line-height:24px;color:var(--ink2)}.pg .ex p{font-size:14px;line-height:20px;color:var(--ink3);margin-top:12px}
+.pg .sure{margin-top:20px}
+.pg .tm{position:relative;overflow:hidden;border-radius:8px;background:var(--gcalc);padding:36px;color:#0F2A22;display:flex;flex-direction:column}.pg .tm>:not(.mt){position:relative}.pg .tm h2{font-size:28px;line-height:40px}
+.pg .bands{background:#fff;border-radius:6px;padding:8px 20px;margin-top:24px;color:var(--ink)}.pg .bands li{display:grid;grid-template-columns:128px 1fr auto;gap:12px;padding:12px 0;border-top:1px solid #E9EEEB;font-size:15px;line-height:24px;color:var(--ink2);align-items:start}.pg .bands li:first-child{border:0}.pg .bands b{display:block;color:var(--ink);font-weight:600}.pg .bands small{display:block;font-size:14px;line-height:20px;color:var(--ink3)}.pg .bands em{font-style:normal;font-size:14px}.pg .bands .past,.pg .bands .past b{color:var(--ink3)}.pg .bands .cur>span{color:var(--ink);font-weight:600}.pg .bands .cur em{background:#D41F36;color:#fff;font-size:13px;line-height:20px;font-weight:600;padding:2px 8px;border-radius:2px}
+.pg .ft-r{margin-top:auto;padding-top:24px;display:flex;justify-content:flex-end}
+
+/* 3 documents */
+.pg .docs{display:grid;grid-template-columns:minmax(0,1fr) 368px;gap:48px}
+.pg .dl{margin-top:16px}.pg .dl li{border-top:1px solid var(--line);position:relative}.pg .dl li:first-child{border:0}.pg .dl li:first-child label{padding-top:0}
+.pg .dl label{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;padding:12px 0;line-height:24px;cursor:pointer}.pg .dl b{font-weight:600;display:block}.pg .dl small{display:block;font-size:14px;line-height:20px;color:var(--ink3)}
+.pg .dl input{position:absolute;opacity:0;width:24px;height:24px;cursor:pointer}.pg .dl .bx{width:24px;height:24px;display:grid;place-items:center;border-radius:4px;color:var(--g)}.pg .dl .bx::before{content:"";width:20px;height:20px;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1.5px #7B9187;grid-area:1/1;transition:opacity .15s}.pg .dl .bx svg{grid-area:1/1;width:24px;height:24px;opacity:0;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .3s}
+.pg .dl label:hover .bx::before{box-shadow:inset 0 0 0 1.5px var(--g)}.pg .dl input:checked+.bx::before{opacity:0}.pg .dl input:checked+.bx svg{opacity:1;stroke-dashoffset:0}.pg .dl input:focus-visible+.bx{outline:2px solid var(--g);outline-offset:1px}
+.pg .pk{position:relative;border-radius:8px;overflow:hidden;background:var(--gcalc);padding:24px;color:#0F2A22;display:flex;flex-direction:column}.pg .pk>:not(.mt){position:relative}.pg .shs{display:none}.pg .sum .n{font:400 28px/40px 'Tiro Bangla',serif}
+.pg .bar7{display:flex;gap:6px;margin-top:12px}.pg .bar7 i{height:4px;flex:1;border-radius:2px;background:#fff;transition:background .25s}.pg .bar7 i.y{background:var(--g)}
+
+/* 4 steps */
+.pg .steps{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:24px}.pg .steps>li{position:relative}.pg .steps>li::before{content:"";position:absolute;left:32px;right:0;top:15px;height:2px;background:#DDE4E1;transition:background .25s}.pg .steps>li:last-child::before{display:none}.pg .steps>.done::before{background:var(--g)}
+.pg .steps>li>button{display:block;width:100%;padding-right:16px}.pg .steps .no{position:relative;width:32px;height:32px;border-radius:50%;background:var(--gt);color:#005C44;font-weight:600;font-size:15px;line-height:20px;display:grid;place-items:center;transition:background .25s,color .25s}.pg .steps>li>button:hover .no{background:#CDE8DD}.pg .steps>.sel .no{background:var(--g)!important;color:#fff}.pg .steps>li>button b{display:block;font-weight:600;line-height:24px;margin-top:12px}.pg .steps>.sel>button b{color:var(--g)}.pg .steps>li>button small{display:block;font-size:14px;line-height:20px;color:var(--ink3)}
+.pg .stage{display:grid;grid-template-columns:minmax(0,440fr) minmax(0,676fr);gap:12px}.pg .stage .pan{display:flex;flex-direction:column}.pg .stage h3{margin-bottom:12px}
+.pg .keep{margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}.pg .keep p{font-size:15px;line-height:24px;color:var(--ink2);margin:4px 0 16px}
+.pg .scr{position:relative;overflow:hidden;border-radius:8px;background:var(--gphone);height:376px;padding:36px 48px 0}
+.pg .win{position:relative;background:#fff;border-radius:10px 10px 0 0;height:100%;box-shadow:0 24px 48px -16px rgba(0,0,0,.45);overflow:hidden}.pg .wb{height:44px;background:#F3F5F4;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;line-height:20px;color:var(--ink2);border-bottom:1px solid var(--line)}.pg .wb span{display:flex;gap:8px;align-items:center}.pg .wb svg{width:14px;height:14px}
+.pg .wc{padding:24px}.pg .wh{display:flex;justify-content:space-between;align-items:center}.pg .wh b{font:400 22px/32px 'Tiro Bangla',serif}.pg .wh span{font-size:14px;color:var(--g);font-weight:600}
+.pg .bar4{display:flex;gap:6px;margin-top:12px}.pg .bar4 i{height:4px;flex:1;border-radius:2px;background:#DDE4E1}.pg .bar4 i.y{background:var(--g)}
+.pg .ff{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.pg .ff small{display:block;font-size:14px;line-height:20px;color:var(--ink3)}.pg .ff span{height:44px;border-radius:6px;background:#F7F9F8;box-shadow:inset 0 0 0 1px var(--line);padding:0 12px;display:flex;align-items:center;margin-top:4px;line-height:24px}.pg .ff .fo{box-shadow:inset 0 0 0 2px var(--g);background:#fff}
+.pg .ways{display:grid;gap:8px;margin-top:16px}.pg .ways li{border-radius:8px;box-shadow:inset 0 0 0 1px var(--line);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;font-size:15px;line-height:24px;font-weight:600}.pg .ways .fo{box-shadow:inset 0 0 0 2px var(--g)}.pg .ways span{display:flex;gap:12px;align-items:center;font-weight:600}.pg .ways span.dn{color:var(--g);font-size:14px;gap:8px}.pg .ways img{height:20px;width:auto;max-width:36px}.pg .ways svg{width:16px;height:16px}
+.pg .okk{display:flex;gap:12px;align-items:center;margin-top:16px;font-size:15px;line-height:24px;color:var(--ink2)}.pg .okk svg{color:var(--g);width:24px;height:24px}
+.pg .end{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.pg .stage.in .win{animation:rise .45s cubic-bezier(.2,.7,.2,1)}@keyframes rise{from{transform:translateY(28px)}}
+
+/* 5 help */
+
+
+
+.pg .ic{position:relative;width:48px;height:48px;display:grid;place-items:center;color:#4F7468}.pg .ic .frm{position:absolute;inset:0;width:48px;height:48px}.pg .ic .lucide{width:18px;height:18px}
+
+.pg .fb{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:12px;padding:20px 36px;min-height:80px}
+.mbar,.mnu,.mpan{display:none}
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,16px);background:#141716;color:#fff;border-radius:8px;padding:12px 20px;font-size:15px;line-height:24px;opacity:0;visibility:hidden;transition:.25s;z-index:90;max-width:calc(100vw - 32px)}.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* smaller screens: the shell of Version 3 is desktop only, so it gets its own small layout here */
+@media (max-width:1279px){
+ body{min-width:0}.wrap{width:auto;margin:0 24px}
+ header.hd .nav,header.hd .box>.btn{display:none}
+ .mnu{display:grid;place-items:center;width:48px;height:48px;border:0;background:none;color:var(--ink);cursor:pointer;margin-left:auto;border-radius:8px}.mnu svg.lucide{width:24px!important;height:24px!important}
+ .mpan.on{display:block;position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:8px;box-shadow:0 24px 48px -16px rgba(0,0,0,.35);padding:8px 20px;max-height:calc(100dvh - 180px);overflow:auto;overscroll-behavior:contain;z-index:60}
+ .mpan summary{display:flex;justify-content:space-between;align-items:center;min-height:52px;font-weight:600;cursor:pointer;list-style:none}.mpan summary::-webkit-details-marker{display:none}.mpan summary svg{transition:transform .2s}.mpan [open] summary svg{transform:rotate(180deg)}.mpan details+details{border-top:1px solid var(--line)}.mpan h5{font-size:14px;line-height:20px;color:#006A4E;font-weight:600;margin:12px 0 4px}.mpan h5 svg{display:none}.mpan details a{display:flex;align-items:center;min-height:44px;font-size:15px;line-height:24px;color:var(--ink2)}.mpan details>div{padding-bottom:12px}
+ header.hd .box{position:relative}
+}
+@media (max-width:1023px){
+ .util .ux,.util .usep{display:none!important}.util .l span{white-space:nowrap}
+ .pg .hero,.pg .duo,.pg .stage,.pg .hg{grid-template-columns:minmax(0,1fr)}.pg .docs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pg .sum{grid-column:1/-1;min-height:0}.pg .hL{min-height:0}.pg .hR{min-height:400px;background-size:auto,cover}
+}
+@media (max-width:767px){
+ html{scroll-padding-top:80px}html .sec{margin-top:32px}
+ .wrap{margin:0 12px}.util .ux,.util .usep,.util .l span{font-size:12px}.util .r .ux,.util .r .usep{display:none}.util .wrap{gap:8px}.util .l{min-width:0}.util .l span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.util .r{gap:12px!important;flex:none}.util .r button{min-height:40px}
+ header.hd .box{height:64px;padding:0 4px 0 12px}header.hd .brand img{width:36px;height:36px}header.hd .brand b{font-size:18px;line-height:24px}header.hd .brand small{display:none}
+ .pg .card{padding:20px 16px}.pg h2{font-size:26px;line-height:36px}.pg h1{font-size:30px;line-height:42px;margin-top:12px}
+ .pg .crumb,.pg .crumb ol{height:40px}
+ .pg .hL{padding:24px 20px 12px}.pg .facts{grid-template-columns:1fr;margin-top:20px}.pg .jump{display:none}
+ .pg .hR{min-height:0;background:#fff;color:var(--ink);padding:20px 16px}.pg .hR h2{font:600 17px/24px 'Noto Sans Bengali',sans-serif}.pg .hR .dsk{display:none}.pg .hR .mb{display:block!important}.pg .hR .two{margin-top:12px}.pg .hR .btn{height:48px!important;font-size:16px!important}
+ html .pg .hR .btn{background:linear-gradient(180deg,#fff 40%,#EDF7F2)!important;color:var(--gd)!important;box-shadow:inset 0 0 0 1px #B9D0C6,0 1px 2px rgba(0,61,46,.08)!important}html .pg .hR .btn svg.lucide{color:var(--gd)!important;stroke:var(--gd)!important}.pg .hR .site{color:var(--ink3)}
+ .pg .ex{padding:16px}.pg .ex ul{grid-template-columns:1fr}.pg .sure .go{min-height:44px}
+ .pg .tm{padding:24px 16px 20px}.pg .bands{padding:4px 16px}.pg .bands li{grid-template-columns:1fr auto;gap:4px 12px}.pg .bands li>div{grid-column:1/-1;grid-row:2}.pg .tm .btn{height:48px}
+ .pg .top{display:block;margin-bottom:20px}.pg .docs{grid-template-columns:1fr;gap:8px}.pg .dl label{padding:12px 0}.pg .sum{order:-1}.pg .pk{padding:20px 16px}.pg #prn{min-height:44px}
+ 
+ .pg .steps{display:block;margin:0}.pg .steps>li{padding-bottom:12px}.pg .steps>li::before{left:15px;right:auto;top:32px;bottom:0;width:2px;height:auto}.pg .steps>li>button{display:grid;grid-template-columns:32px 1fr;gap:0 12px;padding:0;min-height:48px;align-items:start}.pg .steps>li>button b{margin:4px 0 0}.pg .steps>li>button small{grid-column:2}
+ .pg .steps .stage{margin:8px 0 12px 44px}.pg .stage{gap:8px}.pg .stage .pan{padding:16px}.pg .stage h3{display:none}.pg .keep{margin-top:12px}.pg .keep p{margin-bottom:4px}.pg .keep .go{min-height:44px}
+ .pg .scr{height:auto;padding:16px 12px 0}.pg .win{height:auto}.pg .wb{padding:0 12px;font-size:13px}.pg .wc{padding:16px 12px 20px}.pg .ff{gap:12px 8px}.pg .ff span{padding:0 8px;font-size:14px}.pg .ff small{font-size:13px}.pg .ways li{padding:10px 12px;gap:8px}
+ .pg .end{display:none}.pg #steps>.acts{display:grid;gap:8px;margin-top:4px}.pg #steps>.acts .btn{height:48px;font-size:16px}
+ .pg .pill .wd{display:none}.pg .crumb a{display:flex;align-items:center;min-height:44px}.pg .dl li:first-child label{min-height:44px}header.hd .brand,.ft .brand{min-height:44px}.ft .fsoc a{width:44px!important;height:44px!important}
+ .pg .ff span{white-space:nowrap}
+ 
+ 
+ .pg .fb{padding:16px;flex-wrap:wrap;margin-top:8px}.pg .fb .btn{height:44px}
+ html footer.ft.sec{margin-top:48px!important;padding-left:16px;padding-right:16px;padding-bottom:104px}.ft .base,.ft .gov2,.ft .flegal{flex-wrap:wrap}
+ .ft .ftop,.ft .cols,.ft .gov2,.ft .base{width:auto!important;margin-left:0!important;margin-right:0!important}
+ .ft .cols a,.ft .gov2 a,.ft .flegal a{min-height:44px;display:inline-flex;align-items:center}
+ .mbar{display:grid;grid-template-columns:48px 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;box-shadow:0 -1px 0 var(--line),0 -12px 24px -16px rgba(0,0,0,.25);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}.mbar .btn{height:48px;font-size:16px;padding:0 8px;border:0;cursor:pointer}
+ .toast{bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){.pg *,.toast{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{body>*:not(main),.pg>*:not(#docs),.pg .nt,.pg .tn,.pg .pr,.pg .sum,.pg #docs.some .dl li:has(:checked),.pg #docs.some .dg>div:not(:has(input:not(:checked))){display:none!important}.pg .docs{display:block}body{background:#fff}.pg .pan{box-shadow:inset 0 0 0 1px #ccc}}
+/* round w: fraud warning inside the footer */
+.ft .fsafe{display:flex;align-items:center;gap:8px;padding-top:24px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft .fsafe>svg.lucide{width:24px;height:24px;color:#FF8A96;flex:none;margin-right:8px}
+.ft .fsafe .tx{flex:1}
+.ft .fsafe .tx b{display:block;font-size:16px;line-height:24px;font-weight:600;color:#fff}
+.ft .fsafe .tx small{display:block;font-size:14px;line-height:20px;color:#A9B6B1}
+.ft .fsafe .fsL{background:rgba(255,255,255,.06);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.ft .fsafe .fsL:hover{background:rgba(255,255,255,.12)}
+html .btn-red{color:#fff!important;background:radial-gradient(70% 78% at 50% 138%,#FF8A94 0%,rgba(255,138,148,.45) 38%,rgba(255,138,148,0) 100%),linear-gradient(180deg,#D41F36,#AD1228)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 0 1px rgba(90,6,18,.3),0 1px 2px rgba(120,10,26,.28),0 6px 12px -6px rgba(200,24,48,.5)!important}
+html .btn-red svg.lucide{color:#fff!important;stroke:#fff!important}
+@media (max-width:767px){.ft .fsafe{flex-wrap:wrap;gap:8px;align-items:flex-start}.ft .fsafe .tx{flex:1 0 calc(100% - 48px)}.ft .fsafe .tx small{margin-top:4px}.ft .fsafe .btn{flex:1 1 0;height:48px;padding:0 8px;margin-top:8px;white-space:nowrap;justify-content:center}}
+
+/* consistency with the homepage: one arrow (16px, 2px line), one corner (8px), one compact button height on desktop */
+html body :is(.btn,.go,.mf) svg.lucide,html #help svg.lucide-chevron-down{width:16px!important;height:16px!important;stroke-width:2px!important}
+html body .btn,html body .hd .btn,html body .nav .mm .mf>span,html #start a:not(.btn),html .bands,html body footer.ft :is(.fsoc,.fhot)>a{border-radius:8px!important;corner-shape:round!important}
+@media (min-width:768px){html #steps .btn.lg{height:40px!important;min-height:40px!important;padding:0 16px!important;font-size:14px!important;line-height:20px!important}}
+
+/* menu items: text and chevron sit in the middle of the hover card */
+html body .nav .mm .mc a{padding:5px 10px 3px;font-size:14px;line-height:20px}
+html body .nav .mm .mc a::after{width:5px;height:5px;border-width:1.25px 1.25px 0 0;transform:translate(-6px,-1px) rotate(45deg)}
+html body .nav .mm .mc a:hover::after{transform:translate(-2px,-1px) rotate(45deg)}
+
+/* footer: 64px above, content on the same edge as the cards */
+@media (min-width:1200px){html body footer.ft.sec{margin-top:64px!important}}
+@media (min-width:1200px){html body footer.ft>*,html body footer.ft .cols.c5{padding-left:max(24px,calc(50% - 600px))!important;padding-right:max(24px,calc(50% - 600px))!important}}
+
+/* section containers: 32px inside, the same as the homepage (phone sizes unchanged) */
+@media (min-width:768px){.pg .card,.pg .tm{padding:32px}.pg .card.fb{padding:20px 32px}}
+
+/* placeholder grey: the same in Safari and Chrome */
+:where(input)::placeholder{color:#757575;opacity:1}
+
+/* hero, desktop: no laptop line, three facts in one row */
+@media (min-width:1024px){.pg .facts{grid-template-columns:repeat(3,1fr);gap:0 24px;max-width:none;margin-top:40px}.pg .facts div:first-child{display:none}.pg .facts dd{white-space:nowrap}}
+
+/* four steps on desktop: phone preview brought from Version 3 */
+.pg .fx,.pg .acts2{display:none}
+@media (min-width:1024px){
+.pg #steps>.top,.pg #stp,.pg #stages,.pg #steps .end>.site{display:none}.pg .acts2{display:flex;gap:8px}
+.pg .fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,680px);gap:40px;margin-bottom:24px}.pg .fxL{display:flex;flex-direction:column}
+.pg .sxs{list-style:none;margin:auto 0 0;padding:0;display:grid;grid-auto-rows:72px}.pg .sxs>li:last-child{height:56px}
+.pg .sx{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:16px;align-content:start;width:100%;height:100%;text-align:left;border-radius:8px}
+.pg .sx .num{position:relative;z-index:1;grid-row:1/3;width:32px;height:32px;border-radius:50%;background:#E9EDEB;color:var(--ink);display:grid;place-items:center;font-weight:600;font-size:15px;line-height:20px;transition:background .4s,color .4s,transform .4s cubic-bezier(.2,1.35,.4,1)}
+.pg .sx:hover .num{background:#CDE8DD}.pg .sx b{font-size:18px;line-height:24px;font-weight:600;transition:color .3s}.pg .sx small{font-size:15px;line-height:24px;color:var(--ink3)}
+.pg .sx.done .num{background:#E3F2EC;color:#005C44}.pg .sx.on .num{background:#006A4E;color:#fff;transform:scale(1.1)}.pg .sx.on b{color:#005C44}
+.pg .sx.on .num::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 2px #006A4E;animation:sxp 1.8s ease-out infinite}@keyframes sxp{from{transform:scale(1);opacity:.6}to{transform:scale(1.5);opacity:0}}
+.pg .sx .run{position:absolute;left:15px;top:16px;bottom:-16px;width:2px;background:#DCE4E0}.pg .sxs>li:last-child .run{display:none}.pg .sx .run i{display:block;position:relative;width:100%;height:0;background:#006A4E;border-radius:2px}.pg .sx.on .run i::after{content:"";position:absolute;left:50%;bottom:-4px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#006A4E;box-shadow:0 0 0 4px rgba(0,106,78,.16)}
+.pg .flowR{position:relative;height:392px;border-radius:8px;overflow:hidden;background:var(--gphone)}
+.pg .flowR .dev{position:absolute;right:40px;bottom:0;padding:3px 3px 0;border-radius:47px 47px 0 0;background:linear-gradient(90deg,#3B4441 0%,#B8C2BE 3%,#6E7874 7%,#2C3431 18%,#262D2B 82%,#6E7874 93%,#B8C2BE 97%,#3B4441 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 0 0 1px rgba(0,0,0,.35),0 36px 70px -24px rgba(4,20,14,.7),0 14px 24px -12px rgba(4,20,14,.45),-24px 30px 60px -30px rgba(4,20,14,.35)}
+.pg .kb{position:absolute;width:3px;border-radius:2px 0 0 2px;background:linear-gradient(90deg,#2A312F,#9AA4A0 60%,#4A5350);left:-3px}.pg .k1{top:96px;height:26px}.pg .k2{top:142px;height:50px}.pg .k3{top:202px;height:50px}.pg .k4{left:auto;right:-3px;top:156px;height:76px;border-radius:0 2px 2px 0;background:linear-gradient(90deg,#4A5350,#9AA4A0 40%,#2A312F)}
+.pg .glare{position:absolute;inset:11px 11px 0;border-radius:36px 36px 0 0;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.06) 22%,transparent 23%,transparent 100%);mix-blend-mode:screen}
+.pg .phn{width:304px;height:356px;box-sizing:border-box;border:8px solid #070A09;border-bottom:0;border-radius:44px 44px 0 0;padding:12px 16px 0;background:#F3F6F4;overflow:hidden}
+.pg .sbr{display:flex;justify-content:space-between;align-items:center;height:28px;padding:0 10px;font-size:13px;line-height:20px;font-weight:600}.pg .isl{width:88px;height:26px;border-radius:13px;background:#0B0F0E}.pg .si{display:flex;gap:4px;align-items:center}.pg .si svg.lucide{width:14px;height:14px;stroke-width:2.25}
+.pg .phn .ah{display:flex;align-items:center;gap:8px;margin-top:8px}.pg .ah img{width:28px;height:28px}.pg .ah b{font:400 18px/28px 'Tiro Bangla',serif}.pg .ah em{margin-left:auto;font-style:normal;font-weight:600;font-size:12px;line-height:16px;color:#005C44}
+.pg .phn .url{display:flex;gap:6px;align-items:center;margin-top:8px;padding:4px 8px;background:#fff;border-radius:6px;box-shadow:inset 0 0 0 1px #E3E9E6;font-size:12px;line-height:16px;color:var(--ink2);white-space:nowrap}.pg .url svg.lucide{width:12px;height:12px;color:#006A4E}.pg .url .pv{margin-left:auto;color:var(--ink3);font-size:11px}
+.pg .pb{display:flex;gap:6px;margin-top:12px}.pg .pb i{flex:1;height:4px;border-radius:2px;background:#DAE2DE;transition:background .3s}.pg .pb i.on{background:#006A4E}
+.pg .mini{display:flex;flex-direction:column;gap:4px;margin-top:12px;padding:12px 16px 16px;background:#fff;border-radius:12px;box-shadow:inset 0 0 0 1px #E6ECE9;animation:pop .35s ease}.pg .mini[hidden],.pg .dc[hidden]{display:none}@keyframes pop{from{transform:translateY(8px);opacity:0}}
+.pg .mini small{font-size:12px;line-height:16px;font-weight:500;color:var(--ink2);margin-top:8px}.pg .mini>small:first-child{margin-top:0}
+.pg .mini .f{height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-radius:8px;background:#F7F9F8;box-shadow:inset 0 0 0 1px #E3E9E6;font-size:14px;line-height:20px;font-weight:500}.pg .mini .f+.f{margin-top:4px}.pg .mini .f.ok{background:#F3FAF6;box-shadow:inset 0 0 0 1px #9FCDB8}.pg .mini .f.fo{background:#fff;box-shadow:inset 0 0 0 1.5px #006A4E}.pg .mini .f svg.lucide{width:16px;height:16px;color:#006A4E}
+.pg .mini .btn{height:40px;width:100%;margin-top:12px;font-size:14px;line-height:20px;pointer-events:none}
+.pg .mini .pays{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pg .mini .pay{position:relative;display:flex;align-items:center;gap:8px;height:36px;padding:0 8px;border-radius:8px;box-shadow:inset 0 0 0 1px #E3E9E6;font-size:13px;line-height:20px;font-weight:500}.pg .pay>span{width:24px;height:24px;border-radius:6px;box-shadow:inset 0 0 0 1px #EDF1EF;display:grid;place-items:center;overflow:hidden}.pg .pay img{width:20px;height:20px;object-fit:contain}.pg .pay.cd img{height:9px}.pg .pay.on{background:#F3FAF6;box-shadow:inset 0 0 0 1.5px #006A4E;font-weight:600}.pg .pay.on::after{content:"";position:absolute;right:8px;top:11px;width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23006A4E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.pg .okr{display:flex;align-items:center;gap:8px}.pg .okr svg.lucide{width:24px;height:24px;color:#006A4E}.pg .okr b{font:400 18px/28px 'Tiro Bangla',serif}
+.pg #pdet{position:absolute;left:32px;bottom:0;width:336px}
+.pg .dc{background:#fff;border-radius:8px 8px 0 0;padding:24px 52px 24px 24px;min-height:332px;box-sizing:border-box;display:flex;flex-direction:column;animation:pop .35s ease}.pg .dc h3{font-size:20px;line-height:28px}.pg .dc ul{list-style:none;margin:12px 0 0;padding:16px 0 0;border-top:1px solid #DAE2DE;display:grid;gap:8px}.pg .dc li{font-size:14px;line-height:20px}
+.pg .dc .kp{margin-top:auto;padding-top:16px;font-size:14px;line-height:20px}.pg .dc .kp p{color:var(--ink2);margin:0 0 8px}
+}
+@media (min-width:1024px) and (max-width:1199px){.pg .fx{grid-template-columns:minmax(0,1fr) minmax(0,632px);gap:24px}.pg #pdet{left:20px;width:312px}.pg .dc{padding:20px 44px 20px 20px}.pg .flowR .dev{right:24px}}
+.pg .an .in>p{margin-top:8px}
+/* the call card keeps its height and stays in view while the long list is open */
+@media (min-width:1024px){.pg .hcp.stick{align-self:start;position:sticky;top:112px}}
+@media (max-width:1023px){.pg .hcp{height:auto!important}}
+/* four steps: phone cropped just under the form, tighter card */
+.pg .mini .am{margin-top:8px}.pg .mini .am span{font-size:12px;line-height:16px;color:var(--ink2)}.pg .mini .okr{margin-bottom:12px}
+.pg .dc ul{gap:12px}.pg .dc .ck{padding:0}.pg .dc .kp{margin-top:16px;border-top:1px solid #DAE2DE}
+@media (min-width:1024px) and (max-width:1199px){.pg .sxs{grid-auto-rows:64px}}
+/* who must file: limits in one band, three one line reasons, then the two quiet rows */
+.pg #who{display:flex;flex-direction:column}
+.pg .lim{display:grid;grid-template-columns:1fr 1fr;margin-top:16px;padding:16px 24px;border-radius:8px;background:var(--gt)}
+.pg .lim>div+div{padding-left:24px;border-left:1px solid #C3DDD2}.pg .lim p{font-size:13px;line-height:20px;color:var(--ink2)}.pg .lim b{display:block;font:400 24px/36px 'Tiro Bangla',serif;color:var(--gd)}
+.pg .why{display:grid;gap:8px;margin-top:32px}.pg .why li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;font-size:15px;line-height:24px;font-weight:400;color:var(--ink)}.pg .why svg{width:20px;height:20px;margin-top:1px;color:var(--g)}
+.pg #who .more{margin:8px 0 32px 32px}.pg #who .more .go{font-size:14px;font-weight:500}
+.pg .opt{margin-top:auto;border-top:1px solid var(--line)}.pg .opt summary{display:flex;align-items:center;justify-content:space-between;min-height:56px;font-size:15px;line-height:24px;font-weight:500;cursor:pointer;list-style:none}.pg .opt summary::-webkit-details-marker{display:none}.pg .opt summary svg{width:20px;height:20px;translate:0 -1px;color:var(--ink3);transition:transform .2s}.pg .opt[open] summary svg{transform:rotate(180deg)}.pg .opt summary:hover{color:var(--gd)}
+.pg .opt ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;font-size:14px;line-height:20px;color:var(--ink2)}.pg .opt p{margin:12px 0 20px;font-size:14px;line-height:20px;color:var(--ink3)}
+.pg .opt li{position:relative;padding-left:14px}.pg .opt li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#7FB5A0}
+.pg .sure{display:flex;align-items:center;gap:12px;margin-top:0;padding-top:20px;border-top:1px solid var(--line);font-size:15px;line-height:24px;color:var(--ink2)}
+/* dates: one white panel, the same row for every date */
+.pg .pnl{flex:1;display:flex;flex-direction:column;margin-top:20px;padding:8px;border-radius:8px;background:#fff;color:var(--ink)}
+.pg .bands{padding:0;margin:0;background:none;border-radius:0}
+.pg .bands li{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 8px;padding:10px 12px 10px 40px;border:0;border-radius:6px;align-items:center;min-height:60px;box-sizing:border-box;font-size:14px;line-height:20px}
+.pg .bands li::before{content:"";position:absolute;left:15px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px #B9CBC3;z-index:1}
+.pg .bands li::after{content:"";position:absolute;left:19px;top:50%;height:100%;width:2px;background:#DCE6E1}.pg .bands li:last-child::after{display:none}
+.pg .bands li>span{grid-column:1;grid-row:1;color:var(--ink)}.pg .bands em{grid-column:2;grid-row:1;justify-self:start;font-size:12px;line-height:20px}.pg .bands li>div{grid-column:3;grid-row:1;text-align:right}
+.pg .bands b,.pg .ex b{font-size:14px;line-height:20px;font-weight:500}.pg .bands small,.pg .ex small{display:block;font-size:12px;line-height:18px;font-weight:400;color:var(--ink3)}
+.pg .bands .past :is(span,b,em){color:var(--ink3);font-weight:400}.pg .bands .past::before{background:#B9CBC3}
+.pg .bands .cur{background:var(--gt)}.pg .bands .cur::before{background:#006A4E;box-shadow:0 0 0 4px rgba(0,106,78,.18)}.pg .bands .cur b{color:var(--gd)}.pg .bands .cur small{color:var(--ink2)}.pg .bands .cur em{margin:0;padding:0 8px}
+.pg .pnl .xh{margin:8px 12px 0;padding-top:16px;border-top:1px solid var(--line);font:500 13px/20px 'Noto Sans Bengali',sans-serif;color:var(--gd)}
+.pg .ex{list-style:none;margin:4px 12px 4px;padding:0}.pg .ex li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:8px 0;border:0}.pg .ex p{margin:0;font-size:14px;line-height:20px;color:var(--ink)}.pg .ex b{text-align:right;color:var(--ink)}
+@media (min-width:1024px) and (max-width:1199px){.pg .lim{padding:16px}.pg .lim>div+div{padding-left:16px}.pg .lim b{font-size:22px;line-height:32px}.pg .why li{font-size:14px}}
+@media (max-width:767px){.pg .bands li{min-height:60px}.pg .ex li{gap:12px}.pg .ex b{max-width:120px}.pg .lim{grid-template-columns:1fr;padding:16px}.pg .lim>div+div{margin-top:16px;padding:16px 0 0;border:0;border-top:1px solid #C3DDD2}.pg .why{margin-top:28px}.pg #who .more .go{min-height:44px}.pg #who .more{margin:4px 0 20px 32px}.pg .opt ul{grid-template-columns:1fr}.pg .sure{flex-wrap:wrap;gap:0 12px}.pg .sure .go{min-height:44px}}
+/* Bangla letters sit about 1.4px above the line's middle: bring label, icon and number to one middle line */
+.pg .btn{padding-top:2px;padding-bottom:0}
+.pg .btn svg,.pg .q>.ic,.pg .q>svg,.pg .f.ok svg,.pg .pill>i,.pg .sbr>:not(:first-child),.pg li>svg[data-lucide="chevron-right"],.pg li>.lucide-chevron-right{translate:0 -1px}
+.pg .fb>:first-child{position:relative;top:1px}
+.pg .sure .go{translate:0 -.5px}
+/* keep ready: one tile is both icon and tick; ticked papers rise out of the folder */
+.pg .sum .n{font:400 28px/40px 'Tiro Bangla',serif}
+.pg .dg .dl b{font-size:15px;line-height:24px;font-weight:400;color:var(--ink)}.pg .dg h3{display:flex;align-items:center;gap:16px;font:500 13px/20px 'Noto Sans Bengali',sans-serif;color:var(--gd)}.pg .dg h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.pg .dg{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-content:start}.pg .dg .dl{margin-top:8px}.pg .nt{margin:4px 0 0 26px;font-size:14px;line-height:24px;color:var(--ink3)}.pg .nt .go{font-size:14px;font-weight:500}.pg .dg .dl li{border:0}.pg .dg .dl li label,.pg .dg .dl li:first-child label{grid-template-columns:16px minmax(0,1fr);gap:10px;align-items:center;padding:4px 0;min-height:44px;box-sizing:border-box}
+.pg .c0{--pt:#DDF1E7;--pi:#00603F}.pg .c1{--pt:#E1ECFB;--pi:#24568F}.pg .c2{--pt:#FBE6E9;--pi:#A32438}.pg .c3{--pt:#FDEFCF;--pi:#7C5310}
+.pg .tl{translate:0 -1px;position:relative;overflow:hidden;width:16px;height:16px;border-radius:4px;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 1.5px #6F857B;transition:box-shadow .2s}
+.pg .tl::before{content:"";position:absolute;inset:0;background:var(--g);transform:scale(0);border-radius:4px;transition:transform .25s cubic-bezier(.2,.9,.3,1.1)}
+.pg .tl svg{position:relative;width:11px;height:11px;color:#fff;stroke-width:3;opacity:0;transform:scale(.4);transition:opacity .18s,transform .25s}
+.pg .dl label:hover .tl{box-shadow:inset 0 0 0 2px var(--g);background:var(--gt)}.pg .dl input:checked+.tl::before{transform:none}.pg .dl input:checked+.tl svg{opacity:1;transform:none}.pg .dl input:focus-visible+.tl{outline:2px solid var(--g);outline-offset:2px}
+.pg #prn{align-self:flex-start;color:#fff!important;margin-top:auto}.pg .bk{display:none}
+@media (min-width:1024px){
+.pg #docs .top{margin-bottom:24px}.pg .docs{grid-template-columns:minmax(0,1fr) 384px;gap:56px}
+.pg .sum{position:relative;height:312px;align-self:start;isolation:isolate}
+.pg .sum::after{content:"";position:absolute;z-index:-1;left:16px;right:16px;bottom:-6px;height:20px;border-radius:50%;background:rgba(10,32,24,.28);filter:blur(12px)}
+.pg .bk{display:block;position:absolute;left:0;top:99px;width:110px;height:40px}
+.pg .sum::before{content:"";position:absolute;left:0;right:0;top:113.2px;height:80px;border-radius:8px 8px 0 0;background:#7FB89F}
+.pg .shs{display:block;position:absolute;inset:0 24px;list-style:none;margin:0;padding:0}
+.pg .shs li{position:absolute;left:0;right:0;top:calc(161px - var(--k,0)*20px);bottom:16px;padding:0 12px;border-radius:8px 8px 0 0;background:var(--pt);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--pi) 16%,var(--pt));display:flex;gap:8px;font-size:12px;line-height:23px;font-weight:500;color:var(--pi);white-space:nowrap;opacity:0;transition:top .5s cubic-bezier(.2,.9,.3,1.05),opacity .2s}
+.pg .shs li.in{opacity:1}.pg .shs svg{width:12px;height:12px;margin-top:5px;flex:none;stroke-width:2.25}
+.pg .shs li.bl{opacity:1;top:139px;background:#fff;box-shadow:none}.pg .shs li.bl+li.bl{display:none}
+.pg .pkw{position:absolute;z-index:19;left:0;right:0;bottom:0;height:144px}
+.pg .pkw::before{content:"";position:absolute;left:0;right:0;top:-14px;height:24px;background:linear-gradient(180deg,rgba(8,38,28,0),rgba(8,38,28,.1) 30%,rgba(8,38,28,.34) 62%)}
+.pg .pk{height:144px;box-sizing:border-box;padding:18px 24px;border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}.pg .pk .bar7{display:none}
+}
+@media (min-width:1024px) and (max-width:1199px){.pg .docs{grid-template-columns:minmax(0,1fr) 336px;gap:24px}.pg .dg{gap:0 24px}}
+@media (min-width:768px) and (max-width:1023px){.pg .docs{grid-template-columns:1fr;gap:24px}}
+@media (max-width:767px){.pg .dg{grid-template-columns:1fr;gap:20px}.pg .pk .bar7{margin-bottom:12px}.pg .docs{gap:20px}}
+@media (min-width:1024px){.pg .bands{flex:1;display:flex;flex-direction:column}.pg .bands li{flex:1}}
+@media (min-width:1024px){.pg .bands li{padding-top:6px;padding-bottom:6px}.pg .pnl{margin-top:16px}.pg .pnl .xh{margin-top:4px;padding-top:14px}.pg .ex li{padding:5px 0}.pg .why{margin-top:36px}.pg #who .more{margin-bottom:36px}}
+@media (min-width:1200px){.pg .bands li{min-height:52px}}
+@media (max-width:767px),(min-width:1024px) and (max-width:1199px){.pg .bands li{grid-template-columns:minmax(0,1fr) auto}.pg .bands li>div{grid-column:2;grid-row:1/3}.pg .bands li:not(:has(em))>span{grid-row:1/3}.pg .bands em{grid-column:1;grid-row:2}}
+@media (min-width:1024px) and (max-width:1199px){.pg .bands li{min-height:52px}.pg .why{margin-top:40px}.pg #who .more{margin-bottom:40px}}
+/* four steps: quieter, shorter, ending level with the picture */
+@media (min-width:1024px){.pg .sxs,.pg .fx .sxs{grid-template-rows:60px 60px 60px 44px}.pg .sxs>li:last-child{height:44px}.pg .sx b{font-size:16px;font-weight:500;color:var(--ink2)}.pg .sx small{font-size:14px;line-height:20px;color:var(--ink3)}.pg .sx.on b{font-weight:600}.pg .sx .num{font-size:14px;font-weight:500;color:var(--ink2)}.pg .sx.on .num{color:#fff}}
+/* step card: tighter list, lower, last line near the bottom edge */
+@media (min-width:1024px){.pg .dc{min-height:300px;padding-bottom:24px}.pg .dc ul{gap:6px;margin-top:8px;padding-top:12px}.pg .dc .kp{margin-top:auto}.pg .dc .kp p{margin:0}}
+/* keep ready, compact: the folder starts beside the heading, one line rows are 36px */
+@media (min-width:1024px){.pg .dg .dl li label,.pg .dg .dl li:first-child label{min-height:36px}.pg .dg .dl{margin-top:12px}.pg .dg .dl b{font-size:14px}.pg .nt,.pg .nt .go{font-size:13px}.pg #docs .top{margin-bottom:32px}.pg .sum{margin-top:-77px}}
+/* keep the microtext away from the small heading */
+.pg .tm>.mt{-webkit-mask-image:linear-gradient(90deg,transparent 20%,#000 60%);mask-image:linear-gradient(90deg,transparent 20%,#000 60%)}
+/* feedback strip: soft green instead of white */
+.pg .card.fb{background:var(--gt)}.pg .card.fb h4{color:var(--gd)}
+/* checked against the homepage: type scale, corners, links */
+.pg #when h2,.pg .sum .n{font-size:24px;line-height:32px}
+.pg .bands li,html .pg .phn .url{border-radius:8px}
+.pg .bands small,.pg .ex small{line-height:16px}
+.pg .fb h4{line-height:28px}
+.pg #who .more .go,.pg .nt .go{font-weight:600}
+.pg .dg .nt,.pg .dg .nt .go{font-size:14px}
+@media (min-width:1024px){.pg .pk{padding:16px 24px}.pg .lim{margin-top:24px}.pg .pnl{margin-top:24px}}
+/* tax calculator in the first card: drag the income, the tax bands and the sum move with it */
+.pg .cal{padding:20px 24px 16px;border-radius:8px;background:var(--gt)}.pg .ch{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}.pg .ch h3{font:500 16px/24px 'Noto Sans Bengali',sans-serif;color:var(--ink)}.pg .ch p{font-size:13px;line-height:20px;color:var(--ink2)}.pg #ct{flex:none;font:400 32px/40px 'Tiro Bangla',serif;color:var(--gd)}
+.pg .slb{display:flex;gap:2px;height:28px;margin-top:12px;border-radius:6px;overflow:hidden}.pg .slb i{flex:0 0 0;min-width:0;overflow:hidden;font:500 12px/28px 'Noto Sans Bengali',sans-serif;text-align:center;white-space:nowrap;color:#fff;transition:flex-grow .35s cubic-bezier(.2,.7,.2,1)}.pg .slb i.z{display:none}.pg .slb.drag i{transition:none}
+.pg .slb i:nth-child(1){background:#fff;color:var(--gd)}.pg .slb i:nth-child(2){background:#9FD3BF;color:#00382A}.pg .slb i:nth-child(3){background:#6DB79B;color:#00281E}.pg .slb i:nth-child(4){background:#1F7F60}.pg .slb i:nth-child(5){background:#006A4E}.pg .slb i:nth-child(6){background:#00382A}.pg .slb i:nth-child(7){background:#CBE3D9;color:var(--ink2)}
+.pg .cal .cd{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 16px;margin-top:4px;font-size:13px;line-height:20px;color:var(--ink2)}
+.pg .ir{display:grid;grid-template-columns:minmax(0,1fr) 183px;gap:0 16px;align-items:center;margin-top:12px}.pg .ir label{grid-column:1;font-size:13px;line-height:20px;color:var(--ink2)}.pg .ir .fi{grid-column:2;grid-row:1/3}
+.pg #cr{--p:42%;grid-column:1;width:100%;height:20px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:grab}.pg #cr:active{cursor:grabbing}.pg #cr::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--g) var(--p),#B4D3C6 var(--p))}.pg #cr::-moz-range-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--g) var(--p),#B4D3C6 var(--p))}.pg #cr::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:var(--g);border:3px solid #fff;box-sizing:border-box}.pg #cr::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--g);border:3px solid #fff;box-sizing:border-box}.pg #cr:focus-visible{outline:2px solid var(--g);outline-offset:4px;border-radius:4px}
+.pg .cf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px;margin-top:12px}.pg .cf b{display:block;margin-bottom:4px;font-size:13px;line-height:20px;font-weight:400;color:var(--ink2)}
+.pg .fi{position:relative;display:flex;align-items:center;height:40px;padding:0 12px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #A9C9BC;box-sizing:border-box}.pg .fi:hover{box-shadow:inset 0 0 0 1px var(--g)}.pg .fi:focus-within{box-shadow:inset 0 0 0 2px var(--g)}
+.pg .fi :is(input,select){flex:1;min-width:0;width:100%;height:40px;padding:0;border:0;outline:0;background:none;appearance:none;-webkit-appearance:none;font:500 14px/20px 'Noto Sans Bengali',sans-serif;color:var(--ink);text-overflow:ellipsis}.pg .fi select{padding-right:20px;cursor:pointer}.pg .fi svg{position:absolute;right:12px;width:16px;height:16px;color:var(--ink3);pointer-events:none}.pg .fi em{font-style:normal;font-size:13px;line-height:20px;color:var(--ink3)}.pg .fi ::placeholder{color:#5B6963;font-weight:400;opacity:1}
+.pg .cn{margin-top:12px;font-size:12px;line-height:20px;color:var(--ink2)}.pg .cn a{color:var(--gd);font-weight:500;text-decoration:underline;text-underline-offset:3px}.pg .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pg #who .opt{margin-top:0}.pg #who .cal{margin-top:auto}
+/* the calculator fills the lower part of the card edge to edge, so it reads as its own tool */
+.pg #who .cal{margin:auto -32px -32px;padding:24px 32px;border-radius:0 0 8px 8px}.pg #who .opt summary span{color:inherit;font-weight:inherit}.pg .ch h3{font:400 24px/32px 'Tiro Bangla',serif}
+@media (max-width:767px){.pg #who .cal{margin:auto -16px -16px;padding:20px 16px}}
+@media (min-width:1024px) and (max-width:1199px){.pg .w0{display:none}.pg .wh h2,.pg .opt summary{white-space:nowrap}}
+@media (max-width:1023px){.pg .wh{display:contents}.pg #who .opt{order:1}.pg #who .cal{order:2}}
+@media (max-width:767px){.pg .cal{padding:16px}.pg .cf,.pg .ir{grid-template-columns:minmax(0,1fr)}.pg .ir .fi{grid-column:1;grid-row:auto;margin-top:8px}.pg #cr{height:44px}.pg .fi,.pg .fi :is(input,select){height:48px;font-size:16px}.pg #ct{font-size:26px}.pg .ch{flex-wrap:wrap;gap:4px 16px}}
+@media (prefers-reduced-motion:reduce){.pg .slb i{transition:none}}
+.pg .mr .sure{border:0;padding:0;gap:8px;font-size:14px}.pg .mr .sure .go{font-size:14px}
+@media (min-width:768px){.pg .mr{display:flex;justify-content:space-between;align-items:center;margin:8px 0 24px}.pg #who .mr .more{margin:0 0 0 32px}}
+@media (max-width:767px){.pg .mr{margin-bottom:20px}.pg #who .mr .more{margin-bottom:0}.pg .mr .sure{margin-left:32px}}
+@media (min-width:1024px){.pg .why{margin-top:20px}.pg .ex li{padding:8px 0}}
+@media (min-width:1024px) and (max-width:1199px){.pg .bands li{align-content:center}.pg .mr .sure>span{display:none}.pg .cal{padding:20px 16px 16px}.pg .cf{gap:12px 8px}.pg .cf .fi{padding:0 10px}.pg .cf .fi svg{right:8px}}
+@media (max-width:767px){.pg .cal{padding:16px}.pg .cf{grid-template-columns:1fr}.pg .fi,.pg .fi :is(input,select){height:48px;font-size:16px}.pg .cr{flex-direction:column;align-items:flex-start;gap:8px}.pg #cd{text-align:left}}
+/* checklist: new TIN sits in its own row, print belongs to the list */
+.pg .dl li:has(>.tn){display:flex;align-items:center;gap:16px}.pg .tn{gap:6px;font-size:14px;transition:opacity .2s}.pg .q0{font-weight:400;color:var(--ink3)}.pg .dl li:has(:checked)>.tn{opacity:0;visibility:hidden}.pg .pr{grid-column:1/-1;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}.pg #prn{color:var(--gd)!important;margin:0;font-size:14px}
+@media (max-width:767px){.pg .tn{min-height:44px}.pg .pr{margin-top:0}}
+/* four steps: more room, 12px higher */
+@media (min-width:1024px){.pg .sxs,.pg .fx .sxs{grid-template-rows:72px 72px 72px 44px;margin-bottom:12px}}
+/* step markers: 26px, level with the title line; smaller pulse and progress tip */
+.pg #fx .sx{grid-template-columns:26px 1fr}.pg #fx .sx .num{width:26px;height:26px;margin-top:-1px;font-size:15px;line-height:20px}.pg #fx .sx.on .num{transform:none}.pg #fx .sx.on .num::after{box-shadow:0 0 0 1.5px #006A4E;animation-name:sxq}@keyframes sxq{from{transform:scale(1);opacity:.5}to{transform:scale(1.35);opacity:0}}
+.pg #fx .sx .run{left:12px;top:12px;bottom:-12px}.pg #fx .sx.on .run i::after{width:6px;height:6px;margin-left:-3px;bottom:-3px;box-shadow:0 0 0 3px rgba(0,106,78,.16)}
+/* date line: same colour as the current row, so it reads as passing behind it */
+.pg .bands li::after{top:0;bottom:0;height:auto;background:var(--gt)}.pg .bands li:first-child::after{top:50%}.pg .bands li:last-child::after{display:block;bottom:50%}
+.pg .bands .cur::before{box-shadow:0 0 0 4px #BADACF}.pg .bands .cur em{background:#006A4E}
+/* the note under the list: a hairline and an info icon set it apart, no tint */
+.pg .opt p{display:flex;align-items:center;gap:8px;margin:16px 0 20px;padding:12px 0 0;border-top:1px solid #E9EEEB;color:var(--gd);font-weight:500}.pg .opt p svg{width:16px;height:16px;flex:none;translate:0 -1px}
+/* the optional group list floats over the page on desktop, so neither card grows */
+@media screen and (min-width:1024px){.pg .wh{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px}.pg #who .opt{border:0}.pg .opt summary{min-height:40px;gap:8px;font-size:14px;color:var(--gd)}.pg .opt summary svg{width:16px;height:16px;color:var(--gd)}.pg .wh:has(.opt[open]){z-index:20}.pg .opt>.fl{position:absolute;left:-16px;right:-16px;top:100%;padding:16px 16px 12px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(16,40,31,.08)}.pg .opt>.fl{margin-top:4px}.pg .opt>.fl p{margin:12px 0 0}}
+/* phone and tablet: the same phone screen as desktop */
+@media (max-width:1023px){
+.pg .scr .dev{position:relative;width:310px;box-sizing:border-box;margin:0 auto;padding:3px 3px 0;border-radius:47px 47px 0 0;background:linear-gradient(90deg,#3B4441 0%,#B8C2BE 3%,#6E7874 7%,#2C3431 18%,#262D2B 82%,#6E7874 93%,#B8C2BE 97%,#3B4441 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 0 0 1px rgba(0,0,0,.35),0 36px 70px -24px rgba(4,20,14,.7),0 14px 24px -12px rgba(4,20,14,.45),-24px 30px 60px -30px rgba(4,20,14,.35)}
+.pg .kb{position:absolute;width:3px;border-radius:2px 0 0 2px;background:linear-gradient(90deg,#2A312F,#9AA4A0 60%,#4A5350);left:-3px}.pg .k1{top:96px;height:26px}.pg .k2{top:142px;height:50px}.pg .k3{top:202px;height:50px}.pg .k4{left:auto;right:-3px;top:156px;height:76px;border-radius:0 2px 2px 0;background:linear-gradient(90deg,#4A5350,#9AA4A0 40%,#2A312F)}
+.pg .glare{position:absolute;inset:11px 11px 0;border-radius:36px 36px 0 0;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.06) 22%,transparent 23%,transparent 100%);mix-blend-mode:screen}
+.pg .phn{width:304px;height:356px;box-sizing:border-box;border:8px solid #070A09;border-bottom:0;border-radius:44px 44px 0 0;padding:12px 16px 0;background:#F3F6F4;overflow:hidden}
+.pg .sbr{display:flex;justify-content:space-between;align-items:center;height:28px;padding:0 10px;font-size:13px;line-height:20px;font-weight:600}.pg .isl{width:88px;height:26px;border-radius:13px;background:#0B0F0E}.pg .si{display:flex;gap:4px;align-items:center}.pg .si svg.lucide{width:14px;height:14px;stroke-width:2.25}
+.pg .phn .ah{display:flex;align-items:center;gap:8px;margin-top:8px}.pg .ah img{width:28px;height:28px}.pg .ah b{font:400 18px/28px 'Tiro Bangla',serif}.pg .ah em{margin-left:auto;font-style:normal;font-weight:600;font-size:12px;line-height:16px;color:#005C44}
+.pg .phn .url{display:flex;gap:6px;align-items:center;margin-top:8px;padding:4px 8px;background:#fff;border-radius:6px;box-shadow:inset 0 0 0 1px #E3E9E6;font-size:12px;line-height:16px;color:var(--ink2);white-space:nowrap}.pg .url svg.lucide{width:12px;height:12px;color:#006A4E}.pg .url .pv{margin-left:auto;color:var(--ink3);font-size:11px}
+.pg .pb{display:flex;gap:6px;margin-top:12px}.pg .pb i{flex:1;height:4px;border-radius:2px;background:#DAE2DE;transition:background .3s}.pg .pb i.on{background:#006A4E}
+.pg .mini{display:flex;flex-direction:column;gap:4px;margin-top:12px;padding:12px 16px 16px;background:#fff;border-radius:12px;box-shadow:inset 0 0 0 1px #E6ECE9;animation:pop .35s ease}.pg .mini[hidden],.pg .dc[hidden]{display:none}@keyframes pop{from{transform:translateY(8px);opacity:0}}
+.pg .mini small{font-size:12px;line-height:16px;font-weight:500;color:var(--ink2);margin-top:8px}.pg .mini>small:first-child{margin-top:0}
+.pg .mini .f{height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-radius:8px;background:#F7F9F8;box-shadow:inset 0 0 0 1px #E3E9E6;font-size:14px;line-height:20px;font-weight:500}.pg .mini .f+.f{margin-top:4px}.pg .mini .f.ok{background:#F3FAF6;box-shadow:inset 0 0 0 1px #9FCDB8}.pg .mini .f.fo{background:#fff;box-shadow:inset 0 0 0 1.5px #006A4E}.pg .mini .f svg.lucide{width:16px;height:16px;color:#006A4E}
+.pg .mini .btn{height:40px;width:100%;margin-top:12px;font-size:14px;line-height:20px;pointer-events:none}
+.pg .mini .pays{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pg .mini .pay{position:relative;display:flex;align-items:center;gap:8px;height:36px;padding:0 8px;border-radius:8px;box-shadow:inset 0 0 0 1px #E3E9E6;font-size:13px;line-height:20px;font-weight:500}.pg .pay>span{width:24px;height:24px;border-radius:6px;box-shadow:inset 0 0 0 1px #EDF1EF;display:grid;place-items:center;overflow:hidden}.pg .pay img{width:20px;height:20px;object-fit:contain}.pg .pay.cd img{height:9px}.pg .pay.on{background:#F3FAF6;box-shadow:inset 0 0 0 1.5px #006A4E;font-weight:600}.pg .pay.on::after{content:"";position:absolute;right:8px;top:11px;width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23006A4E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.pg .okr{display:flex;align-items:center;gap:8px}.pg .okr svg.lucide{width:24px;height:24px;color:#006A4E}.pg .okr b{font:400 18px/28px 'Tiro Bangla',serif}
+.pg .scr>.win{display:none}.pg .scr{height:auto;padding:24px 0 0}}
+@media (max-width:767px){.pg #steps .stage .scr{margin-left:-44px;padding-top:16px}.pg .q{gap:12px}}
+@media (prefers-reduced-motion:reduce){.pg .sx.on .num::after,.pg .mini,.pg .dc{animation:none}}
+
+/* desktop hero, layout 4: plain title, log in first, first time second */
+.pg .rt,.pg .ask2{display:none}
+.pg #steps .two2{display:flex;gap:8px}
+@media (min-width:1024px){
+.pg .hero{grid-template-columns:minmax(0,1fr)}.pg .hR,.pg .hL .mt,.pg .hL .sub,.pg .hL .facts,.pg .hL .jump{display:none}
+.pg .hL{display:grid;grid-template-columns:minmax(0,694fr) minmax(0,494fr);column-gap:12px;align-items:end;min-height:0;padding:12px 0;background:none;color:var(--ink);border-radius:0;overflow:visible}.pg .hL .pill,.pg .hL h1{grid-column:1}.pg .hL .pill{color:var(--ink2)}.pg .hL .pill b{color:var(--ink)}.pg .hL h1{margin-top:8px;--hi:#13201B}
+/* three questions in one row, exactly as wide as the card below; the hairline shows that width */.pg .ask2{display:block;grid-column:2;grid-row:1/3;align-self:end;padding-bottom:10px}.pg .ask2 b{display:flex;align-items:center;gap:16px;font-size:14px;line-height:20px;font-weight:400;color:var(--ink2)}.pg .ask2 b::after{content:"";flex:1;height:1px;background:#D3DED9}
+.pg .ask2 p{display:flex;justify-content:space-between;gap:12px;margin:16px 0 0}.pg .ask2 a{display:flex;align-items:center;gap:8px;height:32px;font-size:14px;line-height:24px;font-weight:600;color:var(--gd);white-space:nowrap}.pg .ask2 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.pg .ask2 svg.lucide{flex:none;width:18px;height:18px;stroke-width:1.75;color:#006A4E}
+@media (max-width:1199px){.pg .ask2 svg.lucide{display:none}.pg .ask2 a{font-size:13px}}.pg .hero .ask2 a:focus-visible{outline-color:#006A4E}
+.pg .rt{display:grid;grid-template-columns:minmax(0,694fr) minmax(0,494fr);gap:12px}.pg .rt>div{position:relative;overflow:hidden;min-height:328px;border-radius:8px;padding:32px;display:flex;flex-direction:column;color:#fff}.pg .rt>div>:not(.mt){position:relative}.pg .rt h2{font-size:28px;line-height:36px;--hi:#fff}.pg .rt p{font-size:15px;line-height:24px;margin-top:4px;color:#D5E8E0}
+.pg .lg:not(.btn){background:var(--ghero)}.pg .nw{background:linear-gradient(180deg,rgba(14,24,21,.8) 0%,rgba(14,24,21,.3) 42%,rgba(14,24,21,.1) 60%,rgba(14,24,21,.75) 100%),url(img/p-vendor.jpg) 42% 0/cover}
+.pg .ft2{margin-top:auto;display:flex;align-items:center;gap:20px}.pg .ft2 .btn{height:48px;min-width:232px;font-size:16px}.pg .ft2 .btn-o{background:rgba(14,24,21,.5)}.pg .ft2 .btn-o:hover{background:rgba(14,24,21,.72)}.pg .rt .site{margin:0;font-size:14px;line-height:20px}
+.pg .hero.lit .rt>div{animation:lit 1s ease 2}@keyframes lit{50%{box-shadow:0 0 0 4px rgba(53,224,164,.55)}}
+/* same order below: reading is plain, the main action carries the gradient */
+.pg .acts2{gap:24px}.pg #steps .two2 .btn{min-width:0}
+
+
+}
+@media (max-width:1023px){.pg #steps .two2 .btn-line{display:none}}
+@media (prefers-reduced-motion:reduce){.pg .hero.lit .rt>div{animation:none;box-shadow:0 0 0 4px rgba(53,224,164,.55)}}
+
+/* first time card: office photo, white button */
+@media (min-width:1024px){.pg .nw{background:linear-gradient(90deg,rgba(14,24,21,1.0) 25.0%,rgba(14,24,21,0.976) 29.7%,rgba(14,24,21,0.905) 34.4%,rgba(14,24,21,0.794) 39.1%,rgba(14,24,21,0.655) 43.8%,rgba(14,24,21,0.5) 48.5%,rgba(14,24,21,0.345) 53.2%,rgba(14,24,21,0.206) 57.9%,rgba(14,24,21,0.095) 62.6%,rgba(14,24,21,0.024) 67.3%,rgba(14,24,21,0.0) 72.0%),linear-gradient(0deg,rgba(14,24,21,.45),rgba(14,24,21,0) 45%),url(img/p-vendor.jpg) right -150px top 0/auto 104% no-repeat #0E1815}}
+@media (min-width:1024px) and (max-width:1199px){.pg .nw{background-position:0 0,0 0,right -178px top 0}}
+
+@media (max-width:767px){.pg .all .go{min-height:44px}}
+@media (min-width:1024px) and (max-width:1199px){.pg .nw p{max-width:176px}}
+
+/* help: same section as the homepage */
+.pg .hgrid{display:grid;grid-template-columns:5fr 7fr;gap:12px;margin-top:32px}
+.pg .hcp{position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate;border-radius:8px;background:#14211C;color:#fff}
+.pg .hcp>img{position:absolute;left:0;top:-54px;z-index:-2;width:100%;height:calc(100% + 113px);max-width:none;object-fit:cover;object-position:100% 50%}
+.pg .hcp:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,12,9,0) 30%,rgba(4,12,9,.8) 54%,rgba(4,12,9,.92) 100%)}
+.pg .cpT{padding:24px}.pg .cpK{font-size:14px;line-height:20px;font-weight:600}
+.pg .cpN{display:flex;align-items:center;gap:12px;width:fit-content;margin-top:4px;font:500 32px/40px Inter,sans-serif;color:#fff}.pg .cpN svg.lucide{width:24px;height:24px}.pg .cpN:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.pg .cpS{margin-top:4px;font-size:14px;line-height:20px;color:#E1EBE6}
+.pg .cpR{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.24)}.pg .cpR b{display:block;font-size:16px;line-height:24px;font-weight:600}.pg .cpR span{display:block;font-size:14px;line-height:20px;color:#E1EBE6}.pg .cpR .btn{flex:none;color:#004D39}
+.pg .hcp :focus-visible{outline-color:#CDF5E2}
+.pg .faq{display:flex;flex-direction:column;padding:8px 24px 20px;border-radius:8px;background:var(--panel)}
+.pg .qa+.qa{border-top:1px solid var(--line)}.pg .qa[hidden]{display:none}.pg .qa h3{font:inherit}
+.pg .q{display:flex;align-items:center;gap:20px;width:100%;padding:16px 0 16px 8px;font-size:16px;line-height:24px;font-weight:600;text-align:left}.pg .q>svg{margin-left:auto;flex:none;color:var(--ink3);transition:transform .2s}.pg .q[aria-expanded=true]>svg{transform:rotate(180deg)}.pg .q:hover .qt{color:var(--gd)}
+.pg .an{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s;visibility:hidden}.pg .qa.open .an{grid-template-rows:1fr;visibility:visible}.pg .an>div{overflow:hidden}
+.pg .an .in{padding:0 0 16px 56px;font-size:14px;line-height:24px;color:var(--ink2)}.pg .an ol{margin:8px 0 0 18px;padding:0;list-style:decimal}.pg .an .btn{display:flex;width:fit-content;margin-top:12px}
+.pg .allq{display:flex;gap:8px;align-items:center;width:fit-content;margin:auto 0 0 8px;padding:8px 0 0;font-size:15px;line-height:24px;font-weight:600;color:#005C44}.pg .allq svg{width:16px;height:16px;transition:transform .2s}.pg .allq:hover svg{transform:translateX(3px)}.pg .allq[aria-expanded=true] svg{transform:rotate(-90deg)}
+@media (max-width:1023px){.pg .hgrid{grid-template-columns:minmax(0,1fr)}.pg .hcp{min-height:400px}.pg .hcp>img{top:0;height:100%;object-position:50% 20%}}
+@media (max-width:767px){.pg .hcp>img{object-position:78% 20%}.pg .cpT{padding:20px 16px}.pg .cpN{min-height:44px;font-size:28px}.pg .faq{padding:4px 16px 12px}.pg .q{padding-left:0}.pg .allq{min-height:44px}.pg .an .btn{height:48px}}
+.pg .q .ic{width:32px;height:32px;flex:none}.pg .q .ic .frm{inset:auto;left:-8px;top:-8px}
+/* four steps: faster, and each change is a soft cross fade */
+/* the microtext behind the phone is drawn once on its own layer, not again on every frame */
+.pg .flowR>.mt{will-change:transform;mix-blend-mode:soft-light}.pg .flowR>.mt g{mix-blend-mode:normal!important}
+.pg #pdet{isolation:isolate}.pg #fx .dc,.pg #fx .mini{position:relative;z-index:1;animation:sfi .32s ease-out}.pg #fx :is(.dc,.mini)>*{animation:sup .36s cubic-bezier(.2,.7,.2,1)}.pg #fx .out{z-index:0;animation:none}.pg #fx .out>*{animation:none;opacity:0;transition:opacity .14s ease-out}
+.pg #fx .sx .num{transition:background .3s,color .3s,transform .35s cubic-bezier(.2,.7,.2,1)}.pg #fx .sx b{transition:color .3s}
+@keyframes sfi{from{opacity:0}}@keyframes sup{from{transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){.pg #fx :is(.dc,.mini),.pg #fx :is(.dc,.mini)>*{animation:none}}
+@media (min-width:1024px){.pg #who .why{gap:32px;margin-top:32px}.pg #who .mr{margin-top:16px}}
+/* help: the same full width photo section as the homepage */
+.pg .hwide{position:relative;overflow:hidden;overflow:clip;border-radius:8px;background:#07110D}.pg .hwide .hgrid{margin:0;gap:0}.pg .hwide .hcp{justify-content:space-between;border-radius:0;background:none;overflow:visible}.pg .hwide h2{margin:0;padding:32px 32px 0;font:400 36px/48px 'Tiro Bangla',serif;color:#fff}.pg .hwide .cpT{padding:32px}.pg .hwide .faq{position:relative;z-index:1;background:#fff}
+.pg .hwide .hcp:after{background:linear-gradient(180deg,rgba(4,12,9,.62) 0%,rgba(4,12,9,.1) 34%,rgba(4,12,9,.12) 46%,rgba(4,12,9,.86) 82%,rgba(4,12,9,.92) 100%)}
+@media (min-width:1024px){.pg .hwide .hgrid{grid-template-columns:minmax(0,1fr) 500px;padding-right:24px}.pg .hwide .hcp{position:sticky;top:76px;align-self:start;height:560px;padding-right:24px}.pg .hwide .faq{margin:24px 0;min-height:512px;box-sizing:border-box}.pg .hwide .hcp>img{left:128px;top:0;width:864px;height:576px;object-position:0 0;-webkit-mask-composite:source-in;mask-composite:intersect;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20%,#000 54%,transparent 73%),linear-gradient(#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 20%,#000 54%,transparent 73%),linear-gradient(#000 84%,transparent)}.pg .hwide .hcp:after{right:-96px;bottom:-90px}}
+@media (min-width:1024px) and (max-width:1199px){.pg .hwide .hgrid{grid-template-columns:minmax(0,1fr) 464px}.pg .hwide .hcp>img{left:40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20%,#000 46%,transparent 62%),linear-gradient(#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 20%,#000 46%,transparent 62%),linear-gradient(#000 84%,transparent)}}
+@media (max-width:1023px){.pg .hwide .hcp{min-height:520px;overflow:hidden}.pg .hwide .hcp>img{object-position:10% 0}.pg .hwide h2{font-size:32px;line-height:44px}.pg .hwide .faq{margin:0 24px 24px}}
+@media (max-width:767px){.pg .hwide h2{padding:20px 16px 0;font-size:28px;line-height:40px}.pg .hwide .cpT{padding:20px 16px}.pg .hwide .faq{margin:0 12px 12px}}
+/* the calculator lives in a popup; the card keeps one line that opens it */
+.pg .cgoR{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:auto -24px -24px;padding:12px 24px;background:var(--gt);border-radius:8px}.pg .cgoR h3{font:400 20px/28px 'Tiro Bangla',serif;color:var(--ink)}.pg .cgoR p{margin:0;font-size:13px;line-height:20px;color:var(--ink2)}.pg .cgoR .btn{flex:none}
+.pg .cdlg{width:min(720px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:8px;background:#fff;color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 24px 64px rgba(8,38,28,.28)}.pg .cdlg::backdrop{background:rgba(24,26,26,.28);-webkit-backdrop-filter:blur(8px) saturate(.45);backdrop-filter:blur(8px) saturate(.45)}html:has(.cdlg[open]){overflow:hidden}
+.pg .cdlg .cal{padding:0;background:none}.pg .ctp{padding:24px 32px;background:var(--gt)}.pg .cbt{padding:24px 32px}
+.pg .chd{display:flex;align-items:center;justify-content:space-between;gap:16px}.pg .cx{display:grid;place-items:center;width:40px;height:40px;margin-right:-8px;border-radius:8px;color:var(--gd);cursor:pointer}.pg .cx:hover{background:#CFE6DC}.pg .cx svg.lucide{width:20px!important;height:20px!important}
+.pg .cdlg .ch{align-items:center;margin-top:8px}.pg .cdlg #ct{font-size:40px;line-height:48px}.pg .cdlg .slb{margin-top:16px}.pg .cdlg .cd{margin-top:8px}.pg .cdlg .ir{margin-top:0}
+@media (prefers-reduced-motion:no-preference){.pg .cdlg[open]{animation:cin .22s cubic-bezier(.2,.7,.2,1)}@keyframes cin{from{opacity:0;transform:translateY(12px)}}}
+@media (min-width:1024px){.pg .why{gap:20px}}
+@media (max-width:1023px){.pg .cgoR{order:2;margin-top:0}}
+@media (max-width:767px){.pg .cgoR{flex-direction:column;align-items:stretch;margin:0 -8px -8px;padding:12px}.pg .cgoR .btn{height:48px}.pg .ctp,.pg .cbt{padding:16px}.pg .cx{width:44px;height:44px}.pg .cdlg #ct{font-size:28px;line-height:40px}}
+@media print{.pg .cdlg{display:none}}
+/* the calculator as a form and its result: flat colour, one border weight, one field height, figures lined up on the right */
+.pg .cdlg{width:min(816px,calc(100vw - 32px));box-shadow:0 24px 64px -16px rgba(16,24,20,.32)}.pg .cdlg .cal{display:grid;grid-template-columns:minmax(0,1fr) 320px}
+.pg .cdlg .cbt{grid-column:1;grid-row:1;padding:24px 28px}.pg .cdlg .ctp{grid-column:2;grid-row:1;display:flex;flex-direction:column;padding:24px 28px;background:#F2F7F4}
+.pg .cdlg h3{font:400 24px/32px 'Tiro Bangla',serif;color:var(--ink)}.pg .cdlg .cx{position:absolute;z-index:1;top:24px;right:16px;width:32px;height:32px;margin:0;color:var(--ink2)}.pg .cdlg .cx:hover{background:#E0EBE6;color:var(--ink)}
+.pg .cdlg .ir{display:block;margin-top:16px}.pg .cdlg :is(.ir label,.cf b){display:block;margin-bottom:4px;font-size:14px;line-height:20px;font-weight:500;color:var(--ink)}
+.pg .cdlg .fi{height:40px;box-shadow:inset 0 0 0 1px #C2D0C9;transition:box-shadow .15s}.pg .cdlg .fi:hover{box-shadow:inset 0 0 0 1px #7FA594}.pg .cdlg .fi:focus-within{box-shadow:inset 0 0 0 2px var(--g)}.pg .cdlg .fi :is(input,select){height:40px;font-size:15px}.pg .cdlg .ir .fi input{font-size:18px;font-weight:600}
+.pg .cdlg #cr{display:block;height:24px;margin-top:6px}.pg .cdlg #cr::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--g) var(--p),#DCE6E1 var(--p))}.pg .cdlg #cr::-moz-range-track{background:linear-gradient(90deg,var(--g) var(--p),#DCE6E1 var(--p))}.pg .cdlg #cr::-webkit-slider-thumb{border:0;box-shadow:0 0 0 3px #fff;transition:box-shadow .15s}.pg .cdlg #cr::-moz-range-thumb{border:0;box-shadow:0 0 0 3px #fff}.pg .cdlg #cr::-webkit-slider-thumb{transition:background .15s}.pg .cdlg #cr:is(:hover,:active)::-webkit-slider-thumb{background:var(--gd)}.pg .cdlg #cr:is(:hover,:active)::-moz-range-thumb{background:var(--gd)}.pg .cdlg #cr:focus-visible{outline:0}.pg .cdlg #cr:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--g)}.pg .cdlg #cr:focus-visible::-moz-range-thumb{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--g)}
+.pg .cdlg .sc{position:relative;height:18px;margin:-2px 0 0;font-size:12px;line-height:20px;color:var(--ink3)}.pg .cdlg .sc span{position:absolute;left:calc(10px + var(--x)*(100% - 20px));transform:translateX(-50%);white-space:nowrap}.pg .cdlg .sc span:first-child{left:0;transform:none}.pg .cdlg .sc span:last-child{left:auto;right:0;transform:none}
+.pg .cdlg .cf{grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:24px}.pg .cdlg .cf label:last-child{grid-column:1/-1}.pg .cdlg .cn{margin-top:12px;line-height:18px}
+.pg .cdlg .ch{display:block;margin:0}.pg .cdlg #ck{padding-right:24px;font-size:14px;line-height:32px;color:var(--ink2)}.pg .cdlg #ct{display:block;margin-top:4px;font-size:36px;line-height:44px;color:var(--gd)}.pg .cdlg #ct small{font:500 16px/24px 'Noto Sans Bengali',sans-serif;color:var(--ink2)}
+.pg .cdlg .slb{height:8px;margin-top:12px;border-radius:4px}.pg .cdlg .slb i{font-size:0}.pg .cdlg .slb i:nth-child(1){background:#BFD9CD}.pg .cdlg .slb i:nth-child(2){background:#74B79C}.pg .cdlg .slb i:nth-child(3){background:#3F9273}.pg .cdlg .slb i:nth-child(7){background:#DFE9E4}
+.pg .led{margin:20px 0 0}.pg .led div{display:flex;justify-content:space-between;align-items:center;gap:16px;height:40px;border-top:1px solid #DCE6E1;font-size:14px;line-height:20px}.pg .led div:first-child{border-top:0}.pg .led dt{color:var(--ink2)}.pg .led dd{margin:0;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}.pg .led i{display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:2px;background:#BFD9CD}
+.pg .cdlg #cd2{display:block;min-height:40px;margin-top:auto;padding-top:12px;font-size:13px;line-height:20px;color:var(--ink2)}
+@media (max-width:767px){.pg .cdlg .cal{display:flex;flex-direction:column}.pg .cdlg .ctp{order:-1;padding:16px}.pg .cdlg .cbt{padding:16px}.pg .cdlg .cx{top:8px;right:8px;width:44px;height:44px}.pg .cdlg #ck{line-height:28px}.pg .cdlg #ct{margin-top:0;font-size:32px;line-height:44px}.pg .cdlg .slb{margin-top:8px}.pg .led{margin-top:8px}.pg .led div{height:32px}.pg .led div:nth-child(n+3){display:none}.pg .cdlg #cd2{min-height:0;padding-top:0}.pg .cdlg .ir{margin-top:12px}.pg .cdlg #cr{height:44px;margin-top:0}.pg .cdlg .sc{margin-top:-10px}.pg .cdlg .cf{gap:12px;margin-top:12px}.pg .cdlg .cf label{grid-column:1/-1}.pg .cdlg .fi,.pg .cdlg .fi :is(input,select){height:48px;font-size:16px}}
+@media (min-width:1024px){.pg #who .why{gap:16px}}
+</style></head><body>
+<div class="util"><div class="wrap">
+  <div class="l"><span><i class="flag"></i>গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের অফিসিয়াল ওয়েবসাইট</span></div>
+  <div class="r"><a class="ux" href="#">করদাতা জরিপ</a><a class="ux" href="#"><i data-lucide="log-in"></i>কর্মকর্তা লগইন</a><span class="usep" aria-hidden="true"></span><button id="tsz" aria-pressed="false"><i data-lucide="type"></i>লেখা বড়</button><span class="lang" role="group" aria-label="ভাষা"><span class="on">বাংলা</span><span class="lat">EN</span></span></div>
+</div></div>
+
+<header class="hd"><div class="wrap"><div class="box">
+  <a class="brand" href="../"><img src="img/govt-seal.svg" alt=""><span><b>জাতীয় রাজস্ব বোর্ড</b><small>National Board of Revenue</small></span></a>
+  <nav class="nav" id="nav" aria-label="প্রধান"><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-it">আয়কর<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-it"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="monitor-smartphone"></i>অনলাইন সেবা</h5><a href="#top">ই রিটার্ন</a><a href="#">ই টিআইএন</a><a href="#">ই টিডিএস</a><a href="#">রিটার্ন যাচাই ও পিএসআর</a><a href="#">ভ্রমণ কর</a><a href="#">সঞ্চয়পত্র</a><a href="#">বিদেশিদের কর সনদ</a></div><div class="mc"><h5><i data-lucide="book-open"></i>জানুন ও শিখুন</h5><a href="#">আয়কর নির্দেশিকা ২০২৬ ও ২৭</a><a href="#">আয়কর পরিপত্র ২০২৬ ও ২৭</a><a href="#">ই রিটার্ন প্রশ্নোত্তর</a><a href="#">ই রিটার্ন ট্রেনিং রেজিস্ট্রেশন</a></div><div class="mc"><h5><i data-lucide="scale"></i>আইন ও মামলা</h5><a href="#">আয়কর আইন</a><a href="#">আয়কর বিধিমালা</a><a href="#">আয়কর ফর্ম</a><a href="#">এসআরও ও সাধারণ আদেশ</a><a href="#">আপিল</a><a href="#">উচ্চ আদালতের মামলা</a></div><a class="mf" href="#top"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>৩১ ডিসেম্বর পর্যন্ত</small><b>জরিমানা ছাড়া রিটার্ন</b><p>অনলাইনে, ঘরে বসে</p><span>রিটার্ন দাখিল করুন<i data-lucide="arrow-right"></i></span></a></div></div></div></div><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-vat">ভ্যাট<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-vat"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="monitor-smartphone"></i>অনলাইন সেবা</h5><a href="#">ই বিআইএন নিবন্ধন</a><a href="#">মাসিক ভ্যাট রিটার্ন</a><a href="#">ইউজার ব্যবস্থাপনা</a><a href="#">ভ্যাট ক্যালকুলেটর</a></div><div class="mc"><h5><i data-lucide="book-open"></i>জানুন ও শিখুন</h5><a href="#">অনলাইনে ভ্যাট শিখুন</a><a href="#">কমপ্লায়েন্স গাইড</a><a href="#">ভ্যাট প্রশ্নোত্তর</a><a href="#">ভ্যাট আইন ও বিধিমালা</a><a href="#">মূসক ফর্ম</a></div><div class="mc"><h5><i data-lucide="briefcase"></i>পেশাজীবীদের জন্য</h5><a href="#">ভ্যাট পরামর্শক</a><a href="#">ভ্যাট এজেন্ট হতে আবেদন</a><a href="#">ভ্যাট উপদেষ্টা হতে আবেদন</a><a href="#">তালিকাভুক্ত সফটওয়্যার ফার্ম</a><a href="#">ইএফডি ব্যবহারকারী প্রতিষ্ঠান</a></div><a class="mf" href="#"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>ব্যবসার জন্য</small><b>ভ্যাট কত হবে</b><p>পণ্যের দাম দিন, হার বেছে নিন</p><span>ভ্যাট হিসাব করুন<i data-lucide="calculator"></i></span></a></div></div></div></div><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-cus">কাস্টমস<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-cus"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="monitor-smartphone"></i>অনলাইন সেবা</h5><a href="#">বাংলাদেশ সিঙ্গেল উইন্ডো</a><a href="#">অ্যাসাইকুডা ওয়ার্ল্ড</a><a href="#">বন্ড ব্যবস্থাপনা</a><a href="#">আটক পণ্য</a><a href="#">ই নিলাম</a></div><div class="mc"><h5><i data-lucide="percent"></i>শুল্ক ও কর</h5><a href="#">অপারেটিভ ট্যারিফ</a><a href="#">শুল্ক তালিকা</a><a href="#">আবগারি শুল্ক</a><a href="#">সারচার্জ</a></div><div class="mc"><h5><i data-lucide="plane"></i>যাত্রী ও তথ্য</h5><a href="#">ব্যাগেজ রুলস</a><a href="#">বিমানবন্দর কাস্টমস</a><a href="#">কাস্টমস প্রশ্নোত্তর</a><a href="#">বাংলাদেশ কাস্টমস পোর্টাল</a></div><a class="mf" href="#"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>আমদানিকারকের জন্য</small><b>পণ্যের শুল্কহার</b><p>এইচএস কোড বা পণ্যের নাম লিখুন</p><span>শুল্কহার খুঁজুন<i data-lucide="search"></i></span></a></div></div></div></div><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-pay">কর পরিশোধ<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-pay"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="wallet"></i>পরিশোধের উপায়</h5><a href="#">এ চালান</a><a href="#">সোনালী ই পেমেন্ট</a><a href="#">অগ্রিম কর</a><a href="#">কর প্রতিনিধি</a></div><div class="mc"><h5><i data-lucide="life-buoy"></i>সমস্যা হলে</h5><a href="#">চালান যাচাই</a><a href="#">টাকা কেটেছে, চালান নেই</a><a href="#">পেমেন্ট হেল্পলাইন ১৬৫৫৫</a></div><a class="mf" href="#"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>ব্যাংক, বিকাশ, নগদ, রকেট</small><b>যেকোনো কর এক জায়গায়</b><p>আয়কর, ভ্যাট ও শুল্ক</p><span>এ চালানে কর দিন<i data-lucide="arrow-right"></i></span></a></div></div></div></div><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-law">আইন ও ফর্ম<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-law"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="scroll-text"></i>আইন ও বিধি</h5><a href="#">আইন</a><a href="#">বিধিমালা</a><a href="#">এসআরও</a><a href="#">সাধারণ আদেশ</a><a href="#">নির্দেশনা</a><a href="#">প্রজ্ঞাপন</a></div><div class="mc"><h5><i data-lucide="landmark"></i>নীতি ও রুলিং</h5><a href="#">অ্যাডভান্স রুলিং</a><a href="#">বন্ড এনটাইটেলমেন্ট</a><a href="#">রাজস্ব নীতি</a><a href="#">দ্বৈত কর পরিহার চুক্তি</a></div><div class="mc"><h5><i data-lucide="file-text"></i>ফর্ম</h5><a href="#">মূসক ফর্ম</a><a href="#">আয়কর ফর্ম</a><a href="#">অন্যান্য ফর্ম</a><a href="#">ফর্ম পোর্টাল</a></div><form class="mf ms" onsubmit="return false"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>এক জায়গায় খুঁজুন</small><b>আইন, এসআরও বা ফর্ম</b><label><i data-lucide="search"></i><input type="search" placeholder="যেমন: মূসক ৯.১" aria-label="আইন, এসআরও বা ফর্ম খুঁজুন"></label><span>সব আইন দেখুন<i data-lucide="arrow-right"></i></span></form></div></div></div></div><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-pub">প্রকাশনা<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-pub"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="library"></i>প্রকাশনা</h5><a href="#">বার্ষিক রাজস্ব প্রতিবেদন</a><a href="#">ভ্যাট</a><a href="#">আয়কর</a><a href="#">কাস্টমস</a><a href="#">সব প্রকাশনা</a></div><div class="mc"><h5><i data-lucide="bar-chart-3"></i>তথ্য ও পরিসংখ্যান</h5><a href="#">গবেষণা ও পরিসংখ্যান</a><a href="#">রাজস্ব আহরণ</a><a href="#">বাজেট</a><a href="#">জরিপ রিপোর্ট</a></div><div class="mc"><h5><i data-lucide="folder-kanban"></i>প্রকল্প</h5><a href="#">অ্যাকসেস প্রোগ্রাম</a><a href="#">বিএমএপি</a><a href="#">ন্যাশনাল সিঙ্গেল উইন্ডো</a><a href="#">ভিওপি ভ্যাট</a></div><a class="mf" href="#"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>নতুন প্রকাশ</small><b>বার্ষিক রাজস্ব প্রতিবেদন</b><p>২০২৫ ও ২৬ · ১৪৪ পৃষ্ঠা</p><span>পিডিএফ পড়ুন<i data-lucide="download"></i></span></a></div></div></div></div><div class="ni"><button class="nt" type="button" aria-expanded="false" aria-controls="mm-help">সহায়তা<i data-lucide="chevron-down"></i></button><div class="mm" id="mm-help"><div class="mmi"><div class="mg"><div class="mc"><h5><i data-lucide="message-circle-question"></i>প্রশ্ন ও যোগাযোগ</h5><a href="#">প্রশ্নোত্তর</a><a href="#">যোগাযোগ</a><a href="#">অফিস খুঁজুন</a><a href="#">কল সেন্টার</a></div><div class="mc"><h5><i data-lucide="shield-check"></i>অভিযোগ ও নিষ্পত্তি</h5><a href="#">অভিযোগ প্রতিকার · GRS</a><a href="#">বিকল্প বিরোধ নিষ্পত্তি · ADR</a><a href="#">প্রতারণা জানান</a><a href="#">তথ্য অধিকার</a></div><a class="mf" href="tel:09643717171"><svg class="mt" data-m="mm" aria-hidden="true"></svg><small>রবি থেকে বৃহস্পতি, ৯টা থেকে ৫টা</small><b>কল সেন্টার</b><p>ফোনে সরাসরি সাহায্য</p><span>০৯৬৪৩ ৭১৭১৭১<i data-lucide="phone"></i></span></a></div></div></div></div></nav>
+  <a class="btn btn-g btn-sm" id="hbtn" href="#start"><i data-lucide="file-text"></i>রিটার্ন দাখিল করুন</a><button class="mnu" type="button" aria-label="মেনু" aria-expanded="false" aria-controls="mpan"><i data-lucide="menu"></i></button><div class="mpan" id="mpan"></div>
+</div></div></header>
+<main class="wrap pg" id="top">
+<nav class="crumb" aria-label="আপনি এখন এখানে"><ol><li><a href="../">হোম</a><i data-lucide="chevron-right"></i></li><li aria-current="page">ই রিটার্ন</li></ol></nav>
+
+<section class="hero" id="start">
+ <div class="hL"><svg class="mt" data-m="hT" aria-hidden="true"></svg>
+  <p class="pill" id="pill"><i></i>জরিমানা ছাড়া রিটার্নের শেষ দিন <b>৩১ ডিসেম্বর</b></p>
+  <h1 class="gr">অনলাইনে আয়কর রিটার্ন দাখিল</h1>
+  <p class="sub">প্রথমবার দিচ্ছেন? আগে নিয়মগুলো দেখে নিন, তারপর শুরু করুন।</p>
+  <dl class="facts"><div><dt>কোথায় করবেন</dt><dd>ল্যাপটপ বা ডেস্কটপে</dd></div><div><dt>কাগজ আপলোড</dt><dd>করতে হয় না</dd></div><div><dt>একবারে শেষ না হলে</dt><dd>সেভ করে পরে করুন</dd></div><div><dt>জমা দিলে হাতে পাবেন</dt><dd>প্রাপ্তিস্বীকার, সাথে সাথে</dd></div></dl>
+  <div class="ask2"><b>আগে জেনে নিন</b><p><a href="#who"><i data-lucide="user-check"></i>আমাকে কি দিতে হবে?</a><a href="#docs"><i data-lucide="folder-open"></i>কী কী হাতে রাখব?</a><a href="#q7" data-q="q7"><i data-lucide="file-badge"></i>কর সনদ কোথায় পাব?</a></p></div><nav class="jump" aria-label="এই পাতায় যা আছে"><a href="#who">কাকে দিতে হবে</a><a href="#when">কখন দেবেন</a><a href="#docs">কী হাতে রাখবেন</a><a href="#steps">চার ধাপ</a><a href="#help">সাহায্য</a></nav>
+ </div>
+ <div class="rt"><div class="lg"><svg class="mt" data-m="hT" aria-hidden="true"></svg><h2>নিবন্ধন করা আছে</h2><p>টিআইএন আর পাসওয়ার্ড দিয়ে ঢুকুন</p><div class="ft2"><a class="btn btn-g" id="login" href="https://etaxnbr.gov.bd/#/auth/sign-in" target="_blank" rel="noopener">লগইন করে রিটার্ন দিন<i data-lucide="arrow-right"></i></a><p class="site"><i data-lucide="lock"></i><span>অফিসিয়াল সাইট <span class="lat">etaxnbr.gov.bd</span></span></p></div></div><div class="nw"><h2>প্রথমবার দিচ্ছি</h2><p>টিআইএন আর নিজের নামের সিম লাগবে</p><div class="ft2"><a class="btn btn-line" href="https://etaxnbr.gov.bd/#/auth/sign-up" target="_blank" rel="noopener">নিবন্ধন শুরু করুন<i data-lucide="arrow-right"></i></a></div></div></div>
+ <div class="hR">
+  <h2><span class="dsk">প্রথমবার?<br>আগে নিবন্ধন করুন</span><span class="mb" hidden>এই ফোনেই খুলতে চান?</span></h2><p class="mb sub" hidden style="font-size:15px;margin-top:4px">অনেক সুবিধা ফোনে আসে না</p>
+  <div class="two"><a class="btn btn-g" href="https://etaxnbr.gov.bd/#/auth/sign-up" target="_blank" rel="noopener">নিবন্ধন শুরু করুন<i data-lucide="arrow-right"></i></a><a class="btn btn-o" href="https://etaxnbr.gov.bd/#/auth/sign-in" target="_blank" rel="noopener">নিবন্ধন করা আছে, লগইন করি<i data-lucide="arrow-right"></i></a><p class="site"><i data-lucide="lock"></i><span>অফিসিয়াল সাইট <span class="lat">etaxnbr.gov.bd</span></span></p></div>
+ </div>
+</section>
+
+<section class="duo sec">
+ <div class="card" id="who"><div class="wh"><h2 class="gr">রিটার্ন দিতে হবে, যদি</h2><details class="opt"><summary><span>যাঁদের অনলাইনে <span class="w0">দেওয়া </span>বাধ্যতামূলক নয়</span><i data-lucide="chevron-down"></i></summary><div class="fl"><ul><li>৬৫ বা তার বেশি বয়সী</li><li>বিদেশে থাকা বাংলাদেশি</li><li>শারীরিকভাবে অসমর্থ বা বিশেষ চাহিদাসম্পন্ন</li><li>মৃত করদাতার আইনগত প্রতিনিধি</li><li>বাংলাদেশে কর্মরত বিদেশি নাগরিক</li></ul><p><i data-lucide="info"></i>চাইলে তাঁরাও অনলাইনে দিতে পারবেন</p></div></details></div>
+  <ul class="why"><li><i data-lucide="check"></i><span>বছরে করযোগ্য আয় ৪,০০,০০০ টাকার বেশি, নারী বা বয়স ৬৫+ হলে ৪,৫০,০০০</span></li><li><i data-lucide="check"></i><span>সরকারি চাকরি করেন, বা কোম্পানির শেয়ারহোল্ডার পরিচালক</span></li><li><i data-lucide="check"></i><span>গত তিন বছরের কোনো বছর করযোগ্য আয় ছিল</span></li><li><i data-lucide="check"></i><span>২০ লাখ টাকার বেশি ঋণ বা ট্রেড লাইসেন্স নবায়নে রিটার্ন জমার প্রমাণ লাগবে</span></li></ul>
+  <div class="mr"><p class="more"><a class="go" href="https://nbr.gov.bd/uploads/news-scroller/Aykor_Nirdashikha_2026-2027_BG_Press_Modify_Copy.pdf#page=10" target="_blank" rel="noopener">মোট ৪৬টি ক্ষেত্র, পুরো তালিকা দেখুন<i data-lucide="arrow-right"></i></a></p></div>
+  <div class="cgoR"><div><h3>আপনার কর কত হতে পারে?</h3><p>আয় দিলেই আনুমানিক হিসাব দেখা যাবে</p></div><button class="btn btn-sm btn-line" id="cop" type="button" aria-haspopup="dialog" aria-controls="cdlg"><i data-lucide="calculator"></i>হিসাব করুন</button></div>
+ </div>
+ <div class="tm" id="when"><svg class="mt" data-m="calc" aria-hidden="true"></svg><p class="kick" id="tToday">এখন দিলে</p><h2 id="tHead">সাধারণ হারে কর</h2>
+  <div class="pnl"><ul class="bands" id="bands"><li><span>জুলাই থেকে সেপ্টেম্বর</span><div><b>৫% রেয়াত</b><small>সর্বোচ্চ ২৫,০০০ টাকা</small></div><em></em></li><li><span>অক্টোবর থেকে ডিসেম্বর</span><div><b>সাধারণ হারে কর</b><small>৩১ ডিসেম্বর পর্যন্ত</small></div><em></em></li><li><span>জানুয়ারি থেকে মার্চ</span><div><b>২% অতিরিক্ত কর</b><small>কমপক্ষে ৩,০০০ টাকা</small></div><em></em></li><li><span>এপ্রিল থেকে জুন</span><div><b>৫% অতিরিক্ত কর</b><small>কমপক্ষে ৫,০০০ টাকা</small></div><em></em></li></ul>
+  <h3 class="xh">যাঁদের শেষ তারিখ আলাদা</h3>
+  <ul class="ex"><li><p>প্রথমবার রিটার্ন দিলে<small id="early">৩১ ডিসেম্বরের মধ্যে দেওয়াই ভালো</small></p><b>৩০ জুন</b></li><li><p>পড়াশোনা বা কাজে বিদেশে থাকলে<small>বৈধ ভিসা ও পারমিট থাকতে হবে</small></p><b>ফেরার ৯০ দিনের মধ্যে</b></li></ul>
+  </div>
+ </div>
+</section>
+
+<dialog class="cdlg" id="cdlg" aria-labelledby="cttl">
+  <button class="cx" id="cx" type="button" aria-label="বন্ধ করুন"><i data-lucide="x"></i></button>
+  <div class="cal" id="calc">
+   <div class="cbt"><h3 id="cttl">আপনার কর কত হতে পারে?</h3>
+   <div class="ir"><label for="ci" id="cl"></label><span class="fi"><input id="ci" inputmode="numeric" autocomplete="off" value="৯,০০,০০০"><em>টাকা</em></span><input type="range" id="cr" min="0" max="1000" step="1" aria-labelledby="cl"><p class="sc" aria-hidden="true"><span>০</span><span style="--x:.316">৫ লাখ</span><span style="--x:.447">১০ লাখ</span><span style="--x:.707">২৫ লাখ</span><span>৫০ লাখ</span></p></div>
+   <div class="cf"><label><b>আয়ের উৎস</b><span class="fi"><select id="cs"><option value="job">বেসরকারি চাকরি</option><option value="gov">সরকারি চাকরি</option><option value="oth">ব্যবসা বা অন্য</option></select><i data-lucide="chevron-down"></i></span></label>
+   <label><b>আপনি</b><span class="fi"><select id="cw"><option value="400000">সাধারণ করদাতা</option><option value="450000">নারী বা বয়স ৬৫+</option><option value="525000">প্রতিবন্ধী বা তৃতীয় লিঙ্গ</option><option value="550000">গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধা বা আহত জুলাই যোদ্ধা</option></select><i data-lucide="chevron-down"></i></span></label>
+   <label><b>রেয়াতযোগ্য বিনিয়োগ</b><span class="fi"><input id="cv" inputmode="numeric" autocomplete="off" placeholder="০"><em>টাকা</em></span></label></div>
+   <p class="cn">২০২৬ থেকে ২৭ করবর্ষের আনুমানিক হিসাব। সারচার্জ, টার্নওভার কর আর আগে কাটা কর ধরা হয়নি। <a href="https://nbr.gov.bd/uploads/news-scroller/Aykor_Nirdashikha_2026-2027_BG_Press_Modify_Copy.pdf#page=19" target="_blank" rel="noopener">করহার দেখুন</a></p>
+   <p class="vh" id="csr" aria-live="polite"></p></div>
+   <div class="ctp"><div class="ch"><p id="ck"></p><strong id="ct" aria-hidden="true"><span></span> <small>টাকা</small></strong></div>
+   <div class="slb" id="cb" role="img"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <dl class="led" aria-hidden="true"><div><dt>করযোগ্য আয়</dt><dd id="l1"></dd></div><div><dt><i></i>করমুক্ত সীমা</dt><dd id="l2"></dd></div><div><dt>হার ধরে কর</dt><dd id="l3"></dd></div><div><dt>বিনিয়োগের রেয়াত</dt><dd id="l4"></dd></div></dl>
+   <span id="cd1" hidden></span><span id="cd2"></span></div></div>
+</dialog>
+
+<section class="card sec" id="docs">
+ <div class="top"><div><h2 class="gr">শুরুর আগে হাতের কাছে রাখুন</h2></div></div>
+ <div class="docs">
+  <div class="dg">
+   <div><h3>নিবন্ধন করতে লাগবে</h3><ul class="dl">
+   <li class="c0"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>টিআইএন</b></span></label><a class="go tn" href="https://secure.incometax.gov.bd/TINHome" target="_blank" rel="noopener" aria-label="টিআইএন না থাকলে নতুন নিন"><span class="q0">নেই?</span>নতুন নিন<i data-lucide="arrow-right"></i></a></li>
+   <li class="c1"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>নিজের নামের মোবাইল নম্বর</b></span></label></li>
+   <li class="c2"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>ল্যাপটপ বা ডেস্কটপ</b></span></label></li></ul></div>
+   <div><h3>তথ্য পূরণে লাগবে</h3><ul class="dl">
+   <li class="c3"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>বেতন সনদ বা আয়ের হিসাব</b></span></label></li>
+   <li class="c1"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>ব্যাংক বিবরণী</b></span></label></li>
+   <li class="c0"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>বিনিয়োগের প্রমাণ</b></span></label></li>
+   <li class="c2"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>সম্পদ, দায় ও সংসার খরচের হিসাব</b></span></label></li>
+   <li class="c3"><label><input type="checkbox"><span class="tl"><i data-lucide="check"></i></span><span><b>উৎসে কর কাটা হলে তার প্রমাণ</b></span></label></li></ul></div>
+   <p class="pr"><button class="go" id="prn" type="button"><i data-lucide="printer"></i><span id="prt">তালিকা ছাপুন</span></button></p>
+  </div>
+  <div class="sum"><svg class="bk" viewBox="0 0 110 40" aria-hidden="true"><path d="M0 40V8A8 8 0 0 1 8 0H84Q89 0 92.500 3.300L100 10.500Q104 14.200 109.500 14.200V40Z" fill="#7FB89F"/></svg><ul class="shs" id="shs" aria-hidden="true"><li class="bl"></li><li class="bl"></li><li class="c0"><i data-lucide="id-card"></i><span>টিআইএন</span></li><li class="c1"><i data-lucide="smartphone"></i><span>নিজের নামের মোবাইল নম্বর</span></li><li class="c2"><i data-lucide="laptop"></i><span>ল্যাপটপ বা ডেস্কটপ</span></li><li class="c3"><i data-lucide="banknote"></i><span>বেতন সনদ বা আয়ের হিসাব</span></li><li class="c1"><i data-lucide="landmark"></i><span>ব্যাংক বিবরণী</span></li><li class="c0"><i data-lucide="trending-up"></i><span>বিনিয়োগের প্রমাণ</span></li><li class="c2"><i data-lucide="house"></i><span>সম্পদ, দায় ও সংসার খরচের হিসাব</span></li><li class="c3"><i data-lucide="receipt-text"></i><span>উৎসে কর কাটা হলে তার প্রমাণ</span></li></ul><div class="pkw"><div class="pk"><svg class="mt" data-m="calc" aria-hidden="true"></svg><p class="kick">আপনার ফাইল</p><p class="n" id="cnt" aria-live="polite">যা আছে, টিক দিন</p><div class="bar7" id="bar7" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+ </div>
+</section>
+
+<section class="card sec" id="steps">
+ <div class="fx" id="fx"><div class="fxL"><h2 class="gr">চার ধাপে রিটার্ন</h2><ol class="sxs"><li><button type="button" class="sx" aria-pressed="false" aria-controls="pdet"><span class="run"><i></i></span><span class="num">১</span><b>নিবন্ধন / লগইন</b><small>প্রথমবার ওটিপি, পরে পাসওয়ার্ড</small></button></li><li><button type="button" class="sx" aria-pressed="false" aria-controls="pdet"><span class="run"><i></i></span><span class="num">২</span><b>তথ্য পূরণ</b><small>আয়, বিনিয়োগ, সম্পদ</small></button></li><li><button type="button" class="sx" aria-pressed="false" aria-controls="pdet"><span class="run"><i></i></span><span class="num">৩</span><b>কর পরিশোধ</b><small>ভেতরেই, আলাদা সাইটে নয়</small></button></li><li><button type="button" class="sx" aria-pressed="false" aria-controls="pdet"><span class="run"><i></i></span><span class="num">৪</span><b>দাখিল ও প্রাপ্তিস্বীকার</b><small>সাথে সাথে পিডিএফ</small></button></li></ol></div>
+  <div class="flowR"><svg class="mt" data-m="phoneBg" aria-hidden="true"></svg><div id="pdet"><div class="dc" hidden><h3>নিবন্ধন / লগইন</h3><ul><li class="ck"><i data-lucide="check"></i><span>টিআইএন ও মোবাইল নম্বর দিন</span></li><li class="ck"><i data-lucide="check"></i><span>মোবাইলে আসা ৬ সংখ্যার ওটিপি লিখুন</span></li><li class="ck"><i data-lucide="check"></i><span>একটি পাসওয়ার্ড ঠিক করুন</span></li></ul><div class="kp"><b>পাসওয়ার্ডের নিয়ম</b><p>কমপক্ষে ৮ অক্ষর, সাথে বড় ও ছোট হাতের ইংরেজি, সংখ্যা আর চিহ্ন</p></div></div><div class="dc" hidden><h3>তথ্য পূরণ</h3><ul><li class="ck"><i data-lucide="check"></i><span>লগইনের পর “Submission”, তারপর “Regular e-Return” চাপুন</span></li><li class="ck"><i data-lucide="check"></i><span>আয়, বিনিয়োগ, সংসার খরচ, সম্পদ ও দায় লিখুন</span></li><li class="ck"><i data-lucide="check"></i><span>একবারে শেষ না হলে সেভ করে রাখুন</span></li></ul><div class="kp"><b>গতবার অনলাইনে দিয়েছিলেন?</b><p>সম্পদের পাতায় “Import and Autofill” চাপলে আগের তথ্য চলে আসবে</p></div></div><div class="dc" hidden><h3>কর পরিশোধ</h3><ul><li class="ck"><i data-lucide="check"></i><span>কত কর বাকি, সাইট নিজেই দেখায়</span></li><li class="ck"><i data-lucide="check"></i><span>“Pay Now” চেপে মাধ্যম বেছে নিন</span></li><li class="ck"><i data-lucide="check"></i><span>বেতন বা ব্যাংকে কাটা কর থাকলে সেটিও যোগ করুন</span></li></ul><div class="kp"><b>রেখে দিন</b><p>চালান নম্বর বা লেনদেনের রসিদ</p></div></div><div class="dc" hidden><h3>দাখিল ও প্রাপ্তিস্বীকার</h3><ul><li class="ck"><i data-lucide="check"></i><span>সব তথ্য মিলিয়ে দেখে জমা দিন</span></li><li class="ck"><i data-lucide="check"></i><span>প্রাপ্তিস্বীকার আর কর সনদ নামিয়ে রাখুন</span></li><li class="ck"><i data-lucide="check"></i><span>পরে পাবেন “Tax Record” মেনুতে</span></li></ul><div class="kp"><b>মনে রাখুন</b><p>ভুল হলে ১৮০ দিনের মধ্যে একবার সংশোধন করা যায়</p></div></div></div>
+   <div class="dev" aria-hidden="true"><span class="kb k1"></span><span class="kb k2"></span><span class="kb k3"></span><span class="kb k4"></span><div class="phn"><div class="sbr"><span>৯:৪১</span><span class="isl"></span><span class="si"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div><div class="ah"><img src="img/govt-seal.svg" alt=""><b>ই রিটার্ন</b><em id="pof">ধাপ ১ / ৪</em></div><div class="url"><i data-lucide="lock"></i><span class="lat">etaxnbr.gov.bd</span><span class="pv">প্রিভিউ · আসল ফর্ম নয়</span></div><div class="pb" id="ppb"><i></i><i></i><i></i><i></i></div><div class="mini" hidden><small>টিআইএন (উদাহরণ)</small><div class="f ok">৪৭২৯ ••• ৩৫৬১<i data-lucide="check"></i></div><small>মোবাইল (উদাহরণ)</small><div class="f fo">০১৭১১ ••• ৪২১</div><div class="btn btn-g">ওটিপি পাঠান</div></div><div class="mini" hidden><small>বেতন থেকে আয় (উদাহরণ)</small><div class="f ">৳ ৬,৫০,০০০</div><small>বিনিয়োগ (উদাহরণ)</small><div class="f ">৳ ৬০,০০০</div><div class="btn btn-g">পরের ধাপ</div></div><div class="mini" hidden><div class="pays"><span class="pay "><span><img src="img/sonali.svg" alt=""></span>ব্যাংক</span><span class="pay on"><span><img src="img/bkash-bird.svg" alt=""></span>বিকাশ</span><span class="pay "><span><img src="img/nagad-mark.svg" alt=""></span>নগদ</span><span class="pay cd"><span><img src="img/visa.svg" alt=""></span>কার্ড</span></div><div class="f am"><span>পরিমাণ (উদাহরণ)</span>৳ ১২,৫০০</div><div class="btn btn-g">পরিশোধ করুন</div></div><div class="mini" hidden><div class="okr"><i data-lucide="check"></i><b>রিটার্ন জমা হয়েছে</b></div><div class="f ">প্রাপ্তিস্বীকার<i data-lucide="download"></i></div><div class="f ">কর সনদ<i data-lucide="download"></i></div><div class="btn btn-g">পিডিএফ ডাউনলোড</div></div></div><span class="glare"></span></div></div></div>
+ <div class="top"><div><h2 class="gr">চার ধাপে রিটার্ন</h2></div><div class="acts"><a class="btn btn-line btn-sm" href="https://nbr.gov.bd/uploads/news-scroller/Aykor_Nirdashikha_2026-2027_BG_Press_Modify_Copy.pdf" target="_blank" rel="noopener"><i data-lucide="download"></i>আয়কর নির্দেশিকা</a><a class="btn btn-line btn-sm" href="https://www.youtube.com/@nbr.bangladesh" target="_blank" rel="noopener"><i data-lucide="play"></i>ভিডিওতে দেখুন</a></div></div>
+ <ol class="steps" id="stp"><li><button type="button" aria-expanded="false" aria-controls="sg1"><span class="no">১</span><b>নিবন্ধন / লগইন</b><small>প্রথমবার ওটিপি, পরে পাসওয়ার্ড</small></button></li><li><button type="button" aria-expanded="false" aria-controls="sg2"><span class="no">২</span><b>তথ্য পূরণ</b><small>আয়, বিনিয়োগ, সম্পদ</small></button></li><li><button type="button" aria-expanded="false" aria-controls="sg3"><span class="no">৩</span><b>কর পরিশোধ</b><small>ভেতরেই, আলাদা সাইটে নয়</small></button></li><li><button type="button" aria-expanded="false" aria-controls="sg4"><span class="no">৪</span><b>দাখিল ও প্রাপ্তিস্বীকার</b><small>সাথে সাথে পিডিএফ</small></button></li></ol>
+ <div id="stages"><div class="stage" id="sg1" role="region" aria-label="নিবন্ধন / লগইন" hidden><div class="pan"><h3>নিবন্ধন / লগইন</h3><ul><li class="ck"><i data-lucide="check"></i><span>টিআইএন ও মোবাইল নম্বর দিন</span></li><li class="ck"><i data-lucide="check"></i><span>মোবাইলে আসা ৬ সংখ্যার ওটিপি লিখুন</span></li><li class="ck"><i data-lucide="check"></i><span>একটি পাসওয়ার্ড ঠিক করুন</span></li></ul><div class="keep"><h4>পাসওয়ার্ডের নিয়ম</h4><p>কমপক্ষে ৮ অক্ষর, সাথে বড় ও ছোট হাতের ইংরেজি, সংখ্যা আর চিহ্ন</p></div></div><div class="scr"><svg class="mt" data-m="phoneBg" aria-hidden="true"></svg><div class="win"><div class="wb"><span><i data-lucide="lock"></i><span class="lat">etaxnbr.gov.bd</span></span><span>প্রিভিউ · আসল ফর্ম নয়</span></div><div class="wc"><div class="wh"><b>নিবন্ধন</b><span>ধাপ ১ / ৪</span></div><div class="bar4" aria-hidden="true"><i class="y"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="ff"><div><small>টিআইএন (উদাহরণ)</small><span class="">৪৭২৯ ••• ৩৫৬১</span></div><div><small>মোবাইল (উদাহরণ)</small><span class="">০১৭১১ ••• ৪২১</span></div><div><small>ওটিপি</small><span class="fo">৬ সংখ্যা</span></div><div><small>নতুন পাসওয়ার্ড</small><span class="">••••••••</span></div></div></div></div></div></div><div class="stage" id="sg2" role="region" aria-label="তথ্য পূরণ" hidden><div class="pan"><h3>তথ্য পূরণ</h3><ul><li class="ck"><i data-lucide="check"></i><span>লগইনের পর “Submission”, তারপর “Regular e-Return” চাপুন</span></li><li class="ck"><i data-lucide="check"></i><span>আয়, বিনিয়োগ, সংসার খরচ, সম্পদ ও দায় লিখুন</span></li><li class="ck"><i data-lucide="check"></i><span>একবারে শেষ না হলে সেভ করে রাখুন</span></li></ul><div class="keep"><h4>গতবার অনলাইনে দিয়েছিলেন?</h4><p>সম্পদের পাতায় “Import and Autofill” চাপলে আগের তথ্য চলে আসবে</p></div></div><div class="scr"><svg class="mt" data-m="phoneBg" aria-hidden="true"></svg><div class="win"><div class="wb"><span><i data-lucide="lock"></i><span class="lat">etaxnbr.gov.bd</span></span><span>প্রিভিউ · আসল ফর্ম নয়</span></div><div class="wc"><div class="wh"><b>তথ্য পূরণ, উদাহরণ</b><span>ধাপ ২ / ৪</span></div><div class="bar4" aria-hidden="true"><i class="y"></i><i class="y"></i><i class=""></i><i class=""></i></div><div class="ff"><div><small>বেতন থেকে আয়</small><span class="fo">৬,৫০,০০০ টাকা</span></div><div><small>বিনিয়োগ</small><span class="">৬০,০০০ টাকা</span></div><div><small>সংসার খরচ</small><span class="">৪,২০,০০০ টাকা</span></div><div><small>সম্পদ ও দায়</small><span class="">পরে লিখব</span></div></div></div></div></div></div><div class="stage" id="sg3" role="region" aria-label="কর পরিশোধ" hidden><div class="pan"><h3>কর পরিশোধ</h3><ul><li class="ck"><i data-lucide="check"></i><span>কত কর বাকি, সাইট নিজেই দেখায়</span></li><li class="ck"><i data-lucide="check"></i><span>“Pay Now” চেপে মাধ্যম বেছে নিন</span></li><li class="ck"><i data-lucide="check"></i><span>বেতন বা ব্যাংকে কাটা কর থাকলে সেটিও যোগ করুন</span></li></ul><div class="keep"><h4>রেখে দিন</h4><p>চালান নম্বর বা লেনদেনের রসিদ</p></div></div><div class="scr"><svg class="mt" data-m="phoneBg" aria-hidden="true"></svg><div class="win"><div class="wb"><span><i data-lucide="lock"></i><span class="lat">etaxnbr.gov.bd</span></span><span>প্রিভিউ · আসল ফর্ম নয়</span></div><div class="wc"><div class="wh"><b>কর পরিশোধ</b><span>ধাপ ৩ / ৪</span></div><div class="bar4" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class=""></i></div><ul class="ways"><li class="fo"><span>মোবাইল ব্যাংকিং</span><span><img src="img/bkash-bird.svg" alt="বিকাশ"><img src="img/nagad-mark.svg" alt="নগদ">রকেট</span></li><li class=""><span>ডেবিট বা ক্রেডিট কার্ড</span><span><img src="img/visa.svg" alt="ভিসা"><img src="img/mastercard.svg" alt="মাস্টারকার্ড"></span></li><li class=""><span>ইন্টারনেট ব্যাংকিং</span></li></ul></div></div></div></div><div class="stage" id="sg4" role="region" aria-label="দাখিল ও প্রাপ্তিস্বীকার" hidden><div class="pan"><h3>দাখিল ও প্রাপ্তিস্বীকার</h3><ul><li class="ck"><i data-lucide="check"></i><span>সব তথ্য মিলিয়ে দেখে জমা দিন</span></li><li class="ck"><i data-lucide="check"></i><span>প্রাপ্তিস্বীকার আর কর সনদ নামিয়ে রাখুন</span></li><li class="ck"><i data-lucide="check"></i><span>পরে পাবেন “Tax Record” মেনুতে</span></li></ul><div class="keep"><h4>মনে রাখুন</h4><p>ভুল হলে ১৮০ দিনের মধ্যে একবার সংশোধন করা যায়</p></div></div><div class="scr"><svg class="mt" data-m="phoneBg" aria-hidden="true"></svg><div class="win"><div class="wb"><span><i data-lucide="lock"></i><span class="lat">etaxnbr.gov.bd</span></span><span>প্রিভিউ · আসল ফর্ম নয়</span></div><div class="wc"><div class="wh"><b>রিটার্ন জমা হয়েছে</b><span>ধাপ ৪ / ৪</span></div><div class="bar4" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></div><ul class="ways"><li class="fo"><span>প্রাপ্তিস্বীকার</span><span class="dn"><i data-lucide="download"></i>পিডিএফ</span></li><li class=""><span>কর সনদ</span><span class="dn"><i data-lucide="download"></i>পিডিএফ</span></li><li class=""><span>রিটার্নের কপি</span><span class="dn"><i data-lucide="download"></i>পিডিএফ</span></li></ul></div></div></div></div></div>
+ <div class="end"><div class="two2"><a class="btn btn-line lg" href="https://etaxnbr.gov.bd/#/auth/sign-up" target="_blank" rel="noopener">নিবন্ধন শুরু করুন<i data-lucide="arrow-right"></i></a><a class="btn btn-g lg" href="https://etaxnbr.gov.bd/#/auth/sign-in" target="_blank" rel="noopener">লগইন করে রিটার্ন দিন<i data-lucide="arrow-right"></i></a></div><p class="site"><i data-lucide="laptop"></i>ল্যাপটপ বা ডেস্কটপে করুন</p><div class="acts2"><a class="go" href="https://nbr.gov.bd/uploads/news-scroller/Aykor_Nirdashikha_2026-2027_BG_Press_Modify_Copy.pdf" target="_blank" rel="noopener"><i data-lucide="download"></i>আয়কর নির্দেশিকা</a><a class="go" href="https://www.youtube.com/@nbr.bangladesh" target="_blank" rel="noopener"><i data-lucide="play"></i>ভিডিওতে দেখুন</a></div></div>
+</section>
+
+<section class="sec" id="help">
+ <div class="hwide">
+ <div class="hgrid"><div class="hcp"><h2>কোথাও আটকে গেলে,<br>আমরা আছি</h2><img src="img/help-real.jpg" alt="কল সেন্টারে হেডসেট পরে সারি বেঁধে কাজ করছেন কর্মীরা" loading="lazy" decoding="async">
+  <div class="cpT"><p class="cpK">আয়কর কল সেন্টার</p><a class="cpN" href="tel:09643717171"><i data-lucide="phone"></i>09643717171</a><p class="cpS">সকাল ৯টা থেকে বিকাল ৫টা, ছুটির দিন বাদে</p>
+  <div class="cpR"><p><b>ফোনে না পেলে</b><span>অনলাইনে টিকিট খুলুন</span></p><a class="btn btn-sm btn-line" href="https://ticket.etaxnbr.gov.bd/" target="_blank" rel="noopener">লিখে জানান<i data-lucide="arrow-right"></i></a></div></div></div>
+ <div class="faq" id="qas">
+<div class="qa" id="q8"><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq8"><span class="ic lf"><i data-lucide="circle-help"></i></span><span class="qt">কোনো ঘর বুঝতে পারছি না</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq8"><div><div class="in">ঘরের পাশের “?” চিহ্নে চাপুন, ব্যাখ্যা দেখতে পাবেন। তবু না বুঝলে কল সেন্টারে ফোন করুন। এর মধ্যে রিটার্ন সেভ করে রাখতে পারেন।</div></div></div></div>
+<div class="qa" id="q10"><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq10"><span class="ic lf"><i data-lucide="wallet"></i></span><span class="qt">বেতন থেকে কাটা কর কোথায় দেখাব</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq10"><div><div class="in">“Tax &amp; Payment” অংশে “Update Tax Payment Status”, তারপর “Claim source tax” চাপুন।<ol><li>সরকারি চাকরিতে iBAS থেকে বেতন হলে “Salary (iBAS++)” বেছে নিন</li><li>অন্য সবাই “Salary (others)” এ চালান বা সনদের তথ্য লিখুন</li></ol></div></div></div></div>
+<div class="qa" id="q12"><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq12"><span class="ic lf"><i data-lucide="history"></i></span><span class="qt">গতবারের সম্পদ আবার লিখতে হবে?</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq12"><div><div class="in">না, গতবার অনলাইনে জমা দিয়ে থাকলে সম্পদ ও দায়ের পাতায় “Autofill” চাপুন। আগের তথ্য চলে আসবে, এরপর যা বদলেছে তা ঠিক করুন।</div></div></div></div>
+<div class="qa" id="q4"><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq4"><span class="ic lf"><svg class="lucide lucide-taka" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6.5a2.5 2.5 0 1 1 5 0v10a3.5 3.5 0 0 0 7 0V16"/><path d="M7 11h7"/><circle cx="17.5" cy="15" r="1"/></svg></span><span class="qt">টাকা কেটেছে, চালান দেখাচ্ছে না</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq4"><div><div class="in">রিটার্ন সেভ করে লগ আউট করুন, তারপর আবার লগইন করে পরিশোধের পাতা দেখুন। তবু না এলে লেনদেনের রসিদসহ কল সেন্টারে জানান।</div></div></div></div>
+<div class="qa" id="q5"><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq5"><span class="ic lf"><i data-lucide="file-pen-line"></i></span><span class="qt">রিটার্নে ভুল হয়েছে, ঠিক করব কীভাবে</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq5"><div><div class="in">জমার ১৮০ দিনের মধ্যে অনলাইনে সংশোধিত রিটার্ন দিন। এটি একবারই দেওয়া যায়, তাই ভালো করে মিলিয়ে নিন।</div></div></div></div>
+<div class="qa" id="q11" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq11"><span class="ic lf"><i data-lucide="piggy-bank"></i></span><span class="qt">সঞ্চয়পত্রের আয় কীভাবে দেখাব</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq11"><div><div class="in">সঞ্চয়পত্রের ঘরে “Import from NSD” চাপুন। আপনার অনলাইন সঞ্চয়পত্রগুলো দেখাবে, বেছে নিয়ে “Import” দিন। ২০১৯ সালের জুলাইয়ের আগে কেনা হলে নিজে লিখতে হবে।</div></div></div></div>
+<div class="qa" id="q17" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq17"><span class="ic lf"><i data-lucide="gem"></i></span><span class="qt">সোনা বা সম্পদের কোন দাম লিখব</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq17"><div><div class="in">বাজারদর নয়। আগের রিটার্নে যে দাম দেখিয়েছেন, সেটাই লিখুন। এ বছর নতুন কিনলে কেনা দাম লিখুন।</div></div></div></div>
+<div class="qa" id="q14" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq14"><span class="ic lf"><i data-lucide="briefcase"></i></span><span class="qt">এক বছরে দুই জায়গায় চাকরি করেছি</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq14"><div><div class="in">চাকরির আয়ের পাতায় “Add Employment” চাপুন। প্রতিটি চাকরির তথ্য আর আয় আলাদা করে লিখুন।</div></div></div></div>
+<div class="qa" id="q19" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq19"><span class="ic lf"><i data-lucide="rotate-ccw"></i></span><span class="qt">গতবার বেশি কর দিয়েছি, এবার বাদ যাবে?</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq19"><div><div class="in">হ্যাঁ, এবারের করের সাথে সমন্বয় দেখাতে পারবেন।<ol><li>“Tax &amp; Payment” অংশে “Update Tax Payment Status” চাপুন</li><li>বাঁ দিকের “Adjustment of tax refund” মেনুতে তথ্য দিন</li></ol><p>কর অফিস মিলিয়ে দেখার পর সমন্বয় চূড়ান্ত হবে।</p></div></div></div></div>
+<div class="qa" id="q15" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq15"><span class="ic lf"><i data-lucide="car"></i></span><span class="qt">গাড়ির অগ্রিম কর মিলছে না</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq15"><div><div class="in">“Claim AIT” থেকে “AIT on Car” এ যান, ব্যাংক স্লিপের ট্রানজেকশন নম্বর দিয়ে খুঁজুন। শুধু ১ জুলাই ২০২৫ থেকে ৩০ জুন ২০২৬ এর মধ্যে দেওয়া কর এবার মিলবে।</div></div></div></div>
+<div class="qa" id="q16" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq16"><span class="ic lf"><i data-lucide="building-2"></i></span><span class="qt">অনলাইনে দিলে অফিসেও জমা দিতে হবে?</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq16"><div><div class="in">না, অনলাইনে জমা দিলে কর অফিসে আর কিছু দিতে হয় না।</div></div></div></div>
+<div class="qa" id="q7" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq7"><span class="ic lf"><i data-lucide="award"></i></span><span class="qt">জমা দিয়েছি, এখন সনদ লাগবে</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq7"><div><div class="in">লগইন করে “Tax Record” মেনুতে যান। সেখানে প্রাপ্তিস্বীকার, কর সনদ বা রিটার্নের কপি নামিয়ে নিন।</div></div></div></div>
+<div class="qa" id="q1" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq1"><span class="ic lf"><i data-lucide="smartphone"></i></span><span class="qt">ওটিপি আসছে না</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq1"><div><div class="in">ওটিপি যায় শুধু আপনার এনআইডিতে নিবন্ধিত মোবাইলে।<ol><li>সিমটি আপনার নামে কি না, *16001# ডায়াল করে দেখুন</li><li>বিদেশে থাকলে আগে ইমেইলে নিবন্ধনের আবেদন করুন</li><li>না হলে কল সেন্টারে ফোন করুন</li></ol></div></div></div></div>
+<div class="qa" id="q3" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq3"><span class="ic lf"><i data-lucide="key-round"></i></span><span class="qt">টিআইএন বা পাসওয়ার্ড ভুলে গেছি</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq3"><div><div class="in">পাসওয়ার্ড ভুলে গেলে লগইন পাতায় “Forgot password” চাপুন, মোবাইলে ওটিপি আসবে। টিআইএন ভুলে গেলে ই টিআইএন সাইটে গিয়ে খুঁজুন, না পেলে কল করুন।<a class="btn btn-line btn-sm" href="https://secure.incometax.gov.bd/TINHome" target="_blank" rel="noopener">ই টিআইএন সাইট<i data-lucide="arrow-right"></i></a></div></div></div></div>
+<div class="qa" id="q6" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq6"><span class="ic lf"><i data-lucide="repeat-2"></i></span><span class="qt">মোবাইল নম্বর বদলে গেছে</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq6"><div><div class="in">লগইন পাতায় “Change mobile number” চাপুন। টিআইএন আর নতুন নম্বর দিলে ওটিপি আসবে। নতুন সিমটিও নিজের নামে হতে হবে।</div></div></div></div>
+<div class="qa" id="q2" hidden><h3><button type="button" class="q" aria-expanded="false" aria-controls="aq2"><span class="ic lf"><i data-lucide="globe"></i></span><span class="qt">বিদেশ থেকে রিটার্ন দেব</span><i data-lucide="chevron-down"></i></button></h3><div class="an" id="aq2"><div><div class="in">দেশের সিম না থাকলে ইমেইল দিয়ে নিবন্ধন করা যায়। আগে পরিচয়পত্র, পাসপোর্ট ও ভিসার কপি দিয়ে আবেদন করুন। অনুমোদন হলে ইমেইলে লিংক আসবে।<a class="btn btn-line btn-sm" href="https://etaxnbr.gov.bd/#/special-registration/instructions" target="_blank" rel="noopener">আবেদনের নিয়ম দেখুন<i data-lucide="arrow-right"></i></a></div></div></div></div><button class="allq" id="allq" type="button" aria-expanded="false"><span>সব প্রশ্ন</span><i data-lucide="arrow-right"></i></button></div></div></div>
+ <div class="card fb" id="fb"><h4>এই পাতা কি কাজে লেগেছে?</h4><div class="acts"><button class="btn btn-line btn-sm" type="button" data-v="1"><i data-lucide="thumbs-up"></i>হ্যাঁ</button><button class="btn btn-line btn-sm" type="button" data-v="0"><i data-lucide="thumbs-down"></i>না</button></div></div>
+</section>
+</main>
+
+<footer class="ft sec">
+    <div class="fsafe"><i data-lucide="shield-alert"></i><div class="tx"><b>এনবিআর কখনো ফোনে ওটিপি, পিন বা ব্যক্তিগত বিকাশ বা নগদ নম্বরে কর চায় না</b><small>অফিসিয়াল ঠিকানা সবসময় <span class="lat">.gov.bd</span> দিয়ে শেষ হয়</small></div><a class="btn btn-sm fsL" href="../?v=3#verify"><i data-lucide="link"></i>লিংক যাচাই করুন</a><a class="btn btn-sm btn-red" href="#"><i data-lucide="flag"></i>প্রতারণা জানান</a></div>
+    <div class="ftop">
+      <div class="fid"><a class="brand" href="../"><img src="img/govt-seal.svg" alt="" loading="lazy" decoding="async"><span><b>জাতীয় রাজস্ব বোর্ড</b><small>National Board of Revenue</small></span></a>
+        <address>রাজস্ব ভবন, প্লট এফ ১/এ, আগারগাঁও<br>শেরে বাংলা নগর, ঢাকা ১২০৭</address>
+        <div class="fsoc"><a href="https://www.facebook.com/nbr.bangladesh" aria-label="ফেসবুক"><i data-lucide="facebook"></i></a><a href="https://www.youtube.com/@nbr.bangladesh" aria-label="ইউটিউব"><i data-lucide="youtube"></i></a></div>
+      </div>
+      <div class="fhot">
+        <a href="tel:09643717171"><i data-lucide="phone"></i><span><small>আয়কর ও ই রিটার্ন কল সেন্টার</small><b class="lat">09643717171</b></span></a>
+        <a href="tel:16555"><i data-lucide="phone"></i><span><small>ভ্যাট অনলাইন হটলাইন</small><b class="lat">16555</b></span></a>
+        <a href="tel:09612282727"><i data-lucide="phone"></i><span><small>উৎসে কর, ই টিডিএস</small><b class="lat">09612282727</b></span></a>
+        <a href="#"><i data-lucide="message-square-warning"></i><span><small>অনলাইন অভিযোগ</small><b class="lat">grs.gov.bd</b></span></a>
+      </div>
+    </div>
+    <div class="cols c5"><div><h4>সেবা</h4><ul><li><a href="#top">রিটার্ন দাখিল</a></li><li><a href="#">ই টিআইএন</a></li><li><a href="#">ভ্যাট অনলাইন</a></li><li><a href="#">অ্যাসাইকুডা</a></li><li><a href="#">ই পেমেন্ট</a></li><li><a href="#">শুল্কহার খুঁজুন</a></li></ul></div><div><h4>আইন ও ফর্ম</h4><ul><li><a href="#">আইন ও বিধিমালা</a></li><li><a href="#">এসআরও ও প্রজ্ঞাপন</a></li><li><a href="#">ফর্ম</a></li><li><a href="#">শুল্ক তালিকা</a></li><li><a href="#">বাজেট</a></li><li><a href="#">ই লাইব্রেরি</a></li></ul></div><div><h4>এনবিআর</h4><ul><li><a href="#">আমাদের সম্পর্কে</a></li><li><a href="#">অফিসের তালিকা</a></li><li><a href="#">কর্মকর্তা তালিকা</a></li><li><a href="#">ক্যারিয়ার</a></li><li><a href="#">প্রকল্প</a></li><li><a href="#">বিসিএস (কর) একাডেমি</a></li><li><a href="#">দরপত্র ও নিলাম</a></li><li><a href="#">বার্ষিক ক্রয় পরিকল্পনা</a></li><li><a href="#">গণবিজ্ঞপ্তি</a></li></ul></div><div><h4>পেশাজীবীদের জন্য</h4><ul><li><a href="#">ভ্যাট এজেন্ট ও উপদেষ্টা</a></li><li><a href="#">তালিকাভুক্ত সফটওয়্যার ফার্ম</a></li><li><a href="#">ইএফডি ব্যবহারকারী প্রতিষ্ঠান</a></li><li><a href="#">কর প্রতিনিধি</a></li><li><a href="#">বাণিজ্য সংগঠন</a></li></ul></div><div><h4>সংশ্লিষ্ট ওয়েবসাইট</h4><ul><li><a href="#">অর্থ মন্ত্রণালয়</a></li><li><a href="#">অভ্যন্তরীণ সম্পদ বিভাগ</a></li><li><a href="#">বাংলাদেশ ব্যাংক</a></li><li><a href="#">জাতীয় তথ্য বাতায়ন</a></li><li><a href="#">এটুআই</a></li></ul></div></div>
+    <div class="gov2"><a href="#"><i data-lucide="scroll-text"></i>নাগরিক সনদ</a><a href="#"><i data-lucide="message-square-warning"></i>অভিযোগ প্রতিকার · GRS</a><a href="#"><i data-lucide="file-search"></i>তথ্য অধিকার</a><a href="#"><i data-lucide="target"></i>বার্ষিক কর্মসম্পাদন চুক্তি</a><a href="#"><i data-lucide="scale"></i>জাতীয় শুদ্ধাচার</a><a href="#"><i data-lucide="lightbulb"></i>উদ্ভাবন কর্নার</a><a href="#"><i data-lucide="clipboard-list"></i>করদাতা জরিপ</a></div>
+    <div class="base"><span>© ২০২৬ জাতীয় রাজস্ব বোর্ড · গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span><nav class="flegal"><a href="#">গোপনীয়তা নীতি</a><a href="#">ব্যবহারের শর্তাবলি</a><a href="#">সাইট ম্যাপ</a><a href="#">এ থেকে য সূচি</a><a href="#">দরকারি লিংক</a></nav><span>পরিকল্পনা ও বাস্তবায়ন: এটুআই · ছবি: Pexels ও এআই সৃষ্ট, প্রতীকী</span></div>
+  </footer>
+<div class="mbar"><a class="btn btn-line" href="tel:09643717171" aria-label="কল সেন্টারে ফোন করুন"><i data-lucide="phone"></i></a><button class="btn btn-g" id="share" type="button"><i data-lucide="send"></i>ল্যাপটপে লিংক পাঠান</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const phone=matchMedia('(max-width:767px)');
+/* date: the badge, the headline and the countdown follow today's date in Dhaka. ?date=2027-01-15 previews another day */
+const q=new URLSearchParams(location.search).get('date'),T=/^\d{4}-\d\d-\d\d$/.test(q||'')?q:new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka'}).format(new Date());
+const [Y,M,D]=T.split('-').map(Number),MN=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'],B=M>=10?1:M>=7?0:M>=4?3:2;
+$$('#bands li').forEach((l,i)=>{if(i<B){l.className='past';$('em',l).textContent='শেষ'}else if(i===B){l.className='cur';$('em',l).textContent='এখন'}else $('em',l).remove()});
+const H=$$('#bands b')[B].textContent;$('#tHead').textContent=H;if(B>1)$('#early').remove();$('#tToday').textContent=`আজ ${bn(D)} ${MN[M-1]} দিলে`;
+const left=Math.round((Date.UTC(Y,11,31)-Date.UTC(Y,M-1,D))/864e5);
+$('#pill').innerHTML=B<2?`<i></i><span><span class="wd">জরিমানা ছাড়া রিটার্নের </span>শেষ দিন</span><b>৩১ ডিসেম্বর</b> · ${left?`আর ${bn(left)} দিন`:'আজই শেষ দিন'}`:`<i></i>৩১ ডিসেম্বর পার হয়েছে · <b>এখন দিলে ${H}</b>`;
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
+
+/* checklist, remembered in this browser only */
+const K='nbr-ereturn-docs',cb=$$('.dl input');let sv=[];try{sv=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+const count=()=>{const n=cb.filter(c=>c.checked).length;$('#cnt').textContent=n===8?'সব হাতের কাছে আছে':n?`৮টির ${bn(n)}টি আছে`:'যা আছে, টিক দিন';$('#prt').textContent=n&&n<8?`বাকি ${bn(8-n)}টি ছাপুন`:'তালিকা ছাপুন';$('#docs').classList.toggle('some',n>0&&n<8);$$('#bar7 i').forEach((i,k)=>i.classList.toggle('y',k<n));{let f=0;$$('#shs li:not(.bl)').forEach((l,k)=>{const y=cb[k].checked;l.classList.toggle('in',y);l.style.setProperty('--k',y?n-f++:0);l.style.zIndex=y?f+2:0})}try{localStorage.setItem(K,JSON.stringify(cb.map(c=>c.checked)))}catch(e){}};
+cb.forEach((c,i)=>{c.checked=!!sv[i];c.onchange=count});count();
+$('#prn').onclick=()=>print();
+
+/* steps: panels sit under the row on wide screens, inside the open step on phones */
+const L=$$('#stp>li'),S=$$('.stage');let cur=0;
+const acts=$('#steps .acts');
+const place=()=>{S.forEach((s,i)=>(phone.matches?L[i]:$('#stages')).append(s));(phone.matches?$('#steps'):$('#steps .top')).append(acts)};
+const step=(n,mv)=>{cur=n;L.forEach((l,i)=>{l.classList.toggle('sel',i===n);l.classList.toggle('done',i<n);$('button',l).setAttribute('aria-expanded',i===n)});S.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle('in',i===n&&mv)});paint(S[n]);if(mv&&phone.matches)L[n].scrollIntoView({block:'nearest'})};
+L.forEach((l,i)=>{const b=$('button',l);b.onclick=()=>step(i,true);b.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const n=(i+d+4)%4;step(n,true);$('button',L[n]).focus()}}});
+
+/* phone steps on desktop, brought from Version 3: runs by itself, stops on hover, focus or click */
+{const fx=$('#fx'),B=$$('.sx',fx),C=$$('.dc',fx),M=$$('.mini',fx),T=2400,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let i=0,el=0,last=0,hold=matchMedia('(prefers-reduced-motion:reduce)').matches,over=false,seen=false;
+ /* the old card stays under the new one for a moment, so the change is one soft fade with no blink */
+ const swap=(A,k)=>A.forEach((c,j)=>{if(c._t){clearTimeout(c._t);c._t=0;c.classList.remove('out');c.style.cssText='';c.hidden=true}if(j===k){c.hidden=false;return}if(c.hidden)return;
+  if(calm||!c.offsetWidth){c.hidden=true;return}c.style.cssText=`position:absolute;margin:0;top:${c.offsetTop}px;left:${c.offsetLeft}px;width:${c.offsetWidth}px;height:${c.offsetHeight}px`;c.classList.add('out');c._t=setTimeout(()=>{c._t=0;c.hidden=true;c.classList.remove('out');c.style.cssText=''},340)});
+ const go=k=>{if(!calm&&k===0&&i===3)B.forEach(b=>$('.run i',b).animate([{height:'100%'},{height:0}],{duration:260,easing:'ease-out'}));i=k;el=0;B.forEach((b,j)=>{b.classList.toggle('on',j===k);b.classList.toggle('done',j<k);b.setAttribute('aria-pressed',j===k);$('.run i',b).style.height=j<k?'100%':'0'});swap(C,k);swap(M,k);$('#pof').textContent='ধাপ '+'১২৩৪'[k]+' / ৪';[...$('#ppb').children].forEach((x,j)=>x.className=j<=k?'on':'')};
+ B.forEach((b,j)=>b.onclick=()=>{hold=true;go(j)});fx.addEventListener('mouseenter',()=>over=true);fx.addEventListener('mouseleave',()=>over=false);fx.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))hold=true});
+ new IntersectionObserver(e=>seen=e[0].isIntersecting,{threshold:.5}).observe(fx);
+ const tick=n=>{const d=Math.min(n-last,100);last=n;if(!hold&&!over&&seen){el+=d;$('.run i',B[i]).style.height=Math.min(el/T,1)*100+'%';if(el>=T)go((i+1)%4)}requestAnimationFrame(tick)};go(0);requestAnimationFrame(tick)}
+
+/* phone and tablet: each step shows the desktop phone, shrunk only when the screen is narrower */
+{const src=$('.flowR .dev');
+ $$('.stage .scr').forEach((r,k)=>{const d=src.cloneNode(true);$$('.mini',d).forEach((m,j)=>m.hidden=j!==k);$('#pof',d).textContent='ধাপ '+'১২৩৪'[k]+' / ৪';[...$('#ppb',d).children].forEach((x,j)=>x.className=j<=k?'on':'');$$('[id]',d).forEach(x=>x.removeAttribute('id'));r.append(d);
+  new ResizeObserver(()=>{if(r.clientWidth)d.style.zoom=Math.min(1,(r.clientWidth-16)/310)}).observe(r)})}
+
+/* header button: up to the two cards, which light up for a moment */
+$('#hbtn').onclick=e=>{e.preventDefault();const h=$('#start'),w=matchMedia('(min-width:1024px)').matches;scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});h.classList.remove('lit');void h.offsetWidth;h.classList.add('lit');setTimeout(()=>h.classList.remove('lit'),2200);(w?$('#login'):$('.hR .btn')).focus({preventScroll:true})};
+
+/* help list */
+const Q=$$('.qa'),open=(x,on)=>Q.forEach(y=>{const o=y===x&&on;y.classList.toggle('open',o);$('button',y).setAttribute('aria-expanded',o)});
+const AQ=$('#allq'),HC=$('.hcp'),all=on=>{Q.forEach((x,i)=>x.hidden=i>4&&!on);AQ.setAttribute('aria-expanded',on);$('span',AQ).textContent=on?'কম দেখুন':'সব প্রশ্ন';dispatchEvent(new Event('resize'))};AQ.onclick=()=>all(AQ.getAttribute('aria-expanded')!=='true');
+Q.forEach(x=>$('button',x).onclick=()=>open(x,!x.classList.contains('open')));open(Q[0],true);
+$$('[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();const x=$('#'+a.dataset.q);if(x.hidden)all(true);open(x,true);setTimeout(()=>{x.scrollIntoView({block:'center'});$('button',x).focus({preventScroll:true})},phone.matches?300:0)});
+$$('#fb button').forEach(b=>b.onclick=()=>{$('#fb').innerHTML=b.dataset.v==='1'?'<h4 tabindex="-1">ধন্যবাদ, জেনে ভালো লাগল</h4>':'<h4 tabindex="-1">দুঃখিত। কল সেন্টারে জানালে সাহায্য পাবেন</h4><a class="go" href="tel:09643717171"><span class="lat">09643717171</span></a>';$('#fb h4').focus()});
+
+/* phone: send the link to a laptop through the phone's own share sheet */
+$('#share').onclick=async()=>{const u='https://etaxnbr.gov.bd';if(navigator.share){try{await navigator.share({title:'এনবিআর ই রিটার্ন',text:'ল্যাপটপে খুলুন',url:u})}catch(e){}return}
+ try{await navigator.clipboard.writeText(u);toast('লিংক কপি হয়েছে, নিজেকে পাঠিয়ে দিন')}catch(e){toast('ল্যাপটপে খুলুন: etaxnbr.gov.bd')}};
+
+/* header: text size, menus, small screen menu */
+const z=$('#tsz');z.onclick=()=>z.setAttribute('aria-pressed',document.documentElement.classList.toggle('big'));
+const nis=$$('.nav .ni');let t;const set=(n,on)=>{n.classList.toggle('open',on);$('.nt',n).setAttribute('aria-expanded',on);if(on)paint(n)},only=n=>nis.forEach(x=>set(x,x===n));
+nis.forEach(n=>{$('.nt',n).addEventListener('click',()=>only(n.classList.contains('open')?null:n));n.addEventListener('mouseenter',()=>{clearTimeout(t);t=setTimeout(()=>only(n),nis.some(x=>x.classList.contains('open'))?0:120)});n.addEventListener('mouseleave',()=>{clearTimeout(t);t=setTimeout(()=>set(n,false),180)})});
+/* tax estimate: rates and examples from the NBR guide 2026 to 2027, printed pages 11, 56 to 59, 87 to 92 */
+function taxEst({src,inc,free,inv}){const ex=src==='job'?Math.min(inc/3,500000):0,ti=inc-ex;let left=Math.max(0,ti-free),tax=0;
+ for(const [w,q] of [[3e5,.1],[4e5,.15],[5e5,.2],[2e6,.25],[1/0,.3]]){const a=Math.min(left,w);tax+=a*q;left-=a}
+ const reb=Math.min(tax,.03*ti,.1*inv,750000);let pay=tax-reb,min=false;if(ti>free&&pay<5000){pay=5000;min=true}return {ti,tax,reb,pay,min,over:ti>free}}
+{const num=v=>+v.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/\D/g,'').slice(0,11)||0,f=n=>Math.round(n).toLocaleString('bn-BD'),LB={job:'বছরে বেতন, ভাতা ও বোনাস',gov:'বছরে মূল বেতন ও বোনাস',oth:'বছরে আয়, ব্যবসার খরচ বাদে'},MX=5e6,R=['করমুক্ত','১০%','১৫%','২০%','২৫%','৩০%'];
+ /* the slider gives more room to ordinary incomes: 9 lakh sits at 42 percent, 50 lakh at the end */
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches,I=[...$('#cb').children],cr=$('#cr'),ci=$('#ci');let own=false,shown=0,raf=0,say=0;
+ const tween=to=>{cancelAnimationFrame(raf);const a=shown,t0=performance.now(),st=n=>{const k=still?1:Math.min((n-t0)/300,1);shown=a+(to-a)*(1-(1-k)**3);$('#ct span').textContent=f(shown);if(k<1)raf=requestAnimationFrame(st)};st(t0)};
+ const run=()=>{const src=$('#cs').value,inc=num(ci.value),free=+$('#cw').value,x=taxEst({src,inc,free,inv:num($('#cv').value)});$('#cl').textContent=LB[src];
+  const t=Math.min(1,Math.sqrt(inc/MX));if(document.activeElement!==cr)cr.value=Math.round(t*1000);cr.style.setProperty('--p',t*100+'%');cr.setAttribute('aria-valuetext',f(inc)+' টাকা');
+  let left=x.ti;const w=[free,3e5,4e5,5e5,2e6,1/0].map(c=>{const a=Math.min(left,c);left-=a;return a});w.push(Math.max(0,free-x.ti));const T=w.reduce((a,b)=>a+b,0);
+  I.forEach((e,k)=>{const q=w[k]/T;e.style.flexGrow=q;e.textContent=k===6?(q>.3?'সীমার নিচে':''):q>(k?.07:.12)?R[k]:''});I.forEach((e,k)=>e.classList.toggle('z',!w[k]));
+  tween(x.pay);$('#ck').textContent=!own?'উদাহরণ, নিজের আয় দিন':!inc?'নিচে বছরের আয় দিন':x.over?'আনুমানিক কর':'কর লাগবে না';
+  $('#l1').textContent=f(x.ti);$('#l2').textContent=f(free);$('#l3').textContent=f(x.tax);$('#l4').textContent=(x.reb?'বাদ ':'')+f(x.reb);
+  $('#cd1').textContent='করযোগ্য আয় '+f(x.ti)+' টাকা';
+  $('#cd2').textContent=x.min?'এটা ন্যূনতম কর, নতুন হলে ১,০০০ টাকা':x.over?'':src==='gov'?'সরকারি চাকরিতে তবু রিটার্ন দিতে হবে':'অন্য কারণ থাকলে তবু রিটার্ন দিতে হবে';
+  $('#cb').setAttribute('aria-label','করযোগ্য আয়ের ভাগ: '+w.slice(0,6).map((a,k)=>a?R[k]+' '+f(a)+' টাকা':'').filter(Boolean).join(', '));
+  if(own){clearTimeout(say);say=setTimeout(()=>$('#csr').textContent=$('#cd1').textContent+', '+(x.over?'আনুমানিক কর '+f(x.pay)+' টাকা':'কর লাগবে না')+($('#cd2').textContent?', '+$('#cd2').textContent:''),700)}};
+ const go=()=>{own=true;run()};
+ cr.addEventListener('input',()=>{const v=MX*(cr.value/1000)**2;ci.value=f(Math.round(v/1e4)*1e4);$('#cb').classList.add('drag');go()});cr.addEventListener('change',()=>$('#cb').classList.remove('drag'));
+ for(const e of [ci,$('#cv')])e.addEventListener('input',()=>{const D=/[0-9০-৯]/g,k=(e.value.slice(e.selectionStart).match(D)||[]).length,n=num(e.value);e.value=n?f(n):'';let p=e.value.length,c=k;while(c>0&&p>0){p--;if(/[০-৯]/.test(e.value[p]))c--}e.setSelectionRange(p,p);go()});
+ for(const e of [$('#cs'),$('#cw')])e.addEventListener('change',go);run()}
+/* the calculator popup: closes by the cross, Esc or a click outside; what was typed stays */
+{const D=$('#cdlg');let dn=false;$('#cop').onclick=()=>D.showModal();$('#cx').onclick=()=>D.close();D.addEventListener('pointerdown',e=>dn=e.target===D);D.addEventListener('click',e=>{if(dn&&e.target===D)D.close()})}
+const op=$('.opt'),opW=matchMedia('(min-width:1024px)');op.addEventListener('toggle',()=>{if(op.open&&opW.matches){const d=$('.fl',op).getBoundingClientRect().bottom-innerHeight+16;if(d>0)scrollBy({top:d,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
+document.addEventListener('click',e=>{if(op.open&&opW.matches&&!op.contains(e.target))op.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&op.open&&opW.matches){op.open=false;$('summary',op).focus()}});
+const mb=$('.mnu'),mp=$('.mpan');mp.innerHTML=nis.map(n=>`<details name="m"><summary>${$('.nt',n).textContent}<i data-lucide="chevron-down"></i></summary><div>${$$('.mc',n).map(c=>c.innerHTML).join('')}</div></details>`).join('');
+const menu=on=>{mp.classList.toggle('on',on);mb.setAttribute('aria-expanded',on)};mb.onclick=()=>menu(!mp.classList.contains('on'));
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;const o=nis.find(x=>x.classList.contains('open'));if(o){set(o,false);$('.nt',o).focus()}if(mp.classList.contains('on')){menu(false);mb.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('.nav'))only(null);if(!e.target.closest('header'))menu(false)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#"]');if(a)e.preventDefault()});
+
+lucide.createIcons();
+/* leaf frame for help icons, from Version 3 */
+(()=>{const G='#7FA096',LF='#8FB0A5',F='#F4FBF7',lw=.45,P=[[21,8],[33,3.6],[44.4,9.2],[40,27]],cb=t=>{const u=1-t;return[0,1].map(k=>u*u*u*P[0][k]+3*u*u*t*P[1][k]+3*u*t*t*P[2][k]+t*t*t*P[3][k])};
+let o=`<path d="M${P[0]} C${P[1]} ${P[2]} ${P[3]}" fill="none" stroke="${LF}" stroke-width="${lw}" stroke-linecap="round"/>`;[.1,.2,.3,.4,.5,.6,.7,.8,.9].forEach((t,i)=>{const a=cb(t),b=cb(t+.01),g=Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI+(i%2?-78:-28),r=i>=2&&i<=6?1.85:1.5;o+=`<ellipse cx="${r}" cy="0" rx="${r}" ry="${(r*.44).toFixed(2)}" transform="translate(${a[0].toFixed(2)} ${a[1].toFixed(2)}) rotate(${g.toFixed(1)})" fill="${F}" stroke="${LF}" stroke-width="${lw}"/>`});
+const s=`<svg class="frm" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="6" fill="none" stroke="#EAF7F1" stroke-width="2"/><rect x="8" y="8" width="32" height="32" rx="7" fill="none" stroke="${G}" stroke-width=".75"/><rect x="10" y="10" width="28" height="28" rx="5" fill="none" stroke="${G}" stroke-opacity=".55" stroke-width=".6"/>${o}<g transform="rotate(180 24 24)">${o}</g></svg>`;$$('.ic.lf').forEach(e=>e.insertAdjacentHTML('afterbegin',s))})();
+/* microtext waves, from Version 3 */
+const MT='গণপ্রজাতন্ত্রী বাংলাদেশ সরকার জাতীয় রাজস্ব বোর্ড nbr.gov.bd ';let pid=0;
+function waves(svg,o){const w=svg.parentNode.offsetWidth,h=svg.parentNode.offsetHeight;if(!w||!h)return;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const rep=Math.ceil((w+400)/(MT.length*o.fs*.5))+2;let d='',t='';
+for(let k=0;k<o.n;k++){const id='mt'+(pid++),y0=o.y0+k*o.pitch;let p='';for(let x=-60;x<=w+60;x+=8){const y=y0+Math.sin((x/w)*Math.PI*2*o.freq+o.ph+k*o.drift)*o.amp+Math.sin((x/w)*Math.PI*o.freq*.7+1.3)*o.amp*.5;p+=(p?' L ':'M ')+x+' '+y.toFixed(2)}
+d+=`<path id="${id}" d="${p}"/>`;const op=o.fade?o.op*o.fade(k/Math.max(1,o.n-1)):o.op;t+=`<text font-size="${o.fs}" fill="${o.col}" fill-opacity="${op.toFixed(3)}" font-family="Noto Sans Bengali" font-weight="500" letter-spacing="-.05"><textPath href="#${id}" startOffset="${-((k*53)%240)}">${MT.repeat(rep)}</textPath></text>`}
+svg.innerHTML=`<defs>${d}</defs><g style="${o.blend?'mix-blend-mode:'+o.blend:''}">${t}</g>`}
+const sn=t=>Math.sin(Math.PI*t),MP={hT:s=>waves(s,{n:44,y0:100,pitch:4,amp:60,freq:.5,ph:2.6,drift:.012,fs:3,col:'#4F9A80',op:.5,fade:sn}),calc:s=>{const h=s.parentNode.offsetHeight;waves(s,{n:34,y0:h*.3,pitch:4,amp:h*.16,freq:.7,ph:1.3,drift:.04,fs:3,col:'#CDF5E2',op:.6,blend:'screen',fade:sn})},phoneBg:s=>waves(s,{n:110,y0:-40,pitch:4,amp:70,freq:.55,ph:1.4,drift:.012,fs:3,col:'#fff',op:.85,blend:'soft-light',fade:t=>.2+.8*sn(t)})};
+
+MP.mm=s=>{const h=s.parentNode.offsetHeight;waves(s,{n:44,y0:h*.18,pitch:4,amp:h*.14,freq:.7,ph:2.2,drift:.04,fs:3,col:'#CDF5E2',op:.6,blend:'screen',fade:sn})};
+function paint(r){if(!ready)return;$$('.mt',r).forEach(s=>MP[s.dataset.m](s))}
+let ready=false,rz;document.fonts.ready.then(()=>{ready=true;paint(document)});
+const again=()=>{clearTimeout(rz);rz=setTimeout(()=>paint(document),150)};addEventListener('resize',again);
+place();step(0,false);phone.addEventListener('change',()=>{place();again()});
+
+/* headings: the same green to red sweep as the homepage */
+const hs=$$('.pg .gr');hs.forEach(h=>{const c=getComputedStyle(h).color,n=c.match(/[\d.]+/g).map(Number);h.style.setProperty('--hi',c);if(n[0]+n[1]+n[2]>420)h.classList.add('grl')});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('rv',e.isIntersecting)),{threshold:.6});hs.forEach(h=>io.observe(h));
+})();
+</script></body></html>
