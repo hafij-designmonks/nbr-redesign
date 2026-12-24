@@ -6,10 +6,9 @@
 <title>জাতীয় রাজস্ব বোর্ড · Microtext</title>
 <script>document.documentElement.classList.add('ld');setTimeout(()=>document.documentElement.classList.remove('ld'),2500)</script>
 <style>html.ld body{opacity:0}body{transition:opacity .25s ease}</style>
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="js/lucide.min.js"></script>
 <style>
 :root{
   --g950:#00261D;--g900:#00382A;--g800:#004D39;--g700:#005C44;--g600:#006A4E;--g500:#2E7D62;--g400:#4F9A80;--g300:#7DB8A2;--g200:#B9D9CC;--g100:#DCEDE6;--g50:#F1F7F4;
@@ -2998,6 +2997,27 @@ html body #calendar .c2now .cnt>span{color:#fff!important}
 
 /* the header button also shows wherever the menu icon replaces the full menu */
 @media (min-width:1024px) and (max-width:1279px){html body header.hd .box>a.btn{display:inline-flex!important;margin-left:auto;flex:none;white-space:nowrap}html body header.hd .box>.mnu{margin-left:4px!important;flex:none}}
+
+/* Helpline card on phones: even visible space above and below. The number keeps its 44px touch area; the extra height now sits inside the card padding. */
+@media (max-width:767px){
+ html #services .hs .hsN{margin:-8px 0 -12px}
+}
+
+/* Calendar card on phones: 8px more space between header, dates, year heading and slider */
+@media (max-width:767px){
+ html #calendar .c2main #cList.c2list{margin-top:20px!important}
+ html #calendar .c2main .c2yr{padding-top:32px!important}
+ html #calendar .c2main .c2yr>.c2h{margin-bottom:4px!important}
+}
+
+/* phone header logo: seal 2px smaller, name closer to it, same on both pages */
+@media (max-width:767px){html body header.hd .brand{gap:6px!important}html body header.hd .brand img{width:34px!important;height:34px!important}html body header.hd .brand b{font-size:16px!important}}
+@media (max-width:349px){html body header.hd .brand img{width:30px!important;height:30px!important}html body header.hd .brand b{font-size:14px!important}}
+
+/* framed icon to text: 16 in notices and FAQ, every width */
+html body #notices .nc{column-gap:8px!important}
+html body #help .qa .q{gap:16px!important}
+@media (max-width:767px){html body #help .qa .a>div{padding-left:48px!important}}
 </style>
 </head>
 <body>
