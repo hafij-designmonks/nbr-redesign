@@ -2901,6 +2901,9 @@ html body header.hd button.mnu svg.lucide:not(#_a):not(#_b){width:24px!important
 }
 @media (min-width:768px) and (max-width:1023px){html #calendar .sh .calA{position:absolute;right:0;bottom:0;margin:0}}
 #calendar .lx{font-style:normal}@media (max-width:379px){#calendar .lx{display:none}}
+/* next date card: text colours only, so the days left stay readable on the same gradient */
+html body #calendar .c2now .cnt>span{color:#fff!important}
+@media (max-width:1023px){html body #calendar .c2now .cnt>:is(span,em){color:#06140F!important}html body #calendar .c2now .c2top small{color:#0F2A22!important}html body #calendar .c2now .c2st p{color:#fff!important}}
 </style>
 </head>
 <body>
