@@ -654,6 +654,49 @@ html body header.hd button.mnu svg.lucide:not(#_a):not(#_b){width:24px!important
 }
 @media (max-width:767px){.pg h1{text-wrap:balance}html body footer.ft.sec>*,html body footer.ft .cols.c5{padding-left:0!important;padding-right:0!important}}
 @media (max-width:1023px){html body .pg .hwide .hcp{min-height:440px!important}}
+
+/* ===== phone spacing, one scale on both pages: 16 page edge, 40 between sections, 16 between neighbour cards, 24 by 20 inside cards, 24 under headings, 12 between list items ===== */
+@media (max-width:767px){
+ html body .wrap{margin-left:16px;margin-right:16px}
+ html body footer.ft.sec{padding-left:0;padding-right:0}
+ html body footer.ft.sec>*,html body footer.ft .cols.c5{padding-left:20px!important;padding-right:20px!important}
+ html body footer.ft .fhot{gap:12px!important}
+ html body footer.ft .fsafe{gap:8px 12px!important;padding-top:32px!important;padding-bottom:32px!important}html body footer.ft .fsafe .btn{margin-top:16px!important;justify-content:center!important}html body footer.ft .fsafe .tx small{margin-top:8px!important}html body footer.ft .fsafe .btn>*{flex:none!important}@media (max-width:339px){html body footer.ft .fsafe .btn{flex:1 0 100%!important}html body footer.ft .fsafe .btn+.btn{margin-top:4px!important}}
+ html body #help .cpT{padding:24px 20px!important}
+ html body #help :is(.hcH,.hcp>h2){padding:24px 20px 0!important}
+ html body #help .faq{padding:8px 20px 16px!important}
+}
+@media (max-width:767px){
+ html body .pg .sec{margin-top:40px}
+ html body .pg :is(.hero,.duo){gap:16px}
+ html body .pg :is(.card,.hR){padding:24px 20px}
+ html body .pg .hL{padding:28px 20px 16px}
+ html body .pg .facts{margin-top:24px}html body .pg .facts>div{padding:14px 0}
+ html body .pg .hR .two{margin-top:20px;gap:12px}
+ html body .pg .why{gap:12px}
+ html body .pg #who .cgoR{margin:24px 0 0;padding:20px 16px}
+ html body .pg .tm{padding:24px 20px}
+ html body .pg .tm .pnl{margin-top:24px}
+ html body .pg .top{margin-bottom:24px}
+ html body .pg .docs,html body .pg .dg{gap:28px}
+ html body .pg .pk{padding:24px 20px}
+ html body .pg .steps>li{padding-bottom:20px}
+ html body .pg .steps .stage{margin-top:12px;gap:16px}
+ html body .pg .stage .pan{padding:20px 16px}
+ html body .pg #steps>.acts{gap:12px;margin-top:8px}
+ html body .pg .hwide .faq{margin:0 12px 12px}
+ html body .pg .fb{padding:24px 20px;margin-top:16px}
+}
+@media (max-width:359px){html body .pg :is(.card,.hR,.tm,.fb){padding-left:16px;padding-right:16px}}
+@media (max-width:767px){html body .pg .tm{padding-left:16px;padding-right:16px}html body .pg .tm>:is(.kick,h2){margin-left:4px}html body .pg .bands li{column-gap:8px}html body .pg h2,html body .pg .q,html body .pg .q>span{text-wrap:balance}}
+
+/* ===== phone corners: cards keep 8, controls 4, small tags 2 ===== */
+@media (max-width:767px){
+ html body :is(.btn,.btn-sm,.mnu,.seg button,.car button,.ry,.ry button,.ry ul,.hvB>span,.toast,input,select):not(#_a):not(#_b){border-radius:4px!important}
+ html body :is(.pop,.amb,.tip,.tag b,.tm em):not(#_a):not(#_b){border-radius:2px!important}
+}
+@media (max-width:767px){html body *{corner-shape:round!important}}
+@media (min-width:768px) and (max-width:1279px){html body header.hd .box>a.btn{display:inline-flex!important;margin-left:auto}html body header.hd .box>.mnu{margin-left:4px!important}}
 </style></head><body>
 <a class="skip" href="#top">মূল অংশে যান</a>
 <div class="util" role="region" aria-label="সাইটের সুবিধা"><div class="wrap">
