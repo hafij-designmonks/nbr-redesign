@@ -2855,12 +2855,59 @@ html body footer.ft div.fsoc svg.lucide-youtube{width:20px!important;height:20px
 /* new tax rules: the microtext stays in the blank space beside the heading, soft at the card's top and right edges, gone before the first notice */
 html body main>#notices.box.sec{background:linear-gradient(#fff 2px,rgba(255,255,255,.5) 16px,rgba(255,255,255,0) 36px,rgba(255,255,255,0) 68px,#fff 124px),linear-gradient(270deg,#fff 2px,rgba(255,255,255,.5) 24px,rgba(255,255,255,0) 56px),#fff url(img/notice-lines-greengrey.webp) 0 -100px/1200px auto no-repeat}
 @media (max-width:767px){html body main>#notices.box.sec{background:#fff}}
+
+/* ===== responsive and accessibility pass, shared by both pages ===== */
+.util i.wl{font-style:normal}
+.skip{position:fixed;z-index:999;top:8px;left:8px;padding:12px 20px;border-radius:8px;background:#fff;color:#004D39;font:600 16px/24px "Noto Sans Bengali",sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.24);transform:translateY(-80px)}.skip:focus{transform:none;outline:3px solid #006A4E;outline-offset:2px}
+main:focus{outline:0}
+.ft h4 button{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;cursor:pointer}.ft h4 button svg{width:20px;height:20px;color:#8FA39B;transition:transform .18s}.ft h4 button[aria-expanded=true] svg{transform:rotate(180deg)}.ft h4 button:focus-visible{outline:2px solid #8FD3B6;outline-offset:2px;border-radius:4px}
+html body header.hd button.mnu svg.lucide:not(#_a):not(#_b){width:24px!important;height:24px!important}
+@media (max-width:1023px){
+ .util #tsz{min-height:40px;display:inline-flex;align-items:center}
+ .ft .fhot small,.ft .fsafe small,.ft .base,.ft .base :is(span,a),header.hd .brand small,.ft .brand small{font-size:13px!important;line-height:20px!important}
+ .ft .gov2 a,.ft .flegal a,.ft .cols a{min-height:44px;display:inline-flex;align-items:center}
+ .ft .flegal{gap:0 20px}
+}
+@media (min-width:768px) and (max-width:1023px){html body .ft .cols.c5{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:32px 24px!important}.ft .cols li{margin:0}}
+@media (max-width:767px){
+ .util .l .wl{display:none}.util .l span,.util #tsz{font-size:13px!important}
+ html body .ft .cols.c5{grid-template-columns:minmax(0,1fr)!important;gap:0!important;padding-top:8px!important;padding-bottom:8px!important}
+ .ft .cols.c5>div+div{border-top:1px solid rgba(255,255,255,.1)}.ft .cols.c5 h4{margin:0;font-size:16px;line-height:24px}
+ .ft .cols.c5 ul:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin:0;padding:0 0 12px}.ft .cols.c5 ul[hidden]{display:none}.ft .cols.c5 li{margin:0}
+ .ft .gov2{display:grid!important;grid-template-columns:1fr 1fr;gap:0 16px!important}
+ html body #help .hcp{min-height:448px!important}
+}
+@media (max-width:1023px){.ft .gov2 a,.ft .flegal a,.ft .cols a{min-width:44px}}
+@media (min-width:768px) and (max-width:1023px){html body #help .hcp{min-height:440px!important}}
+@media (max-width:379px){.util .l span,.util #tsz{font-size:12px!important}}
+@media (min-width:1024px) and (pointer:coarse){.util :is(.ux,#tsz),.ft .gov2 a,.ft .flegal a{min-height:40px;display:inline-flex;align-items:center}}
+@media (max-width:379px){.util .r{gap:8px!important}.util #tsz svg{display:none}}
+@media (max-width:379px){.util .lang{gap:5px!important}.util .l .flag{margin-right:6px!important}.util .l span,.util #tsz{font-size:11.5px!important}}
+.ft h4 button{-webkit-tap-highlight-color:transparent}
+.cb .row .amb,html #services.lB #svCards .amb{color:#8A4B00}
+#calendar :is(#cCount,#cSpan,#cMonths>*){color:#56645E}
+#calendar #cGrip::after{content:"";position:absolute;left:-14px;top:-8px;width:44px;height:44px}
+@media (max-width:1023px){
+ #hero .search span,#services.lB #svCards :is(.pop,.amb),#calendar :is(#cCount,#cSpan){font-size:13px!important}
+ html #services .hsN,#help .allq{min-height:44px;display:inline-flex;align-items:center}
+ .rpt .ry button{height:44px!important}.rpt .ry ul{top:48px!important}
+}
+@media (max-width:767px){html body #hero .hpill .wd{display:none}.rpt .ry{top:12px!important}}
+#calendar #cLine>span{background:#D11F35}
+@media (max-width:1023px){
+ html #services.lB #svCards :is(.pop,.amb),html #services.lB #svCards :is(.pop,.amb) .tx,#hero .stray-ft span{font-size:13px!important}
+ #calendar #cList .lm .tx{font-size:11px}
+ html #calendar .sh{position:relative;display:block}html #calendar .sh h2{text-wrap:balance}
+}
+@media (min-width:768px) and (max-width:1023px){html #calendar .sh .calA{position:absolute;right:0;bottom:0;margin:0}}
+#calendar .lx{font-style:normal}@media (max-width:379px){#calendar .lx{display:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">মূল অংশে যান</a>
 
-<div class="util"><div class="wrap">
-  <div class="l"><span><i class="flag"></i>গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের অফিসিয়াল ওয়েবসাইট</span></div>
+<div class="util" role="region" aria-label="সাইটের সুবিধা"><div class="wrap">
+  <div class="l"><span><i class="flag"></i><i class="wl">গণপ্রজাতন্ত্রী </i>বাংলাদেশ সরকারের <i class="wl">অফিসিয়াল </i>ওয়েবসাইট</span></div>
   <div class="r"><a class="ux" href="#">করদাতা জরিপ</a><a class="ux" href="#"><i data-lucide="log-in"></i>কর্মকর্তা লগইন</a><span class="usep" aria-hidden="true"></span><button id="tsz" aria-pressed="false"><i data-lucide="type"></i>লেখা বড়</button><span class="lang" role="group" aria-label="ভাষা"><span class="on">বাংলা</span><span class="lat">EN</span></span></div>
 </div></div>
 
@@ -2870,7 +2917,7 @@ html body main>#notices.box.sec{background:linear-gradient(#fff 2px,rgba(255,255
   <a class="btn btn-g btn-sm" href="e-return/"><i data-lucide="file-text"></i>রিটার্ন দাখিল করুন</a><button class="mnu" type="button" aria-label="মেনু" aria-expanded="false" aria-controls="mpan"><i data-lucide="menu"></i></button><div class="mpan" id="mpan"></div>
 </div></div></header>
 
-<main class="wrap" id="top">
+<main class="wrap" id="top" tabindex="-1">
 
   <!-- hero: three versions, ?h=a | b | c -->
   <section class="hero" id="hero">
@@ -2878,7 +2925,7 @@ html body main>#notices.box.sec{background:linear-gradient(#fff 2px,rgba(255,255
       <svg class="mt hc-mt" data-m="hcorner" aria-hidden="true"></svg>
       <svg class="mt" data-m="hT"></svg>
       <div class="hL">
-        <span class="hpill dl"><i class="sq"></i>জরিমানা ছাড়া রিটার্নের শেষ দিন <b>৩১ ডিসেম্বর</b><i class="rd"></i><span class="d31">আর ৯ দিন</span></span>
+        <span class="hpill dl"><i class="sq"></i><span><span class="wd">জরিমানা ছাড়া রিটার্নের </span>শেষ দিন</span> <b>৩১ ডিসেম্বর</b><i class="rd"></i><span class="d31">আর ৯ দিন</span></span>
         <h1>আয়কর, ভ্যাট ও কাস্টমসের সব কাজ, এখান থেকেই</h1>
         <p class="sub">যা দরকার লিখে খুঁজুন, যেমন রিটার্ন দাখিল বা ব্যাগেজ রুলস</p>
         <div class="smode" role="tablist"><button class="on" data-m="s"><i data-lucide="search"></i>সেবা খুঁজুন</button><button data-m="v"><i data-lucide="shield-check"></i>কাগজ যাচাই করুন</button></div>
@@ -2926,7 +2973,7 @@ html body main>#notices.box.sec{background:linear-gradient(#fff 2px,rgba(255,255
     <section class="box ver" id="verify">
     <div class="l">
       <span class="tag"><b>যাচাই</b></span>
-      <h2 class="vh" aria-live="polite"><span class="vw" id="vWord">রিটার্ন</span><i class="vcar" aria-hidden="true"></i> যাচাই করুন</h2>
+      <h2 class="vh" aria-label="কাগজ যাচাই করুন"><span class="vw" id="vWord">রিটার্ন</span><i class="vcar" aria-hidden="true"></i> যাচাই করুন</h2>
       <p>হাতের কাগজটি আসল কি না, এখানেই মিলিয়ে নিন</p>
       <div class="side"><svg class="mt" data-m="side"></svg></div>
     </div>
@@ -2973,7 +3020,7 @@ html body main>#notices.box.sec{background:linear-gradient(#fff 2px,rgba(255,255
         <div class="c2list" id="cList"></div>
         <button class="c2more link" id="cMore"></button>
         <div class="c2yr"><div class="c2h"><b>পুরো অর্থবছর</b><button id="cBack" type="button" hidden><i data-lucide="rotate-ccw"></i>আজকের দিনে ফিরুন</button><span id="cSpan">জুলাই থেকে জুন</span></div>
-        <div class="yr2"><div class="bands2" id="cBands"><div class="b1"><span>আগেভাগে · ৫% রেয়াত</span></div><div class="b2"><span>সাধারণ হারে কর</span></div><div class="b3"><span>অতিরিক্ত কর</span></div></div><div class="marks2" id="cMarks"></div><div class="months2" id="cMonths"></div><div class="today2" id="cLine"><span>আজ</span></div></div></div>
+        <div class="yr2"><div class="bands2" id="cBands"><div class="b1"><span>আগেভাগে<i class="lx"> · ৫% রেয়াত</i></span></div><div class="b2"><span>সাধারণ<i class="lx"> হারে কর</i></span></div><div class="b3"><span>অতিরিক্ত<i class="lx"> কর</i></span></div></div><div class="marks2" id="cMarks"></div><div class="months2" id="cMonths"></div><div class="today2" id="cLine"><span>আজ</span></div></div></div>
       </div>
       <div class="c2now"><svg class="mt" data-m="calc" aria-hidden="true"></svg>
         <div class="c2top"><span class="k" id="nxK">পরের শেষ তারিখ</span><b id="nxT"></b><small id="nxD"></small><ul id="nxL"></ul></div>
@@ -3045,7 +3092,7 @@ html body main>#notices.box.sec{background:linear-gradient(#fff 2px,rgba(255,255
         <a href="#"><i data-lucide="message-square-warning"></i><span><small>অনলাইন অভিযোগ</small><b class="lat">grs.gov.bd</b></span></a>
       </div>
     </div>
-    <div class="cols c5"><div><h4>সেবা</h4><ul><li><a href="#">রিটার্ন দাখিল</a></li><li><a href="#">ই টিআইএন</a></li><li><a href="#">ভ্যাট অনলাইন</a></li><li><a href="#">অ্যাসাইকুডা</a></li><li><a href="#">ই পেমেন্ট</a></li><li><a href="#">শুল্কহার খুঁজুন</a></li></ul></div><div><h4>আইন ও ফর্ম</h4><ul><li><a href="#">আইন ও বিধিমালা</a></li><li><a href="#">এসআরও ও প্রজ্ঞাপন</a></li><li><a href="#">ফর্ম</a></li><li><a href="#">শুল্ক তালিকা</a></li><li><a href="#">বাজেট</a></li><li><a href="#">ই লাইব্রেরি</a></li></ul></div><div><h4>এনবিআর</h4><ul><li><a href="#">আমাদের সম্পর্কে</a></li><li><a href="#">অফিসের তালিকা</a></li><li><a href="#">কর্মকর্তা তালিকা</a></li><li><a href="#">ক্যারিয়ার</a></li><li><a href="#">প্রকল্প</a></li><li><a href="#">বিসিএস (কর) একাডেমি</a></li><li><a href="#">দরপত্র ও নিলাম</a></li><li><a href="#">বার্ষিক ক্রয় পরিকল্পনা</a></li><li><a href="#">গণবিজ্ঞপ্তি</a></li></ul></div><div><h4>পেশাজীবীদের জন্য</h4><ul><li><a href="#">ভ্যাট এজেন্ট ও উপদেষ্টা</a></li><li><a href="#">তালিকাভুক্ত সফটওয়্যার ফার্ম</a></li><li><a href="#">ইএফডি ব্যবহারকারী প্রতিষ্ঠান</a></li><li><a href="#">কর প্রতিনিধি</a></li><li><a href="#">বাণিজ্য সংগঠন</a></li></ul></div><div><h4>সংশ্লিষ্ট ওয়েবসাইট</h4><ul><li><a href="#">অর্থ মন্ত্রণালয়</a></li><li><a href="#">অভ্যন্তরীণ সম্পদ বিভাগ</a></li><li><a href="#">বাংলাদেশ ব্যাংক</a></li><li><a href="#">জাতীয় তথ্য বাতায়ন</a></li><li><a href="#">এটুআই</a></li></ul></div></div>
+    <div class="cols c5"><div><h4 aria-level="2">সেবা</h4><ul><li><a href="#">রিটার্ন দাখিল</a></li><li><a href="#">ই টিআইএন</a></li><li><a href="#">ভ্যাট অনলাইন</a></li><li><a href="#">অ্যাসাইকুডা</a></li><li><a href="#">ই পেমেন্ট</a></li><li><a href="#">শুল্কহার খুঁজুন</a></li></ul></div><div><h4 aria-level="2">আইন ও ফর্ম</h4><ul><li><a href="#">আইন ও বিধিমালা</a></li><li><a href="#">এসআরও ও প্রজ্ঞাপন</a></li><li><a href="#">ফর্ম</a></li><li><a href="#">শুল্ক তালিকা</a></li><li><a href="#">বাজেট</a></li><li><a href="#">ই লাইব্রেরি</a></li></ul></div><div><h4 aria-level="2">এনবিআর</h4><ul><li><a href="#">আমাদের সম্পর্কে</a></li><li><a href="#">অফিসের তালিকা</a></li><li><a href="#">কর্মকর্তা তালিকা</a></li><li><a href="#">ক্যারিয়ার</a></li><li><a href="#">প্রকল্প</a></li><li><a href="#">বিসিএস (কর) একাডেমি</a></li><li><a href="#">দরপত্র ও নিলাম</a></li><li><a href="#">বার্ষিক ক্রয় পরিকল্পনা</a></li><li><a href="#">গণবিজ্ঞপ্তি</a></li></ul></div><div><h4 aria-level="2">পেশাজীবীদের জন্য</h4><ul><li><a href="#">ভ্যাট এজেন্ট ও উপদেষ্টা</a></li><li><a href="#">তালিকাভুক্ত সফটওয়্যার ফার্ম</a></li><li><a href="#">ইএফডি ব্যবহারকারী প্রতিষ্ঠান</a></li><li><a href="#">কর প্রতিনিধি</a></li><li><a href="#">বাণিজ্য সংগঠন</a></li></ul></div><div><h4 aria-level="2">সংশ্লিষ্ট ওয়েবসাইট</h4><ul><li><a href="#">অর্থ মন্ত্রণালয়</a></li><li><a href="#">অভ্যন্তরীণ সম্পদ বিভাগ</a></li><li><a href="#">বাংলাদেশ ব্যাংক</a></li><li><a href="#">জাতীয় তথ্য বাতায়ন</a></li><li><a href="#">এটুআই</a></li></ul></div></div>
     <div class="gov2"><a href="#"><i data-lucide="scroll-text"></i>নাগরিক সনদ</a><a href="#"><i data-lucide="message-square-warning"></i>অভিযোগ প্রতিকার · GRS</a><a href="#"><i data-lucide="file-search"></i>তথ্য অধিকার</a><a href="#"><i data-lucide="target"></i>বার্ষিক কর্মসম্পাদন চুক্তি</a><a href="#"><i data-lucide="scale"></i>জাতীয় শুদ্ধাচার</a><a href="#"><i data-lucide="lightbulb"></i>উদ্ভাবন কর্নার</a><a href="#"><i data-lucide="clipboard-list"></i>করদাতা জরিপ</a></div>
     <div class="base"><span>© ২০২৬ জাতীয় রাজস্ব বোর্ড · গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span><nav class="flegal"><a href="#">গোপনীয়তা নীতি</a><a href="#">ব্যবহারের শর্তাবলি</a><a href="#">সাইট ম্যাপ</a><a href="#">এ থেকে য সূচি</a><a href="#">দরকারি লিংক</a></nav><span>পরিকল্পনা ও বাস্তবায়ন: এটুআই · ছবি: Pexels ও এআই সৃষ্ট, প্রতীকী</span></div>
   </footer>
@@ -3520,6 +3567,11 @@ const open=on=>{L.hidden=!on;B.setAttribute('aria-expanded',on);if(on)O[k].focus
 B.onclick=()=>open(L.hidden);B.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();open(true)}});O.forEach((o,j)=>o.onclick=()=>pick(j));
 L.addEventListener('keydown',e=>{const j=O.indexOf(document.activeElement),m={ArrowDown:j+1,ArrowUp:j-1,Home:0,End:O.length-1}[e.key];if(m!==undefined){e.preventDefault();O[Math.max(0,Math.min(O.length-1,m))].focus()}else if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(j)}else if(e.key==='Escape'){e.stopPropagation();open(false);B.focus()}else if(e.key==='Tab')open(false)});
 document.addEventListener('pointerdown',e=>{if(!L.hidden&&!e.target.closest('.rpt .ry'))open(false)})})();
+/* footer link groups fold on phones; fully open on wider screens and without script */
+(()=>{const m=matchMedia('(max-width:767px)'),set=()=>document.querySelectorAll('footer.ft .cols.c5>div').forEach((d,i)=>{const h=d.querySelector('h4'),u=d.querySelector('ul');let b=h.querySelector('button');u.id=u.id||'fcol'+i;
+ if(!m.matches){if(b)h.textContent=b.textContent;u.hidden=false;return}
+ if(!b){h.innerHTML=`<button type="button" aria-expanded="false" aria-controls="${u.id}">${h.textContent}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>`;b=h.firstChild;b.onclick=()=>{const on=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);u.hidden=!on}}
+ u.hidden=b.getAttribute('aria-expanded')!=='true'});m.addEventListener('change',set);set()})();
 </script>
 </body>
 </html>
