@@ -431,3 +431,5 @@ html:root[lang=bn] header .bt.bt.bt{width:auto;min-width:0;padding:0 12px!import
 /* large text audit: a question on two lines keeps 16 above and below, the tabs grow with their words */
 .fq button{padding-top:16px;padding-bottom:16px}
 html.big .cf button{height:48px}
+/* Bangla footer: the reading text is a calm grey with only a hint of green, as bright as before. English has its own greys in en.css (asked by the user) */
+html[lang=bn] footer{color:#D8DCDA;--md:#B2BAB6}
