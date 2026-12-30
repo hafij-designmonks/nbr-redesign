@@ -433,3 +433,5 @@ html:root[lang=bn] header .bt.bt.bt{width:auto;min-width:0;padding:0 12px!import
 html.big .cf button{height:48px}
 /* Bangla footer: the reading text is a calm grey with only a hint of green, as bright as before. English has its own greys in en.css (asked by the user) */
 html[lang=bn] footer{color:#D8DCDA;--md:#B2BAB6}
+/* Bangla: the red date tag beside the news title is the same size as the tags in the list, 14 px (asked by the user) */
+html[lang=bn] #notices#notices .sb{font-size:.875rem!important}html[lang=bn] #notices#notices p.sb{padding:6px 10px 2px}
