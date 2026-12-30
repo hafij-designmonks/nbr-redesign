@@ -266,3 +266,10 @@ html[lang=bn] #start h1{--lh:1.3333;line-height:1.3333}
 /* phones and tablets: the two cards wear the same colours as on a computer. white with a green button, then warm with a pure white button (asked by the user) */
 @media(max-width:1319px){#start#start .go2>div.g1{background:#fff;color:var(--ink)}#start#start .go2>.g1 h2{color:var(--ink)}#start#start .go2>.g1 p{color:var(--mu2)}#start#start .go2>.g1>img{content:url(img/icons/ret.webp)}#start#start .go2>div.g2{background:#FAF3E7}#start#start[data-h="6"] .go2>div.g2{background:#F5EDE0}
 #start#start .g1 .bt{--b:#006A4E;--h:#00402F;--m:#CFE3DA;--t:#fff}#start#start .g2 .bt{--b:#fff;--h:#F2F8F5;--m:#9CCBB8;--t:#00402F}}
+/* Bangla, spacing audit: squares sit in the middle of their words, and every box has the same air above and below (asked by the user) */
+html[lang=bn] .op li:before{top:12px}
+html[lang=bn] .ww .op p{margin-bottom:12px}
+html[lang=bn] #fx ol ul{padding-bottom:16px}
+@media(min-width:600px){html[lang=bn] .ww .ld .bg,html[lang=bn] .ww .ld .or{padding-bottom:20px}}
+@media(min-width:1200px){html[lang=bn] .ww .ld .bg,html[lang=bn] .ww .ld .or{padding-bottom:12px}}
+@media(min-width:375px) and (max-width:599px){html[lang=bn] #when .ba li>div{padding-right:12px}}

@@ -441,3 +441,13 @@ html[lang=bn] #notices#notices .sb{font-size:.875rem!important}html[lang=bn] #no
 @media(max-width:599px){html[lang=bn] #cList .cr{row-gap:8px;padding:16px}html[lang=bn] #cList .cr b{font-size:1rem;line-height:24px!important}
 html[lang=bn] #calendar .cg .ch{row-gap:8px;padding-bottom:16px}
 html[lang=bn] footer .fw p b{font-size:1rem;line-height:24px!important;margin-bottom:8px}html[lang=bn] footer .fw p{margin-bottom:12px}}
+/* Bangla on phones: the questions and the notice titles are the same size as the heading of the footer note, 16 on 24 (asked by the user) */
+@media(max-width:599px){html[lang=bn] #faq#faq .fq button span,html[lang=bn] #notices#notices .nr h3{font-size:1rem!important;line-height:24px!important}}
+/* Bangla on phones: twice the room between the bars and their numbers, 32 in all. under 360 the bars need the room, so 16 stays (asked by the user) */
+@media(min-width:360px) and (max-width:599px){html[lang=bn] .rb span:last-child{padding-left:24px}}
+/* Bangla: the revenue figure is set in Noto Sans Bengali semi bold, since Tiro Bangla has one weight only (asked by the user) */
+html[lang=bn]:not([data-type="2"]) #news#news .rv h2.big,html[lang=bn]:not([data-type="2"]) #news#news .rv h2.big b{font-family:'Noto Sans Bengali',Inter,sans-serif;font-weight:600!important}
+/* Bangla, spacing audit: the same air above and below in every box, and words that start on one line (asked by the user) */
+html[lang=bn] #faq .fa ol li:last-child{padding-bottom:0}
+html[lang=bn] #news .cv b{padding-top:20px}
+@media(max-width:599px){html[lang=bn] #mob{padding-left:20px;padding-right:20px}html[lang=bn] #sRes a,html[lang=bn] #sRes p{padding-left:8px;padding-right:8px}html[lang=bn] #help .hc{padding-top:20px}}
